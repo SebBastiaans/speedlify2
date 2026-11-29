@@ -1,0 +1,430 @@
+{
+  "url": "https://www.digitalocean.com/",
+  "name": "DigitalOcean",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1795913002713,
+  "date": "2026-11-29T00:43:22.713Z",
+  "runId": "2026-11-29T00-34-30-157Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 109096,
+  "error": null,
+  "variance": {
+    "min": 47,
+    "max": 51,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.digitalocean.com/",
+    "finalUrl": "https://www.digitalocean.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 49,
+      "accessibility": 93,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1388,
+      "lcp": 6563,
+      "si": 1388,
+      "tbt": 1908,
+      "tti": 18666,
+      "cls": 0,
+      "ttfb": 638,
+      "maxPotentialFid": 412,
+      "serverResponseTime": 18,
+      "networkRtt": 4.2,
+      "networkServerLatency": 295
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 20,
+      "resourceLoadDelay": 16.1,
+      "resourceLoadDuration": 540.3,
+      "elementRenderDelay": 121.7
+    },
+    "weight": {
+      "total": 2824011,
+      "requests": 159,
+      "mainDocument": 52849,
+      "byType": {
+        "total": {
+          "bytes": 2824012,
+          "requests": 157
+        },
+        "script": {
+          "bytes": 2125241,
+          "requests": 59
+        },
+        "image": {
+          "bytes": 462671,
+          "requests": 26
+        },
+        "font": {
+          "bytes": 99849,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 69703,
+          "requests": 36
+        },
+        "document": {
+          "bytes": 53669,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 12879,
+          "requests": 31
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1118840,
+          "requests": 49
+        }
+      },
+      "scripts": 60,
+      "stylesheets": 36,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 10,
+      "bytes": 1117113,
+      "mainThreadMs": 349.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 572640,
+          "mainThreadMs": 150,
+          "byType": {
+            "script": 572574,
+            "image": 66
+          },
+          "typedBytes": 572640
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 209730,
+          "mainThreadMs": 76.6,
+          "byType": {
+            "script": 209603,
+            "image": 127
+          },
+          "typedBytes": 209730
+        },
+        {
+          "entity": "Amplitude Mobile Analytics",
+          "bytes": 114454,
+          "mainThreadMs": 48.5,
+          "byType": {
+            "script": 112034,
+            "other": 2420
+          },
+          "typedBytes": 114454
+        },
+        {
+          "entity": "vector.co",
+          "bytes": 75569,
+          "mainThreadMs": 18.5,
+          "byType": {
+            "script": 73704,
+            "other": 1865
+          },
+          "typedBytes": 75569
+        },
+        {
+          "entity": "TrustArc",
+          "bytes": 57218,
+          "mainThreadMs": 12.1,
+          "byType": {
+            "script": 56288,
+            "other": 930
+          },
+          "typedBytes": 57218
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5898,
+      "byGroup": {
+        "scriptEvaluation": 3662.1,
+        "other": 979.2,
+        "scriptParseCompile": 655.6,
+        "styleLayout": 345.6,
+        "garbageCollection": 114.5,
+        "paintCompositeRender": 74.7,
+        "parseHTML": 66.2
+      },
+      "bootupMs": 3794.7,
+      "longTasks": 20,
+      "longestTaskMs": 412
+    },
+    "dom": {
+      "elements": 1624,
+      "depth": 18,
+      "maxChildren": 29
+    },
+    "waste": {
+      "unusedJsBytes": 754295,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 76748,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 36,
+      "poorlyCachedBytes": 463552.3266666668,
+      "poorlyCachedCount": 34
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 32,
+      "failingNodes": 19,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 17
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 7
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 59
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3029,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T00:43:50.643Z",
+      "runtimeMs": 18184
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 679.6,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 4200.2,
+    "elementRenderDelay": 49.7
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a61d967568202b79-LAX",
+      "server": "cloudflare",
+      "x-powered-by": "Next.js"
+    },
+    "violations": 19,
+    "passes": 1249,
+    "incomplete": 19,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 17,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ResourceCarousel-module_slide_TA2mT:nth-child(2) > .SlotBasedCard-module_borderLight_cgURt.SlotBasedCard-module_densityCompact_kiOfJ > .SlotBasedCard-module_content_0pPXz > .SlotBasedCard-module_main_L1yJ9 > .SlotBasedCard-module_mainHeader_ajfU6 > .SlotBasedCard-module_eyebrow_4v4YS > .ResourceCarousel-module_type_4d-AY > .Typography-module_colorPrimary_pz2sZ.Typography-module_weight400_k9IKs.Typography-module_sizeBase_4Mp7S",
+            "snippet": "<span class=\"Typography-module_root_HVx58 Typography-module_familyBody_-ty25 Typography-module_sizeBase_4Mp7S Typography-module_weight400_k9IKs Typography-module_colorPrimary_pz2sZ\">Articles</span>"
+          },
+          {
+            "selector": ".ResourceCarousel-module_slide_TA2mT:nth-child(2) > .SlotBasedCard-module_borderLight_cgURt.SlotBasedCard-module_densityCompact_kiOfJ > .SlotBasedCard-module_content_0pPXz > .SlotBasedCard-module_cta_XxirK > .TextLink-module_root_Bk82w.TextLink-module_variantDefault_oqvjh",
+            "snippet": "<a class=\"TextLink-module_root_Bk82w TextLink-module_variantDefault_oqvjh\" href=\"/resources/articles/what-is-managed-inference\">"
+          },
+          {
+            "selector": ".ResourceCarousel-module_slide_TA2mT:nth-child(3) > .SlotBasedCard-module_borderLight_cgURt.SlotBasedCard-module_densityCompact_kiOfJ > .SlotBasedCard-module_content_0pPXz > .SlotBasedCard-module_main_L1yJ9 > .SlotBasedCard-module_mainHeader_ajfU6 > .SlotBasedCard-module_eyebrow_4v4YS > .ResourceCarousel-module_type_4d-AY > .Typography-module_colorPrimary_pz2sZ.Typography-module_weight400_k9IKs.Typography-module_sizeBase_4Mp7S",
+            "snippet": "<span class=\"Typography-module_root_HVx58 Typography-module_familyBody_-ty25 Typography-module_sizeBase_4Mp7S Typography-module_weight400_k9IKs Typography-module_colorPrimary_pz2sZ\">Articles</span>"
+          },
+          {
+            "selector": ".ResourceCarousel-module_slide_TA2mT:nth-child(3) > .SlotBasedCard-module_borderLight_cgURt.SlotBasedCard-module_densityCompact_kiOfJ > .SlotBasedCard-module_content_0pPXz > .SlotBasedCard-module_cta_XxirK > .TextLink-module_root_Bk82w.TextLink-module_variantDefault_oqvjh",
+            "snippet": "<a class=\"TextLink-module_root_Bk82w TextLink-module_variantDefault_oqvjh\" href=\"/resources/articles/what-is-claude-ship\">"
+          },
+          {
+            "selector": ".ResourceCarousel-module_slide_TA2mT:nth-child(4) > .SlotBasedCard-module_borderLight_cgURt.SlotBasedCard-module_densityCompact_kiOfJ > .SlotBasedCard-module_content_0pPXz > .SlotBasedCard-module_main_L1yJ9 > .SlotBasedCard-module_mainHeader_ajfU6 > .SlotBasedCard-module_eyebrow_4v4YS > .ResourceCarousel-module_type_4d-AY > .Typography-module_colorPrimary_pz2sZ.Typography-module_weight400_k9IKs.Typography-module_sizeBase_4Mp7S",
+            "snippet": "<span class=\"Typography-module_root_HVx58 Typography-module_familyBody_-ty25 Typography-module_sizeBase_4Mp7S Typography-module_weight400_k9IKs Typography-module_colorPrimary_pz2sZ\">Blog</span>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#_R_lbav5t9adrb_-0-title-0",
+            "snippet": "<h3 class=\"Typography-module_root_HVx58 Typography-module_familyDisplay_-M7tL Typography-module_sizeXl4_QXMV8 Typography-module_weight800_9-zbM Typography-module_colorPrimary_pz2sZ\" id=\"_R_lbav5t9adr…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#truste-consent-text",
+            "snippet": "<div id=\"truste-consent-text\" class=\"truste-messageColumn\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fb7f4c96f897",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "171",
+          "cf-cache-status": "HIT",
+          "etag": "\"j6lq8ds6ml6q4a\"",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "fb7f4c96f897",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "198",
+          "cf-cache-status": "HIT",
+          "etag": "\"j6lq8ds6ml6q4a\"",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "fb7f4c96f897",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "216",
+          "cf-cache-status": "HIT",
+          "etag": "\"j6lq8ds6ml6q4a\"",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "fb7f4c96f897",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "229",
+          "cf-cache-status": "HIT",
+          "etag": "\"j6lq8ds6ml6q4a\"",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "fb7f4c96f897",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "274",
+          "cf-cache-status": "HIT",
+          "etag": "\"j6lq8ds6ml6q4a\"",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
