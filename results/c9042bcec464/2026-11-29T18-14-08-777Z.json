@@ -1,0 +1,511 @@
+{
+  "url": "https://hexo.io/",
+  "name": "Hexo",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1795976048777,
+  "date": "2026-11-29T18:14:08.777Z",
+  "runId": "2026-11-29T17-46-17-281Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 49704,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://hexo.io/",
+    "finalUrl": "https://hexo.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 62,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1672,
+      "lcp": 1672,
+      "si": 1672,
+      "tbt": 58,
+      "tti": 4882,
+      "cls": 0,
+      "ttfb": 609,
+      "maxPotentialFid": 165,
+      "serverResponseTime": 8,
+      "networkRtt": 0.2,
+      "networkServerLatency": 26.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 10,
+      "elementRenderDelay": 78.3
+    },
+    "weight": {
+      "total": 860109,
+      "requests": 25,
+      "mainDocument": 4073,
+      "byType": {
+        "total": {
+          "bytes": 860109,
+          "requests": 25
+        },
+        "image": {
+          "bytes": 320200,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 278302,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 224694,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 32287,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 4073,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 553,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 538604,
+          "requests": 17
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 5,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 538502,
+      "mainThreadMs": 66.5,
+      "top": [
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 338996,
+          "mainThreadMs": 11.6,
+          "byType": {
+            "script": 33764,
+            "stylesheet": 26930,
+            "font": 278302
+          },
+          "typedBytes": 338996
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 168865,
+          "mainThreadMs": 42.7,
+          "byType": {
+            "script": 168865
+          },
+          "typedBytes": 168865
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 20913,
+          "mainThreadMs": 12.2,
+          "byType": {
+            "script": 20875,
+            "other": 38
+          },
+          "typedBytes": 20913
+        },
+        {
+          "entity": "shields.io",
+          "bytes": 7841,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 7841
+          },
+          "typedBytes": 7841
+        },
+        {
+          "entity": "Netlify",
+          "bytes": 1887,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1887
+          },
+          "typedBytes": 1887
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 652.2,
+      "byGroup": {
+        "scriptEvaluation": 269.6,
+        "other": 169.4,
+        "styleLayout": 104.7,
+        "scriptParseCompile": 70.2,
+        "parseHTML": 28.3,
+        "paintCompositeRender": 10
+      },
+      "bootupMs": 298.8,
+      "longTasks": 1,
+      "longestTaskMs": 165
+    },
+    "dom": {
+      "elements": 173,
+      "depth": 11,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 102770,
+      "unusedCssBytes": 17946,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 913,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 55266.350000000006,
+      "poorlyCachedCount": 12
+    },
+    "accessibility": {
+      "failingCount": 6,
+      "applicableCount": 17,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "select-name",
+          "title": "Select elements do not have associated label elements.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 10
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2528.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T18:14:23.786Z",
+      "runtimeMs": 6219.9
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "elementRenderDelay": 347.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "hexo",
+      "name": "Hexo",
+      "icon": "Hexo",
+      "version": "8.1.2",
+      "source": "meta",
+      "raw": "Hexo 8.1.2"
+    },
+    "probe": {
+      "metas": [
+        "Hexo 8.1.2"
+      ],
+      "marks": [
+        "preact",
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8M88TTA47TR9J3ND42N9NW6"
+    },
+    "violations": 15,
+    "passes": 225,
+    "incomplete": 0,
+    "violationRules": 9,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#banner-start-link",
+            "snippet": "<a id=\"banner-start-link\" href=\"docs/\"><i class=\"fa fa-arrow-right\"></i></a>"
+          },
+          {
+            "selector": "a[href$=\"netlify.com/\"]",
+            "snippet": "<a href=\"https://www.netlify.com/\" rel=\"external nofollow noreferrer\" class=\"footer-link\" target=\"_blank\"><img src=\"https://www.netlify.com/img/global/badges/netlify-dark.svg\" style=\"margin-bottom:-1…"
+          },
+          {
+            "selector": ".footer-link[href$=\"hexojs\"][rel=\"external nofollow noreferrer\"]",
+            "snippet": "<a href=\"https://twitter.com/hexojs\" rel=\"external nofollow noreferrer\" class=\"footer-link\" target=\"_blank\"><i class=\"fab fa-x-twitter\"></i></a>"
+          },
+          {
+            "selector": ".footer-link[href$=\"hexo\"][rel=\"external nofollow noreferrer\"]",
+            "snippet": "<a href=\"https://github.com/hexojs/hexo\" rel=\"external nofollow noreferrer\" class=\"footer-link\" target=\"_blank\"><i class=\"fab fa-github-alt\"></i></a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#intro-news-list",
+            "snippet": "<div id=\"intro-news-list\">"
+          },
+          {
+            "selector": "#content-wrap",
+            "snippet": "<div id=\"content-wrap\">"
+          },
+          {
+            "selector": "#theme-wrap",
+            "snippet": "<div id=\"theme-wrap\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".theme-thumbnail-container > img",
+            "snippet": "<img src=\"/themes/screenshots/landscape.png\">"
+          },
+          {
+            "selector": "a[href$=\"netlify.com/\"] > img",
+            "snippet": "<img src=\"https://www.netlify.com/img/global/badges/netlify-dark.svg\" style=\"margin-bottom:-14px\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#intro-get-started-link",
+            "snippet": "<a href=\"docs/\" id=\"intro-get-started-link\">Get started</a>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-banner",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one banner landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#header",
+            "snippet": "<header id=\"header\" class=\"wrapper\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" data-theme=\"light\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#header",
+            "snippet": "<header id=\"header\" class=\"wrapper\">"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#mobile-nav-list",
+            "snippet": "<ul id=\"mobile-nav-list\">"
+          }
+        ]
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Select element must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#mobile-lang-select",
+            "snippet": "<select id=\"mobile-lang-select\" data-canonical=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8a38aa45d954",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"151848203a78e014d07c2918d48a2a76-ssl\""
+        }
+      },
+      {
+        "hash": "8a38aa45d954",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535993",
+          "etag": "W/\"151848203a78e014d07c2918d48a2a76-ssl\""
+        }
+      },
+      {
+        "hash": "8a38aa45d954",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535987",
+          "etag": "W/\"151848203a78e014d07c2918d48a2a76-ssl\""
+        }
+      },
+      {
+        "hash": "8a38aa45d954",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "20",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535980",
+          "etag": "W/\"151848203a78e014d07c2918d48a2a76-ssl\""
+        }
+      },
+      {
+        "hash": "8a38aa45d954",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535954",
+          "etag": "W/\"151848203a78e014d07c2918d48a2a76-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

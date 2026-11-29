@@ -1,0 +1,338 @@
+{
+  "url": "https://pub.dev/",
+  "name": "pub.dev",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1795974872617,
+  "date": "2026-11-29T17:54:32.617Z",
+  "runId": "2026-11-29T17-46-17-281Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 46196,
+  "error": null,
+  "variance": {
+    "min": 81,
+    "max": 82,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://pub.dev/",
+    "finalUrl": "https://pub.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 81,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1539,
+      "lcp": 4534,
+      "si": 1539,
+      "tbt": 178,
+      "tti": 5623,
+      "cls": 0.001,
+      "ttfb": 611,
+      "maxPotentialFid": 172,
+      "serverResponseTime": 53,
+      "networkRtt": 0.2,
+      "networkServerLatency": 28
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 55.2,
+      "resourceLoadDelay": 10.6,
+      "resourceLoadDuration": 31.9,
+      "elementRenderDelay": 195.5
+    },
+    "weight": {
+      "total": 655268,
+      "requests": 38,
+      "mainDocument": 6572,
+      "byType": {
+        "total": {
+          "bytes": 655268,
+          "requests": 36
+        },
+        "script": {
+          "bytes": 463268,
+          "requests": 16
+        },
+        "image": {
+          "bytes": 68249,
+          "requests": 10
+        },
+        "other": {
+          "bytes": 51061,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 45790,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 20328,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 6572,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 390509,
+          "requests": 10
+        }
+      },
+      "scripts": 16,
+      "stylesheets": 3,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 390509,
+      "mainThreadMs": 103.6,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 307092,
+          "mainThreadMs": 81.1,
+          "byType": {
+            "script": 307092
+          },
+          "typedBytes": 307092
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 49592,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "stylesheet": 3802,
+            "font": 45790
+          },
+          "typedBytes": 49592
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 20913,
+          "mainThreadMs": 16.3,
+          "byType": {
+            "script": 20875,
+            "other": 38
+          },
+          "typedBytes": 20913
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 12912,
+          "mainThreadMs": 5.4,
+          "byType": {
+            "script": 11539,
+            "stylesheet": 1305,
+            "other": 68
+          },
+          "typedBytes": 12912
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1104.5,
+      "byGroup": {
+        "scriptEvaluation": 542.1,
+        "other": 229.1,
+        "scriptParseCompile": 154,
+        "styleLayout": 129.5,
+        "paintCompositeRender": 33,
+        "parseHTML": 16.7
+      },
+      "bootupMs": 650,
+      "longTasks": 6,
+      "longestTaskMs": 172
+    },
+    "dom": {
+      "elements": 348,
+      "depth": 9,
+      "maxChildren": 18
+    },
+    "waste": {
+      "unusedJsBytes": 199883,
+      "unusedCssBytes": 12323,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 1409,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1685,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 36507.39832402235,
+      "poorlyCachedCount": 25
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 27,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 15
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2499.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T17:54:41.656Z",
+      "runtimeMs": 7117.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 602.1,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 891.5,
+    "elementRenderDelay": 641.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "via": "1.1 google",
+      "x-powered-by": "Dart with package:shelf"
+    },
+    "violations": 3,
+    "passes": 863,
+    "incomplete": 14,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-title-only",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Form elements should have a visible label",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-title-only?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "input",
+            "snippet": "<input class=\"input\" type=\"search\" name=\"q\" placeholder=\"Search packages\" autocomplete=\"off\" autofocus=\"autofocus\" title=\"Search\" data-widget=\"completion\" data-completion-src=\"/api/search-input-co...…"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".home-block-context-info > a[rel=\"noopener\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://flutter.dev/docs/development/packages-and-plugins/favorites\" rel=\"noopener\" target=\"_blank\">highest levels of quality</a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._banner-bg",
+            "snippet": "<div class=\"_banner-bg pub-dark-bg\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e639481758fc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "6df7679995de",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "6df7679995de",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "f19e81555cc7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "f19e81555cc7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
