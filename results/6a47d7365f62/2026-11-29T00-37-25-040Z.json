@@ -1,0 +1,398 @@
+{
+  "url": "https://zapier.com/s/home",
+  "name": "Zapier",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1795912645040,
+  "date": "2026-11-29T00:37:25.040Z",
+  "runId": "2026-11-29T00-34-29-214Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 378026,
+  "error": null,
+  "variance": {
+    "min": 37,
+    "max": 39,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://zapier.com/s/home",
+    "finalUrl": "https://zapier.com/s/home",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 38,
+      "accessibility": 97,
+      "best-practices": 73,
+      "seo": 61,
+      "agentic-browsing": 75
+    },
+    "timings": {
+      "fcp": 2783,
+      "lcp": 9408,
+      "si": 6155,
+      "tbt": 1834,
+      "tti": 27884,
+      "cls": 0,
+      "ttfb": 670,
+      "maxPotentialFid": 400,
+      "serverResponseTime": 85,
+      "networkRtt": 52.2,
+      "networkServerLatency": 113
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 86.7,
+      "resourceLoadDelay": 153.4,
+      "resourceLoadDuration": 41.3,
+      "elementRenderDelay": 136.8
+    },
+    "weight": {
+      "total": 4095049,
+      "requests": 203,
+      "mainDocument": 30693,
+      "byType": {
+        "total": {
+          "bytes": 4089738,
+          "requests": 202
+        },
+        "script": {
+          "bytes": 2691155,
+          "requests": 71
+        },
+        "image": {
+          "bytes": 699406,
+          "requests": 23
+        },
+        "font": {
+          "bytes": 460410,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 122867,
+          "requests": 79
+        },
+        "stylesheet": {
+          "bytes": 80216,
+          "requests": 9
+        },
+        "document": {
+          "bytes": 35351,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 333,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 2542182,
+          "requests": 150
+        }
+      },
+      "scripts": 71,
+      "stylesheets": 9,
+      "fonts": 11
+    },
+    "thirdParty": {
+      "count": 24,
+      "bytes": 3639434,
+      "mainThreadMs": 1051.5,
+      "top": [
+        {
+          "entity": "Cloudinary",
+          "bytes": 1089906,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 82153,
+            "media": 1007753
+          },
+          "typedBytes": 1089906
+        },
+        {
+          "entity": "ctfassets.net",
+          "bytes": 366924,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 366924
+          },
+          "typedBytes": 366924
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 363543,
+          "mainThreadMs": 201.4,
+          "byType": {
+            "script": 363543
+          },
+          "typedBytes": 363543
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 235411,
+          "mainThreadMs": 42.8,
+          "byType": {
+            "script": 165214,
+            "other": 64441,
+            "image": 5756
+          },
+          "typedBytes": 235411
+        },
+        {
+          "entity": "Intercom",
+          "bytes": 235213,
+          "mainThreadMs": 69.6,
+          "byType": {
+            "script": 230854,
+            "other": 4359
+          },
+          "typedBytes": 235213
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 11145.7,
+      "byGroup": {
+        "scriptEvaluation": 6598.9,
+        "other": 2566,
+        "scriptParseCompile": 808,
+        "styleLayout": 550.6,
+        "paintCompositeRender": 311.5,
+        "garbageCollection": 250.9,
+        "parseHTML": 59.7
+      },
+      "bootupMs": 6979.9,
+      "longTasks": 20,
+      "longestTaskMs": 400
+    },
+    "dom": {
+      "elements": 600,
+      "depth": 18,
+      "maxChildren": 109
+    },
+    "waste": {
+      "unusedJsBytes": 1036365,
+      "unusedCssBytes": 59998,
+      "legacyJsBytes": 89712,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1846,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 827938.2558333334,
+      "poorlyCachedCount": 31
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 31,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 32
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "weight": 4.043478260869565,
+          "nodes": 1
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 81
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3048,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T00:38:29.768Z",
+      "runtimeMs": 63019.8
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "resourceLoadDelay": 3447.8,
+    "resourceLoadDuration": 9708.7,
+    "elementRenderDelay": 96.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "via": "1.1 8dd8a65837e14f91f139910e6aff6924.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "_3JDZERidgZtfDJBXvh8UQsCIX_Tjk87DOmiwpa6qV519R7pgoWAbw==",
+      "x-vercel-id": "cle1::iad1::fqnlj-1795912901470-bf05c990cbf0"
+    },
+    "violations": 2,
+    "passes": 1039,
+    "incomplete": 1,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".zapier-marketing-ui-pill-0VL0mBed > span",
+            "snippet": "<span>Sign up</span>"
+          },
+          {
+            "selector": "#signup-submit",
+            "snippet": "<button id=\"signup-submit\" data-size=\"default\" class=\"zapier-marketing-ui-button-18BedXz4 css-1azpx8r zapier-marketing-ui-brand-NLNcGpbI zapier-marketing-ui-fullWidth-AHpSlrsU\" type=\"submit\">Get star…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "767392a1a20b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "etag": "W/\"hx9g80klpo49cn\"",
+          "x-cache": "Miss from cloudfront",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "767392a1a20b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "79",
+          "etag": "W/\"hx9g80klpo49cn\"",
+          "x-cache": "Miss from cloudfront",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "767392a1a20b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "142",
+          "etag": "W/\"hx9g80klpo49cn\"",
+          "x-cache": "Miss from cloudfront",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "767392a1a20b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "205",
+          "etag": "W/\"hx9g80klpo49cn\"",
+          "x-cache": "Miss from cloudfront",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "767392a1a20b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "270",
+          "etag": "\"hx9g80klpo49cn\"",
+          "x-cache": "Miss from cloudfront",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
