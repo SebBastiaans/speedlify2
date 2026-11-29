@@ -1,0 +1,358 @@
+{
+  "url": "https://railway.com/",
+  "name": "Railway",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1795943336968,
+  "date": "2026-11-29T09:08:56.968Z",
+  "runId": "2026-11-29T08-42-47-054Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 121186,
+  "error": null,
+  "variance": {
+    "min": 23,
+    "max": 33,
+    "spread": 10,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://railway.com/",
+    "finalUrl": "https://railway.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 33,
+      "accessibility": 96,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 93
+    },
+    "timings": {
+      "fcp": 2690,
+      "lcp": 10344,
+      "si": 5603,
+      "tbt": 3353,
+      "tti": 20307,
+      "cls": 0.124,
+      "ttfb": 612,
+      "maxPotentialFid": 1008,
+      "serverResponseTime": 112,
+      "networkRtt": 62.7,
+      "networkServerLatency": 235.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 152.9,
+      "resourceLoadDelay": 56.8,
+      "resourceLoadDuration": 120.7,
+      "elementRenderDelay": 188.5
+    },
+    "weight": {
+      "total": 3694412,
+      "requests": 236,
+      "mainDocument": 208647,
+      "byType": {
+        "total": {
+          "bytes": 3689103,
+          "requests": 234
+        },
+        "script": {
+          "bytes": 2356042,
+          "requests": 150
+        },
+        "image": {
+          "bytes": 824003,
+          "requests": 51
+        },
+        "font": {
+          "bytes": 209348,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 209216,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 76904,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 13590,
+          "requests": 19
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 526411,
+          "requests": 34
+        }
+      },
+      "scripts": 151,
+      "stylesheets": 6,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 10,
+      "bytes": 525905,
+      "mainThreadMs": 391.9,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 212703,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 3355,
+            "font": 209348
+          },
+          "typedBytes": 212703
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 162010,
+          "mainThreadMs": 86.4,
+          "byType": {
+            "script": 162010
+          },
+          "typedBytes": 162010
+        },
+        {
+          "entity": "Osano CMP",
+          "bytes": 78072,
+          "mainThreadMs": 280.3,
+          "byType": {
+            "script": 74997,
+            "other": 3075
+          },
+          "typedBytes": 78072
+        },
+        {
+          "entity": "IPONWEB",
+          "bytes": 60909,
+          "mainThreadMs": 22.9,
+          "byType": {
+            "script": 60206,
+            "other": 703
+          },
+          "typedBytes": 60909
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3215,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "script": 2780,
+            "image": 435
+          },
+          "typedBytes": 3215
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 9733.6,
+      "byGroup": {
+        "scriptEvaluation": 5478.5,
+        "other": 2297.5,
+        "styleLayout": 1084.2,
+        "garbageCollection": 318.5,
+        "scriptParseCompile": 186.6,
+        "paintCompositeRender": 185,
+        "parseHTML": 183.4
+      },
+      "bootupMs": 5462.4,
+      "longTasks": 20,
+      "longestTaskMs": 1008
+    },
+    "dom": {
+      "elements": 8389,
+      "depth": 24,
+      "maxChildren": 143
+    },
+    "waste": {
+      "unusedJsBytes": 1069644,
+      "unusedCssBytes": 46652,
+      "legacyJsBytes": 40188,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1291,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 917757.375,
+      "poorlyCachedCount": 43
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 27,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 9
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 66
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2530.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T09:08:58.314Z",
+      "runtimeMs": 20859.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 785.3,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 6381,
+    "elementRenderDelay": 26.5
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "railway",
+      "name": "Railway",
+      "icon": "Railway",
+      "source": "server"
+    },
+    "headers": {
+      "server": "railway-hikari"
+    },
+    "violations": 2,
+    "passes": 8338,
+    "incomplete": 87,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".opacity-40.sm\\:flex-row.sm\\:items-center > .items-center.flex:nth-child(1) > .leading-6.text-base.font-medium",
+            "snippet": "<div class=\"text-base leading-6 font-medium text-white\">Alternative to</div>"
+          },
+          {
+            "selector": ".w-\\[360px\\].h-\\[246px\\].pt-6:nth-child(1) > .gap-3.items-center.flex > .text-sm.leading-5 > .text-white\\/50",
+            "snippet": "<div class=\"text-white/50\">@thalesgelinger_</div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7be2e4d90f92",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "b8ba9a4b9f06",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "f2cdd9841543",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "a2524252788d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "0cba0083bcb9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

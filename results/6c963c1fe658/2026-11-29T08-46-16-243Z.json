@@ -1,0 +1,378 @@
+{
+  "url": "https://bigdetector.com/",
+  "name": "bigdetector.com",
+  "group": "11ty-starters",
+  "groupName": "Build Awesome Starters",
+  "timestamp": 1795941976243,
+  "date": "2026-11-29T08:46:16.243Z",
+  "runId": "2026-11-29T08-42-47-054Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23013,
+  "error": null,
+  "variance": {
+    "min": 86,
+    "max": 89,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://bigdetector.com/",
+    "finalUrl": "https://bigdetector.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 86,
+      "accessibility": 84,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 41
+    },
+    "timings": {
+      "fcp": 2895,
+      "lcp": 2895,
+      "si": 2895,
+      "tbt": 3,
+      "tti": 3008,
+      "cls": 0.13,
+      "ttfb": 623,
+      "maxPotentialFid": 56,
+      "serverResponseTime": 24,
+      "networkRtt": 0.1,
+      "networkServerLatency": 23.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 25.5,
+      "elementRenderDelay": 77.2
+    },
+    "weight": {
+      "total": 1019434,
+      "requests": 8,
+      "mainDocument": 259306,
+      "byType": {
+        "total": {
+          "bytes": 1018170,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 746392,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 259306,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 9258,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 2949,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 265,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 12472,
+          "requests": 4
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 12207,
+      "mainThreadMs": 4.4,
+      "top": [
+        {
+          "entity": "Unpkg",
+          "bytes": 11017,
+          "mainThreadMs": 4.2,
+          "byType": {
+            "script": 9258,
+            "stylesheet": 1759
+          },
+          "typedBytes": 11017
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 1190,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1190
+          },
+          "typedBytes": 1190
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 521,
+      "byGroup": {
+        "other": 211.9,
+        "scriptParseCompile": 117.3,
+        "parseHTML": 112,
+        "scriptEvaluation": 40.1,
+        "styleLayout": 30.8,
+        "paintCompositeRender": 9
+      },
+      "bootupMs": 140.1,
+      "longTasks": 3,
+      "longestTaskMs": 173
+    },
+    "dom": {
+      "elements": 118,
+      "depth": 5,
+      "maxChildren": 19
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1545,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 16,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 6
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2511,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T08:46:25.042Z",
+      "runtimeMs": 6416.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "2.3.1"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8K7R6N8K5K677NWBYSNA26P"
+    },
+    "violations": 17,
+    "passes": 252,
+    "incomplete": 0,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 13,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h1",
+            "snippet": "<h1>home</h1>"
+          },
+          {
+            "selector": "p:nth-child(4)",
+            "snippet": "<p>⚠️&nbsp;This site content has been generated using Notion AI + 11ty + NotionCMS (see <a href=\"https://github.com/agency-kit/agencykit-11ty-starter\">the starter kit</a>). It is meant to demonstrate…"
+          },
+          {
+            "selector": "p:nth-child(6)",
+            "snippet": "<p>Welcome to the ultimate destination for everything related to metal detecting! Whether you're a seasoned detectorist or a novice who's just getting started, our website offers a wealth of resource…"
+          },
+          {
+            "selector": "p:nth-child(7)",
+            "snippet": "<p>"
+          },
+          {
+            "selector": "p:nth-child(8)",
+            "snippet": "<p>Remember, metal detecting is not just about finding treasures, but also about the thrill of the hunt, connecting with nature, and learning about history. So, whether you're interested in finding c…"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p:nth-child(4) > a",
+            "snippet": "<a href=\"https://github.com/agency-kit/agencykit-11ty-starter\">the starter kit</a>"
+          },
+          {
+            "selector": "p:nth-child(9) > a[href$=\"about\"]",
+            "snippet": "<a href=\"/about\">About</a>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "footer > a",
+            "snippet": "<a href=\"https://www.agencykit.so/notion-cms/guide/\"> <img src=\"/built_with.png\" alt=\"\"> </a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "dabc585dffd0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "33505",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31502495",
+          "etag": "W/\"af59557dd21d21a16cd4f2643be0a56d-ssl\""
+        }
+      },
+      {
+        "hash": "dabc585dffd0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "33513",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31502487",
+          "etag": "W/\"af59557dd21d21a16cd4f2643be0a56d-ssl\""
+        }
+      },
+      {
+        "hash": "dabc585dffd0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "33519",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31502481",
+          "etag": "W/\"af59557dd21d21a16cd4f2643be0a56d-ssl\""
+        }
+      },
+      {
+        "hash": "dabc585dffd0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31502475",
+          "etag": "W/\"af59557dd21d21a16cd4f2643be0a56d-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

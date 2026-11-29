@@ -1,0 +1,375 @@
+{
+  "url": "https://www.squarespace.com/",
+  "name": "Squarespace",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1795942440501,
+  "date": "2026-11-29T08:54:00.501Z",
+  "runId": "2026-11-29T08-42-47-054Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 456411,
+  "error": null,
+  "partialErrors": [
+    "NO_FCP: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)"
+  ],
+  "variance": {
+    "min": 34,
+    "max": 35,
+    "spread": 1,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.squarespace.com/",
+    "finalUrl": "https://www.squarespace.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 34,
+      "accessibility": 97,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 3072,
+      "lcp": 15852,
+      "si": 6172,
+      "tbt": 5604,
+      "tti": 32772,
+      "cls": 0,
+      "ttfb": 660,
+      "maxPotentialFid": 1037,
+      "serverResponseTime": 40,
+      "networkRtt": 60.3,
+      "networkServerLatency": 362.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 131.5,
+      "resourceLoadDelay": 9.4,
+      "resourceLoadDuration": 158,
+      "elementRenderDelay": 1027.8
+    },
+    "weight": {
+      "total": 5158723,
+      "requests": 210,
+      "mainDocument": 90488,
+      "byType": {
+        "total": {
+          "bytes": 5158723,
+          "requests": 209
+        },
+        "script": {
+          "bytes": 3198210,
+          "requests": 47
+        },
+        "image": {
+          "bytes": 1442360,
+          "requests": 40
+        },
+        "font": {
+          "bytes": 271006,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 124539,
+          "requests": 104
+        },
+        "document": {
+          "bytes": 95723,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 26885,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 5158723,
+          "requests": 209
+        }
+      },
+      "scripts": 47,
+      "stylesheets": 6,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 27,
+      "bytes": 2414668,
+      "mainThreadMs": 369.7,
+      "top": [
+        {
+          "entity": "sqspcdn.com",
+          "bytes": 1703399,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1427898,
+            "font": 271006,
+            "other": 4495
+          },
+          "typedBytes": 1703399
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 245874,
+          "mainThreadMs": 186,
+          "byType": {
+            "script": 245854,
+            "image": 20
+          },
+          "typedBytes": 245874
+        },
+        {
+          "entity": "featureassets.org",
+          "bytes": 88997,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 88997
+          },
+          "typedBytes": 88997
+        },
+        {
+          "entity": "TrustArc",
+          "bytes": 67256,
+          "mainThreadMs": 32.8,
+          "byType": {
+            "script": 55517,
+            "image": 10810,
+            "other": 929
+          },
+          "typedBytes": 67256
+        },
+        {
+          "entity": "Pinterest",
+          "bytes": 47067,
+          "mainThreadMs": 30.2,
+          "byType": {
+            "script": 44889,
+            "other": 2178
+          },
+          "typedBytes": 47067
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 27105.1,
+      "byGroup": {
+        "scriptEvaluation": 14063.4,
+        "other": 9333.9,
+        "scriptParseCompile": 1180.2,
+        "styleLayout": 960,
+        "paintCompositeRender": 867.9,
+        "garbageCollection": 573.3,
+        "parseHTML": 126.3
+      },
+      "bootupMs": 14862,
+      "longTasks": 20,
+      "longestTaskMs": 1037
+    },
+    "dom": {
+      "elements": 3315,
+      "depth": 18,
+      "maxChildren": 40
+    },
+    "waste": {
+      "unusedJsBytes": 1181413,
+      "unusedCssBytes": 14555,
+      "legacyJsBytes": 65935,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1572,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 416761.82392458105,
+      "poorlyCachedCount": 24
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 30
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 13
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 57
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2501.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T08:54:01.860Z",
+      "runtimeMs": 72076.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Squarespace",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Squarespace"
+    },
+    "violations": 4,
+    "passes": 1660,
+    "incomplete": 59,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#starting-point-rotate",
+            "snippet": "<a class=\"cta cta--inline templates__mobile-carousel-item-content\" id=\"starting-point-rotate\" title=\"Rotate\" aria-label=\"Start with this template\" tabindex=\"-1\" data-sl-attr-variant=\"aria-label:e2561…"
+          },
+          {
+            "selector": "#starting-point-altaloma",
+            "snippet": "<a class=\"cta cta--inline templates__mobile-carousel-item-content\" id=\"starting-point-altaloma\" title=\"Alta Loma\" aria-label=\"Start with this template\" tabindex=\"-1\" data-sl-attr-variant=\"aria-label:…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-auxiliary__locale-settings > .footer__locale-setting:nth-child(1) > .footer__locale-setting-button[aria-label=\"Select language:\"]",
+            "snippet": "<button class=\"footer__locale-setting-button\" aria-label=\"Select language:\">"
+          },
+          {
+            "selector": "#icon-id036262085028126023",
+            "snippet": "<a id=\"icon-id036262085028126023\" tabindex=\"0\" role=\"link\" lang=\"en\" aria-haspopup=\"dialog\" aria-label=\"Cookie Preferences, opens a dedicated popup modal window\" class=\"truste_cursor_pointer truste_a…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "71f4f78713c5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "43146",
+          "etag": "W/\"29fddf38a15839759390873f4a4eb544\""
+        }
+      },
+      {
+        "hash": "adc0f0134706",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"29fddf38a15839759390873f4a4eb544\""
+        }
+      },
+      {
+        "hash": "adc0f0134706",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"29fddf38a15839759390873f4a4eb544\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
