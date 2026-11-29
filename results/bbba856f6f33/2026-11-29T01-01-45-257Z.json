@@ -1,0 +1,479 @@
+{
+  "url": "https://cursor.com/",
+  "name": "Cursor",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1795914105257,
+  "date": "2026-11-29T01:01:45.257Z",
+  "runId": "2026-11-29T00-34-30-975Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 392508,
+  "error": null,
+  "variance": {
+    "min": 45,
+    "max": 46,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://cursor.com/",
+    "finalUrl": "https://cursor.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 45,
+      "accessibility": 94,
+      "best-practices": 73,
+      "seo": 85,
+      "agentic-browsing": 25
+    },
+    "timings": {
+      "fcp": 1556,
+      "lcp": 15542,
+      "si": 6339,
+      "tbt": 1156,
+      "tti": 32573,
+      "cls": 0.006,
+      "ttfb": 639,
+      "maxPotentialFid": 234,
+      "serverResponseTime": 20,
+      "networkRtt": 54.3,
+      "networkServerLatency": 84.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 83.7,
+      "resourceLoadDelay": 90.3,
+      "resourceLoadDuration": 70.3,
+      "elementRenderDelay": 220
+    },
+    "weight": {
+      "total": 6659991,
+      "requests": 197,
+      "mainDocument": 70948,
+      "byType": {
+        "total": {
+          "bytes": 6659991,
+          "requests": 195
+        },
+        "script": {
+          "bytes": 3378525,
+          "requests": 99
+        },
+        "image": {
+          "bytes": 1945676,
+          "requests": 17
+        },
+        "font": {
+          "bytes": 791668,
+          "requests": 22
+        },
+        "other": {
+          "bytes": 326208,
+          "requests": 45
+        },
+        "stylesheet": {
+          "bytes": 81721,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 73943,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 62250,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 724978,
+          "requests": 55
+        }
+      },
+      "scripts": 99,
+      "stylesheets": 7,
+      "fonts": 22
+    },
+    "thirdParty": {
+      "count": 13,
+      "bytes": 723647,
+      "mainThreadMs": 242.2,
+      "top": [
+        {
+          "entity": "Optanon",
+          "bytes": 234664,
+          "mainThreadMs": 34.3,
+          "byType": {
+            "script": 163038,
+            "other": 45530,
+            "image": 26096
+          },
+          "typedBytes": 234664
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 231743,
+          "mainThreadMs": 80.8,
+          "byType": {
+            "script": 231743
+          },
+          "typedBytes": 231743
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 165958,
+          "mainThreadMs": 60,
+          "byType": {
+            "script": 161385,
+            "other": 4573
+          },
+          "typedBytes": 165958
+        },
+        {
+          "entity": "Snapchat",
+          "bytes": 26375,
+          "mainThreadMs": 28.6,
+          "byType": {
+            "script": 25960,
+            "image": 281,
+            "other": 134
+          },
+          "typedBytes": 26375
+        },
+        {
+          "entity": "LinkedIn Ads",
+          "bytes": 23083,
+          "mainThreadMs": 4.5,
+          "byType": {
+            "script": 21975,
+            "image": 742,
+            "other": 366
+          },
+          "typedBytes": 23083
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 47950.9,
+      "byGroup": {
+        "other": 23571.9,
+        "styleLayout": 10699.1,
+        "scriptEvaluation": 7123.4,
+        "paintCompositeRender": 5571.4,
+        "scriptParseCompile": 611.2,
+        "garbageCollection": 290.8,
+        "parseHTML": 83
+      },
+      "bootupMs": 7153.1,
+      "longTasks": 20,
+      "longestTaskMs": 280
+    },
+    "dom": {
+      "elements": 2652,
+      "depth": 39,
+      "maxChildren": 94
+    },
+    "waste": {
+      "unusedJsBytes": 1677213,
+      "unusedCssBytes": 43051,
+      "legacyJsBytes": 55782,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 456,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 352534.69375,
+      "poorlyCachedCount": 16
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 32,
+      "failingNodes": 67,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 62
+        },
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 23
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 6
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 7
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 6,
+      "baselineLimitedFeatures": 84
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4333,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T01:01:46.438Z",
+      "runtimeMs": 68010.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 660.6,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 5537.3,
+    "elementRenderDelay": 25
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "sfo1:sfo1:sfo1::k9ddh-1795914375954-2396922fac81"
+    },
+    "violations": 69,
+    "passes": 1535,
+    "incomplete": 120,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 62,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".card--feature > .lg\\:col-end-9.lg\\:pl-g0\\.25.lg\\:pr-g3 > .lg\\:justify-self-start.max-w-prose.w-full > .type-base > .md\\:type-md.text-pretty.type-base:nth-child(2)",
+            "snippet": "<div class=\"type-base md:type-md text-theme-text-sec text-pretty\">Accelerate development by handing off tasks to Cursor, while you focus on making decisions.</div>"
+          },
+          {
+            "selector": ".mt-v8\\/12 > .btn-tertiary",
+            "snippet": "<span class=\"btn-tertiary\">Learn about agentic development →</span>"
+          },
+          {
+            "selector": ".mb-v4.container > .grid-rows-\\[auto_1fr\\].grid > .card--large.grid-cursor.gap-y-0 > .lg\\:col-start-17.lg\\:pr-g0\\.25.lg\\:pl-g3 > .lg\\:justify-self-end.max-w-prose.w-full > .type-base > .md\\:type-md.text-pretty.type-base:nth-child(2)",
+            "snippet": "<div class=\"type-base md:type-md text-theme-text-sec text-pretty\">Agents use their own computers to build, test, and demo features end to end for you to review.</div>"
+          },
+          {
+            "selector": ".justify-start.gap-x-g1.items-center > .btn-tertiary[href$=\"cloud-agent\"]",
+            "snippet": "<a href=\"/docs/cloud-agent\" class=\"btn-tertiary\">Learn about cloud agents →</a>"
+          },
+          {
+            "selector": ".text-\\[11px\\].text-center.text-theme-text-ter",
+            "snippet": "<span class=\"min-w-0 flex-1 truncate text-center text-[11px] text-theme-text-ter opacity-60\">cursor.com/agent</span>"
+          }
+        ]
+      },
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "ARIA hidden element must not be focusable or contain focusable elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#demo-window-cursor-ide",
+            "snippet": "<div aria-hidden=\"true\" id=\"demo-window-cursor-i...\" class=\"group absolute round...\" style=\"left: clamp(calc(var...\">"
+          },
+          {
+            "selector": "div[data-demo-pad-scope=\"_r_0_\"] > .z-10.right-0.top-0 > .rounded-\\[10px\\].select-none.bg-theme-product-chrome:nth-child(3)",
+            "snippet": "<div aria-hidden=\"true\" id=\"demo-window-cursor-a...\" class=\"group absolute round...\" style=\"left: clamp(calc(var...\">"
+          },
+          {
+            "selector": "#demo-window-agent-react-hooks",
+            "snippet": "<div aria-hidden=\"true\" id=\"demo-window-agent-re...\" class=\"group absolute round...\" style=\"left: clamp(calc(var...\">"
+          },
+          {
+            "selector": "#demo-window-slack",
+            "snippet": "<div aria-hidden=\"true\" id=\"demo-window-slack\" class=\"group absolute round...\" style=\"left: clamp(calc(var...\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".inline-grid",
+            "snippet": "<div class=\"inline-grid cursor-p...\" tabindex=\"0\" role=\"button\" aria-label=\"Copy command\" style=\"width: 100%; max-wid...\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".overscroll-contain",
+            "snippet": "<nav class=\"bg-theme-bg px-g2 fixed inset-0 z-50 flex flex-col overscroll-contain transition-opacity pointer-events-none opacity-0\" role=\"navigation\" style=\"transition: opacity var(--duration) var(--…"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "code",
+            "snippet": "<code class=\"text-theme-text type-product-base-mono min-w-0 overflow-x-auto text-sm whitespace-nowrap\" style=\"font-size: 13px; scrollbar-width: none; mask-image: linear-gradient(to right, black 0%, b…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7d2193ce364e",
+        "nonce": "6a169b5b1f86",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "7d2193ce364e",
+        "nonce": "fc8f92e5038f",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "7d2193ce364e",
+        "nonce": "2df40b276899",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "7d2193ce364e",
+        "nonce": "f066c5d8489e",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "7d2193ce364e",
+        "nonce": "43eebc857dae",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
