@@ -1,0 +1,387 @@
+{
+  "url": "https://current.com/",
+  "name": "current.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796122864994,
+  "date": "2026-12-01T11:01:04.994Z",
+  "runId": "2026-12-01T10-51-30-206Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 324030,
+  "error": null,
+  "variance": {
+    "min": 63,
+    "max": 69,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://current.com/",
+    "finalUrl": "https://current.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 66,
+      "accessibility": 91,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 45
+    },
+    "timings": {
+      "fcp": 1083,
+      "lcp": 4908,
+      "si": 3383,
+      "tbt": 500,
+      "tti": 6433,
+      "cls": 0.103,
+      "ttfb": 633,
+      "maxPotentialFid": 336,
+      "serverResponseTime": 3,
+      "networkRtt": 6.1,
+      "networkServerLatency": 48.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.5,
+      "resourceLoadDelay": 182.9,
+      "resourceLoadDuration": 101.6,
+      "elementRenderDelay": 237.6
+    },
+    "weight": {
+      "total": 3021270,
+      "requests": 104,
+      "mainDocument": 34724,
+      "byType": {
+        "total": {
+          "bytes": 3021270,
+          "requests": 104
+        },
+        "image": {
+          "bytes": 2330466,
+          "requests": 29
+        },
+        "script": {
+          "bytes": 516055,
+          "requests": 53
+        },
+        "font": {
+          "bytes": 106588,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 38724,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 24921,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 4516,
+          "requests": 12
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 297468,
+          "requests": 18
+        }
+      },
+      "scripts": 53,
+      "stylesheets": 5,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 260472,
+      "mainThreadMs": 613.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 173943,
+          "mainThreadMs": 125.5,
+          "byType": {
+            "script": 173943
+          },
+          "typedBytes": 173943
+        },
+        {
+          "entity": "datadoghq-browser-agent.com",
+          "bytes": 71055,
+          "mainThreadMs": 479.8,
+          "byType": {
+            "script": 71055
+          },
+          "typedBytes": 71055
+        },
+        {
+          "entity": "Trust Pilot",
+          "bytes": 8548,
+          "mainThreadMs": 7.5,
+          "byType": {
+            "script": 8548
+          },
+          "typedBytes": 8548
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 4390,
+          "mainThreadMs": 1.1,
+          "byType": {
+            "script": 3085,
+            "other": 1305
+          },
+          "typedBytes": 4390
+        },
+        {
+          "entity": "Better Business Bureau",
+          "bytes": 2411,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2411
+          },
+          "typedBytes": 2411
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 23326.9,
+      "byGroup": {
+        "scriptEvaluation": 7123.5,
+        "other": 6500.8,
+        "paintCompositeRender": 5769.5,
+        "styleLayout": 3587.1,
+        "garbageCollection": 152.9,
+        "scriptParseCompile": 111.6,
+        "parseHTML": 81.5
+      },
+      "bootupMs": 7174.6,
+      "longTasks": 8,
+      "longestTaskMs": 336
+    },
+    "dom": {
+      "elements": 1267,
+      "depth": 22,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 124325,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 64416.19999999999,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 28,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 5
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 10
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 37
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2555,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T11:02:14.001Z",
+      "runtimeMs": 67158.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.18.1",
+      "source": "meta",
+      "raw": "Astro v5.18.1"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.18.1"
+      ],
+      "marks": [
+        "astro",
+        "react",
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.5.34"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::iad1::n99gj-1796123067709-54b86d036feb"
+    },
+    "violations": 6,
+    "passes": 1111,
+    "incomplete": 44,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 5,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".basis-1\\/3.h-6[data-step=\"0\"]",
+            "snippet": "<button class=\"basis-1/3 flex justify-center steps__numbers-a text-sm h-6\" data-step=\"0\" data-astro-cid-7g2dabvn=\"\"></button>"
+          },
+          {
+            "selector": ".basis-1\\/3.h-6[data-step=\"1\"]",
+            "snippet": "<button class=\"basis-1/3 flex justify-center steps__numbers-a text-sm h-6\" data-step=\"1\" data-astro-cid-7g2dabvn=\"\"></button>"
+          },
+          {
+            "selector": ".basis-1\\/3.h-6[data-step=\"2\"]",
+            "snippet": "<button class=\"basis-1/3 flex justify-center steps__numbers-a text-sm h-6\" data-step=\"2\" data-astro-cid-7g2dabvn=\"\"></button>"
+          },
+          {
+            "selector": ".basis-1\\/3.h-6[data-step=\"3\"]",
+            "snippet": "<button class=\"basis-1/3 flex justify-center steps__numbers-a text-sm h-6\" data-step=\"3\" data-astro-cid-7g2dabvn=\"\"></button>"
+          },
+          {
+            "selector": ".basis-1\\/3.h-6[data-step=\"4\"]",
+            "snippet": "<button class=\"basis-1/3 flex justify-center steps__numbers-a text-sm h-6\" data-step=\"4\" data-astro-cid-7g2dabvn=\"\"></button>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe >>> #profile-link",
+            "snippet": "<a id=\"profile-link\" class=\"tp-widget-profile-link\" target=\"_blank\" aria-describedby=\"screen-reader-only-rating screen-reader-only-instruction\" href=\"https://www.trustpilot.com/review/current.com?utm…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "1d69b01b756f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-vercel-cache": "MISS"
+        }
+      },
+      {
+        "hash": "37b199112bcd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-vercel-cache": "MISS"
+        }
+      },
+      {
+        "hash": "a4a6b8ff98a0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-vercel-cache": "MISS"
+        }
+      },
+      {
+        "hash": "6fa0d4deb66a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-vercel-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
