@@ -1,0 +1,282 @@
+{
+  "url": "https://aboutmonica.com/",
+  "name": "aboutmonica.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796122325973,
+  "date": "2026-12-01T10:52:05.973Z",
+  "runId": "2026-12-01T10-51-30-070Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23890,
+  "error": null,
+  "variance": {
+    "min": 97,
+    "max": 99,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://aboutmonica.com/",
+    "finalUrl": "https://aboutmonica.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 934,
+      "lcp": 934,
+      "si": 934,
+      "tbt": 112,
+      "tti": 3476,
+      "cls": 0.002,
+      "ttfb": 634,
+      "maxPotentialFid": 222,
+      "serverResponseTime": 44,
+      "networkRtt": 0.2,
+      "networkServerLatency": 43.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 45.9,
+      "elementRenderDelay": 98.2
+    },
+    "weight": {
+      "total": 642105,
+      "requests": 34,
+      "mainDocument": 8798,
+      "byType": {
+        "total": {
+          "bytes": 634214,
+          "requests": 32
+        },
+        "image": {
+          "bytes": 355379,
+          "requests": 21
+        },
+        "script": {
+          "bytes": 189281,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 73494,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 8798,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 6913,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 349,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 188360,
+          "requests": 4
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 188360,
+      "mainThreadMs": 88.7,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 174798,
+          "mainThreadMs": 78.6,
+          "byType": {
+            "script": 174798
+          },
+          "typedBytes": 174798
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 8.5,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3211,
+          "mainThreadMs": 1.6,
+          "byType": {
+            "script": 2779,
+            "image": 432
+          },
+          "typedBytes": 3211
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 856,
+      "byGroup": {
+        "scriptEvaluation": 306.6,
+        "other": 295.2,
+        "scriptParseCompile": 107.5,
+        "styleLayout": 89.5,
+        "paintCompositeRender": 33.8,
+        "parseHTML": 23.5
+      },
+      "bootupMs": 376.9,
+      "longTasks": 2,
+      "longestTaskMs": 222
+    },
+    "dom": {
+      "elements": 220,
+      "depth": 10,
+      "maxChildren": 8
+    },
+    "waste": {
+      "unusedJsBytes": 100104,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 23316,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 4140.400000000001,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 23,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 30
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2398,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T10:52:22.369Z",
+      "runtimeMs": 6892.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.2",
+      "source": "meta",
+      "raw": "Astro v7.4.2"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.2"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6318ae4ac2a8598-ORD",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 445,
+    "incomplete": 38,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fb89faf370cf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "fb89faf370cf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "fb89faf370cf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "fb89faf370cf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
