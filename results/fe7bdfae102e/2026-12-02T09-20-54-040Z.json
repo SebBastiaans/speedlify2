@@ -1,0 +1,357 @@
+{
+  "url": "https://www.cloudflare.com/solutions/ai",
+  "name": "www.cloudflare.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796203254040,
+  "date": "2026-12-02T09:20:54.040Z",
+  "runId": "2026-12-02T08-58-08-241Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 324917,
+  "error": null,
+  "variance": {
+    "min": 63,
+    "max": 66,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.cloudflare.com/solutions/ai",
+    "finalUrl": "https://www.cloudflare.com/solutions/ai/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 66,
+      "accessibility": 96,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1550,
+      "lcp": 3545,
+      "si": 2317,
+      "tbt": 1157,
+      "tti": 20712,
+      "cls": 0,
+      "ttfb": 472,
+      "maxPotentialFid": 388,
+      "serverResponseTime": 7,
+      "networkRtt": 23.3,
+      "networkServerLatency": 38.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 30.4,
+      "elementRenderDelay": 610.1
+    },
+    "weight": {
+      "total": 3731124,
+      "requests": 237,
+      "mainDocument": 66200,
+      "byType": {
+        "total": {
+          "bytes": 3724691,
+          "requests": 235
+        },
+        "script": {
+          "bytes": 2012738,
+          "requests": 108
+        },
+        "image": {
+          "bytes": 1407550,
+          "requests": 51
+        },
+        "stylesheet": {
+          "bytes": 103068,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 84175,
+          "requests": 64
+        },
+        "document": {
+          "bytes": 67429,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 49731,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 285731,
+          "requests": 76
+        }
+      },
+      "scripts": 108,
+      "stylesheets": 5,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 13,
+      "bytes": 273826,
+      "mainThreadMs": 80.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 169538,
+          "mainThreadMs": 23.9,
+          "byType": {
+            "script": 169538
+          },
+          "typedBytes": 169538
+        },
+        {
+          "entity": "The Trade Desk",
+          "bytes": 31690,
+          "mainThreadMs": 7.7,
+          "byType": {
+            "script": 30987,
+            "other": 703
+          },
+          "typedBytes": 31690
+        },
+        {
+          "entity": "DemandBase",
+          "bytes": 23599,
+          "mainThreadMs": 26,
+          "byType": {
+            "script": 23155,
+            "other": 444
+          },
+          "typedBytes": 23599
+        },
+        {
+          "entity": "Twitter Online Conversion Tracking",
+          "bytes": 19831,
+          "mainThreadMs": 8.8,
+          "byType": {
+            "script": 17689,
+            "image": 2142
+          },
+          "typedBytes": 19831
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 8.4,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 20622.8,
+      "byGroup": {
+        "other": 11020.5,
+        "scriptEvaluation": 5880.6,
+        "styleLayout": 1924.1,
+        "paintCompositeRender": 998.7,
+        "scriptParseCompile": 421.4,
+        "garbageCollection": 232.3,
+        "parseHTML": 145.1
+      },
+      "bootupMs": 6149.7,
+      "longTasks": 20,
+      "longestTaskMs": 388
+    },
+    "dom": {
+      "elements": 1776,
+      "depth": 27,
+      "maxChildren": 39
+    },
+    "waste": {
+      "unusedJsBytes": 850408,
+      "unusedCssBytes": 12707,
+      "legacyJsBytes": 18889,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 604,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 144484.51666666666,
+      "poorlyCachedCount": 11
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 25,
+      "failingNodes": 13,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 13
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 21
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 782.8,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 74
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2553.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:20:55.364Z",
+      "runtimeMs": 67811.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "6.3.7",
+      "source": "meta",
+      "raw": "Astro v6.3.7"
+    },
+    "probe": {
+      "metas": [
+        "Astro v6.3.7"
+      ],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a639457c0906844d-ORD",
+      "server": "cloudflare"
+    },
+    "violations": 13,
+    "passes": 1645,
+    "incomplete": 147,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 13,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-right.block:nth-child(1)",
+            "snippet": "<span class=\"block text-right\">01</span>"
+          },
+          {
+            "selector": ".text-right.block:nth-child(2)",
+            "snippet": "<span class=\"block text-right\">02</span>"
+          },
+          {
+            "selector": ".text-right.block:nth-child(3)",
+            "snippet": "<span class=\"block text-right\">03</span>"
+          },
+          {
+            "selector": ".text-right.block:nth-child(4)",
+            "snippet": "<span class=\"block text-right\">04</span>"
+          },
+          {
+            "selector": ".text-right.block:nth-child(5)",
+            "snippet": "<span class=\"block text-right\">05</span>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d51e69c44067",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "MISS"
+        }
+      },
+      {
+        "hash": "8d2d3b49c90c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "MISS"
+        }
+      },
+      {
+        "hash": "63cbb3c8b763",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

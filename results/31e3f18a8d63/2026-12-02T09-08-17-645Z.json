@@ -1,0 +1,296 @@
+{
+  "url": "https://six.locomotive.ca/",
+  "name": "six.locomotive.ca",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796202497645,
+  "date": "2026-12-02T09:08:17.645Z",
+  "runId": "2026-12-02T08-58-08-241Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 257004,
+  "error": null,
+  "partialErrors": [
+    "PROTOCOL_TIMEOUT: Waiting for DevTools protocol response has exceeded the allotted time. (Method: Log.stopViolationsReport)"
+  ],
+  "variance": {
+    "min": 35,
+    "max": 72,
+    "spread": 37,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://six.locomotive.ca/",
+    "finalUrl": "https://six.locomotive.ca/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 35,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 923,
+      "lcp": 12040,
+      "si": 17288,
+      "tbt": 44206,
+      "tti": 50742,
+      "cls": 0,
+      "ttfb": 623,
+      "maxPotentialFid": 10000,
+      "serverResponseTime": 11,
+      "networkRtt": 4.4,
+      "networkServerLatency": 152.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 13.3,
+      "elementRenderDelay": 41116.8
+    },
+    "weight": {
+      "total": 1531048,
+      "requests": 50,
+      "mainDocument": 6245,
+      "byType": {
+        "total": {
+          "bytes": 1531056,
+          "requests": 28
+        },
+        "other": {
+          "bytes": 772586,
+          "requests": 11
+        },
+        "font": {
+          "bytes": 342586,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 280332,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 117033,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 9558,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 6245,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 2716,
+          "requests": 6
+        },
+        "third-party": {
+          "bytes": 81155,
+          "requests": 14
+        }
+      },
+      "scripts": 9,
+      "stylesheets": 1,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 5321498,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "Vimeo",
+          "bytes": 5245481,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 5245481
+          },
+          "typedBytes": 5245481
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 75787,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 75787
+          },
+          "typedBytes": 75787
+        },
+        {
+          "entity": "Cloudinary",
+          "bytes": 230,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 230
+          },
+          "typedBytes": 230
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 174646.7,
+      "byGroup": {
+        "other": 146569.9,
+        "scriptEvaluation": 27221.4,
+        "styleLayout": 497.8,
+        "paintCompositeRender": 239.8,
+        "garbageCollection": 78.5,
+        "parseHTML": 34.9,
+        "scriptParseCompile": 4.4
+      },
+      "bootupMs": 27209.5,
+      "longTasks": 20,
+      "longestTaskMs": 10000
+    },
+    "dom": {
+      "elements": 544,
+      "depth": 15,
+      "maxChildren": 12
+    },
+    "waste": {
+      "unusedJsBytes": 118045,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 26,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 29
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2558,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:09:46.294Z",
+      "runtimeMs": 98390.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "4.9.2",
+      "source": "meta",
+      "raw": "Astro v4.9.2"
+    },
+    "probe": {
+      "metas": [
+        "Astro v4.9.2"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "cle1::l7hjc-1796202751187-098924f09724"
+    },
+    "violations": 0,
+    "passes": 453,
+    "incomplete": 34,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "831df63703f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "138446",
+          "etag": "W/\"a23ba0b8bae79caa21ebcb0174ff6844\"",
+          "last-modified": "Mon, 30 Nov 2026 18:42:20 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "831df63703f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "138544",
+          "etag": "W/\"a23ba0b8bae79caa21ebcb0174ff6844\"",
+          "last-modified": "Mon, 30 Nov 2026 18:42:20 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "831df63703f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"a23ba0b8bae79caa21ebcb0174ff6844\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
