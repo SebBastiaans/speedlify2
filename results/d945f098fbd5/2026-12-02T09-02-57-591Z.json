@@ -1,0 +1,365 @@
+{
+  "url": "https://nordvpn.com/",
+  "name": "nordvpn.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796202177591,
+  "date": "2026-12-02T09:02:57.591Z",
+  "runId": "2026-12-02T08-58-07-871Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 40414,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 75,
+    "max": 84,
+    "spread": 9,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://nordvpn.com/",
+    "finalUrl": "https://nordvpn.com/",
+    "redirect": null,
+    "statusCode": "error",
+    "scores": {
+      "performance": 75,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 45,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 949,
+      "lcp": 949,
+      "si": 1059,
+      "tbt": 1299,
+      "tti": 5333,
+      "cls": 0.004,
+      "ttfb": 469,
+      "maxPotentialFid": 558,
+      "serverResponseTime": 9,
+      "networkRtt": 10.6,
+      "networkServerLatency": 18.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 75.5,
+      "elementRenderDelay": 246
+    },
+    "weight": {
+      "total": 2210057,
+      "requests": 19,
+      "mainDocument": 4913,
+      "byType": {
+        "total": {
+          "bytes": 2209347,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 1733120,
+          "requests": 5
+        },
+        "script": {
+          "bytes": 236768,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 228328,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 11131,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1813732,
+          "requests": 6
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 0,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 28404,
+      "mainThreadMs": 17.7,
+      "top": [
+        {
+          "entity": "cloudflare.com",
+          "bytes": 28404,
+          "mainThreadMs": 17.7,
+          "byType": {
+            "script": 28404
+          },
+          "typedBytes": 28404
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2154.4,
+      "byGroup": {
+        "scriptEvaluation": 1756.6,
+        "other": 254.8,
+        "scriptParseCompile": 63.1,
+        "garbageCollection": 33.6,
+        "styleLayout": 27.2,
+        "parseHTML": 11.4,
+        "paintCompositeRender": 7.7
+      },
+      "bootupMs": 1817.4,
+      "longTasks": 8,
+      "longestTaskMs": 558
+    },
+    "dom": {
+      "elements": 36,
+      "depth": 8,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 47719,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 4982,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "meta-refresh",
+          "title": "The document uses `<meta http-equiv=\"refresh\">`",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 16,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 3,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "weight": 4.043478260869565,
+          "nodes": 1
+        },
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has unsuccessful HTTP status code",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 768.8,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 38
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2399,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:02:58.873Z",
+      "runtimeMs": 12407.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "solid"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a63928c48a612ac2-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 40,
+    "passes": 2392,
+    "incomplete": 48,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 35,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "span[data-hk=\"s40001000\"]",
+            "snippet": "<span data-hk=\"s40001000\" class=\"heading-2xl transition-opacity duration-500 ease-in opacity-10\">NordVPN</span>"
+          },
+          {
+            "selector": "span[data-hk=\"s40001200\"]",
+            "snippet": "<span data-hk=\"s40001200\" class=\"heading-2xl transition-opacity duration-500 ease-in opacity-10\">is</span>"
+          },
+          {
+            "selector": "span[data-hk=\"s40001400\"]",
+            "snippet": "<span data-hk=\"s40001400\" class=\"heading-2xl transition-opacity duration-500 ease-in opacity-10\">about</span>"
+          },
+          {
+            "selector": "span[data-hk=\"s40001600\"]",
+            "snippet": "<span data-hk=\"s40001600\" class=\"heading-2xl transition-opacity duration-500 ease-in opacity-10\">being</span>"
+          },
+          {
+            "selector": "span[data-hk=\"s40001800\"]",
+            "snippet": "<span data-hk=\"s40001800\" class=\"heading-2xl transition-opacity duration-500 ease-in opacity-10\">in</span>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 4,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p[data-hk=\"s3000100\"]",
+            "snippet": "<p data-hk=\"s3000100\" class=\"flex gap-1\"><slot data-hk=\"s3000101\" name=\"IPText\"><astro-slot name=\"IPText\">Your IP:</astro-slot></slot><span data-hk=\"s3000102\">51.8.188.163</span></p>"
+          },
+          {
+            "selector": "p[data-hk=\"s3000200\"]",
+            "snippet": "<p data-hk=\"s3000200\" class=\"\">·</p>"
+          },
+          {
+            "selector": "span[data-hk=\"s3000501\"]",
+            "snippet": "<span data-hk=\"s3000501\" slot=\"statusText\"><!--$--><astro-slot name=\"statusText\">Your Status:</astro-slot><!--/--> </span>"
+          },
+          {
+            "selector": "a[data-ga-slug=\"Unprotected\"]",
+            "snippet": "<a data-ga-slug=\"Unprotected\" class=\"align-bottom transition-colors ease-out focus-visible:outline-none focus-visible:shadow-focus text-accent hover:text-accent-active active:text-accent\" href=\"/pric…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#DigitalThreats_04",
+            "snippet": "<aside data-section=\"DigitalThreats\" data-has-heading=\"false\" class=\"group/section has-[.overflow-layout]:overflow-hidden\" data-index=\"4\" id=\"DigitalThreats_04\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7938a214bcc1",
+        "nonce": "bd023d967ff6",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "60af54825488",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "MISS",
+          "last-modified": "Mon, 30 Nov 2026 07:06:34 GMT"
+        }
+      },
+      {
+        "hash": "60af54825488",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 30 Nov 2026 07:06:34 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

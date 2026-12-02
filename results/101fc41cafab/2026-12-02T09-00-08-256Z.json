@@ -1,0 +1,339 @@
+{
+  "url": "https://itsua.com/",
+  "name": "itsua.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796202008256,
+  "date": "2026-12-02T09:00:08.256Z",
+  "runId": "2026-12-02T08-58-07-871Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 30749,
+  "error": null,
+  "variance": {
+    "min": 93,
+    "max": 94,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://itsua.com/",
+    "finalUrl": "https://itsua.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 94,
+      "accessibility": 95,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1177,
+      "lcp": 1177,
+      "si": 1177,
+      "tbt": 288,
+      "tti": 4785,
+      "cls": 0,
+      "ttfb": 483,
+      "maxPotentialFid": 245,
+      "serverResponseTime": 33,
+      "networkRtt": 5.4,
+      "networkServerLatency": 33.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 34.8,
+      "elementRenderDelay": 158.7
+    },
+    "weight": {
+      "total": 701915,
+      "requests": 41,
+      "mainDocument": 30647,
+      "byType": {
+        "total": {
+          "bytes": 701915,
+          "requests": 41
+        },
+        "script": {
+          "bytes": 382719,
+          "requests": 11
+        },
+        "image": {
+          "bytes": 184119,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 55710,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 32139,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 30647,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 16581,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 369858,
+          "requests": 7
+        }
+      },
+      "scripts": 11,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 369899,
+      "mainThreadMs": 144.7,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 356345,
+          "mainThreadMs": 137,
+          "byType": {
+            "script": 356345
+          },
+          "typedBytes": 356345
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 6.7,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 3098,
+          "mainThreadMs": 1,
+          "byType": {
+            "script": 3098
+          },
+          "typedBytes": 3098
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 105,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 64,
+            "other": 41
+          },
+          "typedBytes": 105
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1284.3,
+      "byGroup": {
+        "scriptEvaluation": 546.8,
+        "other": 266.3,
+        "styleLayout": 252.7,
+        "scriptParseCompile": 103.4,
+        "paintCompositeRender": 79.4,
+        "parseHTML": 35.8
+      },
+      "bootupMs": 622.1,
+      "longTasks": 5,
+      "longestTaskMs": 245
+    },
+    "dom": {
+      "elements": 2069,
+      "depth": 13,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 146044,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10356,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 4140.400000000001,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failingNodes": 12,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 12
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 41
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2488.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:00:19.035Z",
+      "runtimeMs": 9046.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a639246719fdca70-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 12,
+    "passes": 2849,
+    "incomplete": 384,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 12,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-slug=\"blaze\"] > .deck-inner > .deck-back.bg-white.deck-face > .deck-facts > .deck-fact:nth-child(1) > .deck-sub",
+            "snippet": "<div class=\"deck-sub\" data-astro-cid-hdnhlen5=\"\">being updated daily</div>"
+          },
+          {
+            "selector": "div[data-slug=\"blaze\"] > .deck-inner > .deck-back.bg-white.deck-face > .deck-facts > .deck-fact:nth-child(2) > .deck-sub",
+            "snippet": "<div class=\"deck-sub\" data-astro-cid-hdnhlen5=\"\">collected from 4 sources</div>"
+          },
+          {
+            "selector": "div[data-slug=\"blaze\"] > .deck-inner > .deck-back.bg-white.deck-face > .deck-facts > .deck-fact:nth-child(3) > .deck-sub",
+            "snippet": "<div class=\"deck-sub\" data-astro-cid-hdnhlen5=\"\">extracted and categorized</div>"
+          },
+          {
+            "selector": "div[data-slug=\"99designs\"] > .deck-inner > .deck-back.bg-white.deck-face > .deck-facts > .deck-fact:nth-child(1) > .deck-sub",
+            "snippet": "<div class=\"deck-sub\" data-astro-cid-hdnhlen5=\"\">judged by paying clients</div>"
+          },
+          {
+            "selector": "div[data-slug=\"99designs\"] > .deck-inner > .deck-back.bg-white.deck-face > .deck-facts > .deck-fact:nth-child(2) > .deck-sub",
+            "snippet": "<div class=\"deck-sub\" data-astro-cid-hdnhlen5=\"\">99designs profile</div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9aa9eab639c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "9aa9eab639c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "9aa9eab639c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "9aa9eab639c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

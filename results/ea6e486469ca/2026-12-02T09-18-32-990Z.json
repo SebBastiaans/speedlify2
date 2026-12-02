@@ -1,0 +1,398 @@
+{
+  "url": "https://www.kleinanzeigen.de/",
+  "name": "www.kleinanzeigen.de",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796203112990,
+  "date": "2026-12-02T09:18:32.990Z",
+  "runId": "2026-12-02T08-58-07-871Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43625,
+  "error": null,
+  "variance": {
+    "min": 22,
+    "max": 48,
+    "spread": 26,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.kleinanzeigen.de/",
+    "finalUrl": "https://www.kleinanzeigen.de/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 47,
+      "accessibility": 88,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2841,
+      "lcp": 9593,
+      "si": 4312,
+      "tbt": 908,
+      "tti": 11247,
+      "cls": 0,
+      "ttfb": 686,
+      "maxPotentialFid": 472,
+      "serverResponseTime": 230,
+      "networkRtt": 4.3,
+      "networkServerLatency": 332.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 232.5,
+      "elementRenderDelay": 1147.4
+    },
+    "weight": {
+      "total": 1859944,
+      "requests": 107,
+      "mainDocument": 22816,
+      "byType": {
+        "total": {
+          "bytes": 1859944,
+          "requests": 106
+        },
+        "script": {
+          "bytes": 1191881,
+          "requests": 23
+        },
+        "image": {
+          "bytes": 537269,
+          "requests": 62
+        },
+        "stylesheet": {
+          "bytes": 99807,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 22816,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 8171,
+          "requests": 17
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 66218,
+          "requests": 4
+        }
+      },
+      "scripts": 24,
+      "stylesheets": 3,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 66239,
+      "mainThreadMs": 59,
+      "top": [
+        {
+          "entity": "Kameleoon",
+          "bytes": 52182,
+          "mainThreadMs": 36.9,
+          "byType": {
+            "script": 52182
+          },
+          "typedBytes": 52182
+        },
+        {
+          "entity": "adjust.com",
+          "bytes": 13819,
+          "mainThreadMs": 21.8,
+          "byType": {
+            "script": 13819
+          },
+          "typedBytes": 13819
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 217,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "script": 217
+          },
+          "typedBytes": 217
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 21,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 21
+          },
+          "typedBytes": 21
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4492.4,
+      "byGroup": {
+        "scriptEvaluation": 2287.3,
+        "other": 959.9,
+        "paintCompositeRender": 514.1,
+        "styleLayout": 306.8,
+        "scriptParseCompile": 301.5,
+        "garbageCollection": 74.3,
+        "parseHTML": 48.6
+      },
+      "bootupMs": 2539.8,
+      "longTasks": 15,
+      "longestTaskMs": 472
+    },
+    "dom": {
+      "elements": 806,
+      "depth": 11,
+      "maxChildren": 32
+    },
+    "waste": {
+      "unusedJsBytes": 532059,
+      "unusedCssBytes": 77751,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 14621,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1812,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 856555.2616666665,
+      "poorlyCachedCount": 53
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 23,
+      "failingNodes": 34,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 32
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 8
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 32
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 47
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2527,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:18:47.040Z",
+      "runtimeMs": 13060.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 38,
+    "passes": 825,
+    "incomplete": 16,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 32,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li:nth-child(1) > a[data-gaevent-direct=\"true\"][data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--imagecontainer[data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--itemimage > img",
+            "snippet": "<img src=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/168bcfd2-7ae1-4660-917f-9110f560219f?rule=$_2.AUTO\" srcset=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/168bcfd2-7ae1-4660-…"
+          },
+          {
+            "selector": "li:nth-child(2) > a[data-gaevent-direct=\"true\"][data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--imagecontainer[data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--itemimage > img",
+            "snippet": "<img src=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/d7/d706910f-d1a0-4ed0-9b8d-9653a72518f7?rule=$_2.AUTO\" srcset=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/d7/d706910f-d1a0-4ed0-…"
+          },
+          {
+            "selector": "li:nth-child(3) > a[data-gaevent-direct=\"true\"][data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--imagecontainer[data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--itemimage > img",
+            "snippet": "<img src=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ec49f3d-4a3e-4ae0-a9c6-98641486afae?rule=$_2.AUTO\" srcset=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ec49f3d-4a3e-4ae0-…"
+          },
+          {
+            "selector": "li:nth-child(4) > a[data-gaevent-direct=\"true\"][data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--imagecontainer[data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--itemimage > img",
+            "snippet": "<img src=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/3c/3ceef3fb-4de3-4d47-acc1-2fa73fd0fb27?rule=$_2.AUTO\" srcset=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/3c/3ceef3fb-4de3-4d47-…"
+          },
+          {
+            "selector": "li:nth-child(5) > a[data-gaevent-direct=\"true\"][data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--imagecontainer[data-gaevent=\"Homepage,GalleryVIPClick\"] > .adgallery--itemimage > img",
+            "snippet": "<img src=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fdfb4d3a-21cf-4346-bf9a-e163f2a924e2?rule=$_2.AUTO\" srcset=\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fdfb4d3a-21cf-4346-…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".headerbar--nav",
+            "snippet": "<div class=\"headerbar--nav\">"
+          },
+          {
+            "selector": "#headerbar-search-query",
+            "snippet": "<input id=\"headerbar-search-query\" type=\"text\" class=\"inputfield-iconized icon-search-gray600\" name=\"q\" placeholder=\"Was suchst du?\" value=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#gdpr-banner-accept",
+            "snippet": "<button aria-busy=\"false\" aria-disabled=\"false\" type=\"button\" id=\"gdpr-banner-accept\" data-testid=\"gdpr-banner-accept\" aria-label=\"Alle Cookies und Tra...\" class=\"inline-flex items-ce...\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".flyoutnav",
+            "snippet": "<nav class=\"flyoutnav\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1, maximum-scale=1, user-scalable=no\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".flyoutnav",
+            "snippet": "<nav class=\"flyoutnav\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "1de768e21a10",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "c94d10402915",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "d08b5c30d699",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8eb9c0c83384",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
