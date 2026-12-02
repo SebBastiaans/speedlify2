@@ -1,0 +1,321 @@
+{
+  "url": "https://www.acn.gov.it/",
+  "name": "www.acn.gov.it",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796203419224,
+  "date": "2026-12-02T09:23:39.224Z",
+  "runId": "2026-12-02T08-58-09-355Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 52822,
+  "error": null,
+  "variance": {
+    "min": 63,
+    "max": 67,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.acn.gov.it/",
+    "finalUrl": "https://www.acn.gov.it/portale/home",
+    "redirect": {
+      "from": "https://www.acn.gov.it/",
+      "to": "https://www.acn.gov.it/portale/home",
+      "chain": [
+        {
+          "url": "https://www.acn.gov.it/",
+          "status": 301
+        },
+        {
+          "url": "https://www.acn.gov.it/portale/home",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 64,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 42
+    },
+    "timings": {
+      "fcp": 3560,
+      "lcp": 6879,
+      "si": 3560,
+      "tbt": 32,
+      "tti": 21645,
+      "cls": 0.126,
+      "ttfb": 712,
+      "maxPotentialFid": 110,
+      "serverResponseTime": 99,
+      "networkRtt": 0,
+      "networkServerLatency": 129
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 201.8,
+      "resourceLoadDelay": 15.7,
+      "resourceLoadDuration": 560.9,
+      "elementRenderDelay": 48
+    },
+    "weight": {
+      "total": 6552501,
+      "requests": 128,
+      "mainDocument": 25876,
+      "byType": {
+        "total": {
+          "bytes": 6552501,
+          "requests": 127
+        },
+        "image": {
+          "bytes": 5454267,
+          "requests": 44
+        },
+        "script": {
+          "bytes": 661126,
+          "requests": 49
+        },
+        "font": {
+          "bytes": 196491,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 183089,
+          "requests": 14
+        },
+        "other": {
+          "bytes": 31652,
+          "requests": 13
+        },
+        "document": {
+          "bytes": 25876,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 154094,
+          "requests": 3
+        }
+      },
+      "scripts": 49,
+      "stylesheets": 14,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 154094,
+      "mainThreadMs": 13.8,
+      "top": [
+        {
+          "entity": "sogei.it",
+          "bytes": 154094,
+          "mainThreadMs": 13.8,
+          "byType": {
+            "script": 153536,
+            "other": 558
+          },
+          "typedBytes": 154094
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2368.6,
+      "byGroup": {
+        "other": 896.1,
+        "scriptEvaluation": 709.7,
+        "styleLayout": 344.8,
+        "scriptParseCompile": 152.4,
+        "paintCompositeRender": 149.9,
+        "parseHTML": 115.6
+      },
+      "bootupMs": 723.5,
+      "longTasks": 8,
+      "longestTaskMs": 207
+    },
+    "dom": {
+      "elements": 915,
+      "depth": 24,
+      "maxChildren": 18
+    },
+    "waste": {
+      "unusedJsBytes": 251482,
+      "unusedCssBytes": 157519,
+      "legacyJsBytes": 10640,
+      "duplicatedJsBytes": 45786,
+      "unminifiedJsBytes": 8270,
+      "unminifiedCssBytes": 27510,
+      "renderBlockingMs": 2448,
+      "renderBlockingCount": 21,
+      "poorlyCachedBytes": 153536,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 30,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 862.3,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 24
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2522.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:23:57.988Z",
+      "runtimeMs": 15217.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": 8,
+    "passes": 1225,
+    "incomplete": 20,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 5,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".hide-accessible",
+            "snippet": "<h2 class=\"hide-accessible sr-only\" role=\"heading\" aria-level=\"1\">Agenzia per la Cybersicurezza Nazionale</h2>"
+          },
+          {
+            "selector": "#header-top",
+            "snippet": "<header aria-label=\"Funzioni di servizio\" id=\"header-top\" class=\"\">"
+          },
+          {
+            "selector": ".footer-dark > .py-3.container > .gx-variable.align-items-center.row > .col",
+            "snippet": "<div class=\"col\"> <h1 class=\"fs-3\"><span class=\"visually-hidden\">Informazioni su </span>Agenzia per la<br> cybersicurezza nazionale</h1> </div>"
+          },
+          {
+            "selector": ".mt-4.gx-variable.row",
+            "snippet": "<div class=\"row gx-variable mt-4\">"
+          },
+          {
+            "selector": ".gx-variable.row:nth-child(3)",
+            "snippet": "<div class=\"row gx-variable\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 2,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_chpv_splide-carousel-news-hp-slide01",
+            "snippet": "<li class=\"splide__slide is-active is-visible\" id=\"_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_chpv_splide-carousel-news-hp-slide01\" role=\"tabpanel\" aria-roledescription=\"…"
+          },
+          {
+            "selector": "#_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_nbjf_splide-carousel-csirt-hp-slide01",
+            "snippet": "<li class=\"splide__slide is-active is-visible\" id=\"_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_nbjf_splide-carousel-csirt-hp-slide01\" role=\"tabpanel\" aria-roledescription=…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_chpv_splide-carousel-news-hp",
+            "snippet": "<div class=\"splide splide-4 splide--slide splide--ltr splide--draggable is-active is-overflow is-initialized\" id=\"_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_chpv_splide-c…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "487a1ad7783e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "487a1ad7783e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "487a1ad7783e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

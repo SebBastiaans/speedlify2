@@ -1,0 +1,431 @@
+{
+  "url": "https://hostpresto.com/",
+  "name": "hostpresto.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796201996069,
+  "date": "2026-12-02T08:59:56.069Z",
+  "runId": "2026-12-02T08-58-09-355Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 51673,
+  "error": null,
+  "variance": {
+    "min": 41,
+    "max": 44,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://hostpresto.com/",
+    "finalUrl": "https://hostpresto.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 42,
+      "accessibility": 95,
+      "best-practices": 58,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 3127,
+      "lcp": 11848,
+      "si": 5917,
+      "tbt": 1022,
+      "tti": 24464,
+      "cls": 0,
+      "ttfb": 706,
+      "maxPotentialFid": 317,
+      "serverResponseTime": 106,
+      "networkRtt": 4.6,
+      "networkServerLatency": 214
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 107.6,
+      "resourceLoadDelay": 111.9,
+      "resourceLoadDuration": 603.6,
+      "elementRenderDelay": 70.7
+    },
+    "weight": {
+      "total": 5373120,
+      "requests": 115,
+      "mainDocument": 292064,
+      "byType": {
+        "total": {
+          "bytes": 5336684,
+          "requests": 112
+        },
+        "script": {
+          "bytes": 2061457,
+          "requests": 40
+        },
+        "stylesheet": {
+          "bytes": 1855772,
+          "requests": 10
+        },
+        "image": {
+          "bytes": 1082144,
+          "requests": 40
+        },
+        "document": {
+          "bytes": 300577,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 29972,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 6762,
+          "requests": 18
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3814721,
+          "requests": 53
+        }
+      },
+      "scripts": 41,
+      "stylesheets": 10,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 7,
+      "bytes": 838674,
+      "mainThreadMs": 468.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 671169,
+          "mainThreadMs": 289.8,
+          "byType": {
+            "script": 671169
+          },
+          "typedBytes": 671169
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 96233,
+          "mainThreadMs": 55.7,
+          "byType": {
+            "script": 95264,
+            "other": 534,
+            "image": 435
+          },
+          "typedBytes": 96233
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 30822,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 850,
+            "font": 29972
+          },
+          "typedBytes": 30822
+        },
+        {
+          "entity": "Clarity",
+          "bytes": 27436,
+          "mainThreadMs": 115.8,
+          "byType": {
+            "script": 26602,
+            "other": 834
+          },
+          "typedBytes": 27436
+        },
+        {
+          "entity": "hostns.io",
+          "bytes": 6498,
+          "mainThreadMs": 5.3,
+          "byType": {
+            "script": 6498
+          },
+          "typedBytes": 6498
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 6559.9,
+      "byGroup": {
+        "scriptEvaluation": 3310.8,
+        "other": 1691.4,
+        "styleLayout": 759.2,
+        "paintCompositeRender": 436.9,
+        "scriptParseCompile": 217.2,
+        "parseHTML": 75.9,
+        "garbageCollection": 68.5
+      },
+      "bootupMs": 3243,
+      "longTasks": 13,
+      "longestTaskMs": 317
+    },
+    "dom": {
+      "elements": 2342,
+      "depth": 19,
+      "maxChildren": 227
+    },
+    "waste": {
+      "unusedJsBytes": 350833,
+      "unusedCssBytes": 46613,
+      "legacyJsBytes": 13335,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1520,
+      "renderBlockingCount": 8,
+      "poorlyCachedBytes": 126520.48750000002,
+      "poorlyCachedCount": 6
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 27,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "aria-command-name",
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 6
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 10
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 23,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 64
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2552,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:00:14.403Z",
+      "runtimeMs": 15217.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 21,
+    "passes": 1337,
+    "incomplete": 5,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 15,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".head > .center",
+            "snippet": "<div class=\"center\">"
+          },
+          {
+            "selector": ".banner__rating-count",
+            "snippet": "<div class=\"banner__rating-count\">Based on <span data-reviews-count=\"\">1,679</span> <a href=\"https://www.google.com/search?q=hostpresto+reviews\" class=\"banner__rating-link\" rel=\"noopener noreferrer\" …"
+          },
+          {
+            "selector": ".banner__content",
+            "snippet": "<div class=\"banner__content banner__content--light-green\">"
+          },
+          {
+            "selector": "#services",
+            "snippet": "<div class=\"service\" id=\"services\">"
+          },
+          {
+            "selector": ".center:nth-child(4)",
+            "snippet": "<div class=\"center\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 2,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".menu-overlay",
+            "snippet": "<label arial-label=\"Close mobile menu\" class=\"menu-overlay\" for=\"menu-toggler\" role=\"button\"></label>"
+          },
+          {
+            "selector": ".menu-btn",
+            "snippet": "<label arial-label=\"Toggle mobile menu\" class=\"menu-btn\" for=\"menu-toggler\" role=\"button\"></label>"
+          }
+        ]
+      },
+      {
+        "id": "aria-command-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "ARIA commands must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".menu-overlay",
+            "snippet": "<label arial-label=\"Close mobile menu\" class=\"menu-overlay\" for=\"menu-toggler\" role=\"button\"></label>"
+          },
+          {
+            "selector": ".menu-btn",
+            "snippet": "<label arial-label=\"Toggle mobile menu\" class=\"menu-btn\" for=\"menu-toggler\" role=\"button\"></label>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" class=\"js\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport-large",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Users should be able to zoom and scale the text up to 500%",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta content=\"width=device-width,initial-scale=1,maximum-scale=2,user-scalable=yes\" name=\"viewport\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9a76ad154c10",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6b0f0c42-47197\"",
+          "last-modified": "Tue, 01 Dec 2026 18:04:50 GMT"
+        }
+      },
+      {
+        "hash": "9a76ad154c10",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6b0f0c42-47197\"",
+          "last-modified": "Tue, 01 Dec 2026 18:04:50 GMT"
+        }
+      },
+      {
+        "hash": "9a76ad154c10",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6b0f0c42-47197\"",
+          "last-modified": "Tue, 01 Dec 2026 18:04:50 GMT"
+        }
+      },
+      {
+        "hash": "9a76ad154c10",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6b0f0c42-47197\"",
+          "last-modified": "Tue, 01 Dec 2026 18:04:50 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

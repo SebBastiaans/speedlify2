@@ -1,0 +1,385 @@
+{
+  "url": "https://geminicli.com/",
+  "name": "geminicli.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796201890484,
+  "date": "2026-12-02T08:58:10.484Z",
+  "runId": "2026-12-02T08-58-09-355Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 22139,
+  "error": null,
+  "variance": {
+    "min": 73,
+    "max": 74,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://geminicli.com/",
+    "finalUrl": "https://geminicli.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 73,
+      "accessibility": 91,
+      "best-practices": 100,
+      "seo": 83,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1524,
+      "lcp": 7457,
+      "si": 1524,
+      "tbt": 187,
+      "tti": 7465,
+      "cls": 0.005,
+      "ttfb": 603,
+      "maxPotentialFid": 153,
+      "serverResponseTime": 3,
+      "networkRtt": 0.2,
+      "networkServerLatency": 20.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.9,
+      "resourceLoadDelay": 11.1,
+      "resourceLoadDuration": 40.2,
+      "elementRenderDelay": 183.8
+    },
+    "weight": {
+      "total": 1214264,
+      "requests": 25,
+      "mainDocument": 7216,
+      "byType": {
+        "total": {
+          "bytes": 1210260,
+          "requests": 24
+        },
+        "image": {
+          "bytes": 511790,
+          "requests": 8
+        },
+        "font": {
+          "bytes": 481273,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 186125,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 23856,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 7216,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 652984,
+          "requests": 9
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 6,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 652984,
+      "mainThreadMs": 74.4,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 488063,
+          "mainThreadMs": 1.2,
+          "byType": {
+            "stylesheet": 6790,
+            "font": 481273
+          },
+          "typedBytes": 488063
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 164921,
+          "mainThreadMs": 73.2,
+          "byType": {
+            "script": 164921
+          },
+          "typedBytes": 164921
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1137.6,
+      "byGroup": {
+        "other": 594.4,
+        "scriptEvaluation": 283.9,
+        "styleLayout": 143.4,
+        "scriptParseCompile": 70.3,
+        "parseHTML": 23.2,
+        "paintCompositeRender": 22.5
+      },
+      "bootupMs": 347.4,
+      "longTasks": 4,
+      "longestTaskMs": 293
+    },
+    "dom": {
+      "elements": 143,
+      "depth": 14,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 74179,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 921,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 440048.0000000001,
+      "poorlyCachedCount": 13
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 25,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2493.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T08:58:19.119Z",
+      "runtimeMs": 6381.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.16.16",
+      "source": "meta",
+      "raw": "Astro v5.16.16"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.16.16",
+        "Starlight v0.36.1"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "x-served-by": "cache-chi-kmdw8640067-CHI"
+    },
+    "violations": 7,
+    "passes": 120,
+    "incomplete": 6,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".tagline-image",
+            "snippet": "<img class=\"tagline-image astro-m4ig3dvs\" src=\"/icon.png\">"
+          },
+          {
+            "selector": "img[src$=\"gemini-cli-home.svg\"]",
+            "snippet": "<img src=\"/assets/gemini-cli-home.svg\" class=\"astro-m4ig3dvs\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".announcement-banner",
+            "snippet": "<div class=\"announcement-banner astro-yriad4ts\">"
+          },
+          {
+            "selector": ".mr-2",
+            "snippet": "<div class=\"mr-2 astro-uz2wdcl7\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".links-and-menu",
+            "snippet": "<div class=\"links-and-menu is-home astro-3ef6ksr2\" role=\"button\" aria-label=\"Open navigation menu\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".feedback-link",
+            "snippet": "<a href=\"https://github.com/google-gemini/gemini-cli/issues/new?template=website_issue.yml&url=https%3A%2F%2Fgeminicli.com%2F\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"feedback-link astro-3ef…"
+          }
+        ]
+      },
+      {
+        "id": "nested-interactive",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Interactive controls must not be nested",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".links-and-menu",
+            "snippet": "<div class=\"links-and-menu is-home astro-3ef6ksr2\" role=\"button\" aria-label=\"Open navigation menu\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "67b97f1e2d9d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6e81b68b0cf5be298cee3f1376a94775705f44bb2c0625b17e6e99e404de07d9-br\"",
+          "last-modified": "Fri, 16 Oct 2026 02:36:07 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "67b97f1e2d9d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6e81b68b0cf5be298cee3f1376a94775705f44bb2c0625b17e6e99e404de07d9-br\"",
+          "last-modified": "Fri, 16 Oct 2026 02:36:07 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "67b97f1e2d9d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6e81b68b0cf5be298cee3f1376a94775705f44bb2c0625b17e6e99e404de07d9-br\"",
+          "last-modified": "Fri, 16 Oct 2026 02:36:07 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "67b97f1e2d9d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6e81b68b0cf5be298cee3f1376a94775705f44bb2c0625b17e6e99e404de07d9-br\"",
+          "last-modified": "Fri, 16 Oct 2026 02:36:07 GMT",
+          "x-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
