@@ -1,0 +1,360 @@
+{
+  "url": "https://maxjapan.adobe.com/",
+  "name": "maxjapan.adobe.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796201933412,
+  "date": "2026-12-02T08:58:53.412Z",
+  "runId": "2026-12-02T08-58-07-799Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 72165,
+  "error": null,
+  "variance": {
+    "min": 14,
+    "max": 16,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://maxjapan.adobe.com/",
+    "finalUrl": "https://maxjapan.adobe.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 15,
+      "accessibility": 95,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 8
+    },
+    "timings": {
+      "fcp": 3818,
+      "lcp": 10912,
+      "si": 4918,
+      "tbt": 1941,
+      "tti": 42312,
+      "cls": 0.514,
+      "ttfb": 602,
+      "maxPotentialFid": 793,
+      "serverResponseTime": 157,
+      "networkRtt": 155.4,
+      "networkServerLatency": 97
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 471.9,
+      "resourceLoadDelay": 487.6,
+      "resourceLoadDuration": 1096,
+      "elementRenderDelay": 70.4
+    },
+    "weight": {
+      "total": 12860037,
+      "requests": 249,
+      "mainDocument": 139305,
+      "byType": {
+        "total": {
+          "bytes": 12843327,
+          "requests": 239
+        },
+        "image": {
+          "bytes": 9556156,
+          "requests": 93
+        },
+        "script": {
+          "bytes": 2031888,
+          "requests": 65
+        },
+        "font": {
+          "bytes": 970014,
+          "requests": 36
+        },
+        "document": {
+          "bytes": 144656,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 134784,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 5829,
+          "requests": 39
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2666234,
+          "requests": 167
+        }
+      },
+      "scripts": 66,
+      "stylesheets": 3,
+      "fonts": 37
+    },
+    "thirdParty": {
+      "count": 19,
+      "bytes": 2622231,
+      "mainThreadMs": 1128.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 965653,
+          "mainThreadMs": 564.5,
+          "byType": {
+            "script": 965642,
+            "image": 11
+          },
+          "typedBytes": 965653
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 772368,
+          "mainThreadMs": 2.4,
+          "byType": {
+            "stylesheet": 61984,
+            "font": 710384
+          },
+          "typedBytes": 772368
+        },
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 222116,
+          "mainThreadMs": 199.6,
+          "byType": {
+            "script": 221568,
+            "other": 548
+          },
+          "typedBytes": 222116
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 206479,
+          "mainThreadMs": 82,
+          "byType": {
+            "script": 206462,
+            "image": 17
+          },
+          "typedBytes": 206479
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 162136,
+          "mainThreadMs": 84.5,
+          "byType": {
+            "script": 161184,
+            "other": 952
+          },
+          "typedBytes": 162136
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7454,
+      "byGroup": {
+        "scriptEvaluation": 4343.3,
+        "other": 1100.7,
+        "styleLayout": 1009.4,
+        "scriptParseCompile": 637.4,
+        "paintCompositeRender": 239.3,
+        "garbageCollection": 73.8,
+        "parseHTML": 50.2
+      },
+      "bootupMs": 4639.7,
+      "longTasks": 20,
+      "longestTaskMs": 793
+    },
+    "dom": {
+      "elements": 620,
+      "depth": 18,
+      "maxChildren": 29
+    },
+    "waste": {
+      "unusedJsBytes": 737842,
+      "unusedCssBytes": 116038,
+      "legacyJsBytes": 28629,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2265,
+      "unminifiedCssBytes": 6433,
+      "renderBlockingMs": 2907,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 10436383.760000002,
+      "poorlyCachedCount": 93
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 30,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 22
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 67,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 32
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2536.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T08:59:19.024Z",
+      "runtimeMs": 19960.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Apache",
+      "detailIcon": "Apache",
+      "source": "server"
+    },
+    "headers": {
+      "server": "Apache"
+    },
+    "violations": 2,
+    "passes": 846,
+    "incomplete": 3,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".MenuBtn",
+            "snippet": "<button class=\"MenuBtn\" aria-expanded=\"false\"></button>"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport-large",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Users should be able to zoom and scale the text up to 500%",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,minimum-scale=1.0,maximum-scale=2.0,initial-scale=1.0\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c63ff9942436",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Thu, 13 Feb 2025 10:33:10 GMT"
+        }
+      },
+      {
+        "hash": "c63ff9942436",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Thu, 13 Feb 2025 10:33:10 GMT"
+        }
+      },
+      {
+        "hash": "c63ff9942436",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Thu, 13 Feb 2025 10:33:10 GMT"
+        }
+      },
+      {
+        "hash": "c63ff9942436",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Thu, 13 Feb 2025 10:33:10 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

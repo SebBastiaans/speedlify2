@@ -1,0 +1,383 @@
+{
+  "url": "https://visible.vc/",
+  "name": "visible.vc",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796202636124,
+  "date": "2026-12-02T09:10:36.124Z",
+  "runId": "2026-12-02T08-58-07-799Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 79420,
+  "error": null,
+  "variance": {
+    "min": 40,
+    "max": 47,
+    "spread": 7,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://visible.vc/",
+    "finalUrl": "https://visible.vc/home-b/",
+    "redirect": {
+      "from": "https://visible.vc/",
+      "to": "https://visible.vc/home-b",
+      "chain": [
+        {
+          "url": "https://visible.vc/",
+          "status": 200
+        },
+        {
+          "url": "https://visible.vc/home-b/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 41,
+      "accessibility": 96,
+      "best-practices": 77,
+      "seo": 61,
+      "agentic-browsing": 59
+    },
+    "timings": {
+      "fcp": 1216,
+      "lcp": 8147,
+      "si": 3979,
+      "tbt": 1783,
+      "tti": 13154,
+      "cls": 0.15,
+      "ttfb": 615,
+      "maxPotentialFid": 335,
+      "serverResponseTime": 3,
+      "networkRtt": 9.1,
+      "networkServerLatency": 108
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 6.3,
+      "elementRenderDelay": 453.4
+    },
+    "weight": {
+      "total": 1164369,
+      "requests": 119,
+      "mainDocument": 28712,
+      "byType": {
+        "total": {
+          "bytes": 1133347,
+          "requests": 109
+        },
+        "script": {
+          "bytes": 703153,
+          "requests": 51
+        },
+        "other": {
+          "bytes": 247889,
+          "requests": 38
+        },
+        "stylesheet": {
+          "bytes": 73280,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 56920,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 37824,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 14281,
+          "requests": 11
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1032142,
+          "requests": 86
+        }
+      },
+      "scripts": 53,
+      "stylesheets": 6,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 12,
+      "bytes": 2246562,
+      "mainThreadMs": 665,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 815588,
+          "mainThreadMs": 234.9,
+          "byType": {
+            "script": 815588
+          },
+          "typedBytes": 815588
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 414071,
+          "mainThreadMs": 89.7,
+          "byType": {
+            "script": 410617,
+            "other": 2206,
+            "image": 1248
+          },
+          "typedBytes": 414071
+        },
+        {
+          "entity": "Hotjar",
+          "bytes": 400728,
+          "mainThreadMs": 210.4,
+          "byType": {
+            "script": 399388,
+            "other": 1340
+          },
+          "typedBytes": 400728
+        },
+        {
+          "entity": "Intercom",
+          "bytes": 248851,
+          "mainThreadMs": 90.7,
+          "byType": {
+            "script": 231854,
+            "other": 4518,
+            "image": 12479
+          },
+          "typedBytes": 248851
+        },
+        {
+          "entity": "openai.com",
+          "bytes": 155982,
+          "mainThreadMs": 15,
+          "byType": {
+            "script": 155670,
+            "other": 312
+          },
+          "typedBytes": 155982
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7121.7,
+      "byGroup": {
+        "scriptEvaluation": 4005.7,
+        "other": 1287,
+        "scriptParseCompile": 977.1,
+        "styleLayout": 528,
+        "garbageCollection": 163.2,
+        "paintCompositeRender": 97.2,
+        "parseHTML": 63.5
+      },
+      "bootupMs": 4714.2,
+      "longTasks": 20,
+      "longestTaskMs": 335
+    },
+    "dom": {
+      "elements": 726,
+      "depth": 18,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 368767,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 3783,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 14992.516666666666,
+      "poorlyCachedCount": 16
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 4
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 9
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "weight": 4.043478260869565,
+          "nodes": 1
+        },
+        {
+          "id": "canonical",
+          "title": "Document does not have a valid `rel=canonical`",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1815.6,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 54
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2522,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:10:48.009Z",
+      "runtimeMs": 55228.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::bfjjm-1796202712355-812af40d08d8"
+    },
+    "violations": 4,
+    "passes": 293,
+    "incomplete": 6,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".gap-3.items-center.flex > .flex:nth-child(1)",
+            "snippet": "<a class=\"flex\" href=\"https://claude.ai/directory/visible\">"
+          },
+          {
+            "selector": ".gap-3.items-center.flex > .flex:nth-child(2)",
+            "snippet": "<a class=\"flex\" href=\"https://chatgpt.com/plugins/plugin_asdk_app_694a976d89d48191818a4e3f3ff051c5\">"
+          },
+          {
+            "selector": ".gap-3.items-center.flex > .flex:nth-child(3)",
+            "snippet": "<a class=\"flex\" href=\"https://www.linkedin.com/company/visible-vc/\">"
+          },
+          {
+            "selector": ".gap-3.items-center.flex > .flex:nth-child(4)",
+            "snippet": "<a class=\"flex\" href=\"https://www.youtube.com/channel/UC8orNc5UAyGQKKfiX8INsSg\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "92b83e8ae8ef",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "27691",
+          "etag": "W/\"57cccf8a5fde2c6fcb7bf4cba051a445\"",
+          "last-modified": "Wed, 02 Dec 2026 01:29:06 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "92b83e8ae8ef",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "27702",
+          "etag": "W/\"57cccf8a5fde2c6fcb7bf4cba051a445\"",
+          "last-modified": "Wed, 02 Dec 2026 01:29:06 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "92b83e8ae8ef",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "27757",
+          "etag": "W/\"57cccf8a5fde2c6fcb7bf4cba051a445\"",
+          "last-modified": "Wed, 02 Dec 2026 01:29:06 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

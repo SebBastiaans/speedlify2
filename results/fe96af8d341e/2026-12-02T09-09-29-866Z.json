@@ -1,0 +1,316 @@
+{
+  "url": "https://system76.com/tech-docs",
+  "name": "system76.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796202569866,
+  "date": "2026-12-02T09:09:29.866Z",
+  "runId": "2026-12-02T08-58-07-799Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24900,
+  "error": null,
+  "variance": {
+    "min": 98,
+    "max": 99,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://system76.com/tech-docs",
+    "finalUrl": "https://system76.com/tech-docs",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 911,
+      "lcp": 911,
+      "si": 911,
+      "tbt": 177,
+      "tti": 3018,
+      "cls": 0,
+      "ttfb": 611,
+      "maxPotentialFid": 160,
+      "serverResponseTime": 15,
+      "networkRtt": 2.7,
+      "networkServerLatency": 20.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 59.3,
+      "elementRenderDelay": 64.5
+    },
+    "weight": {
+      "total": 320784,
+      "requests": 14,
+      "mainDocument": 13472,
+      "byType": {
+        "total": {
+          "bytes": 320784,
+          "requests": 14
+        },
+        "script": {
+          "bytes": 230335,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 49753,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 13472,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 12972,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 8791,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 5461,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 203228,
+          "requests": 3
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 203228,
+      "mainThreadMs": 71.4,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 202118,
+          "mainThreadMs": 71.4,
+          "byType": {
+            "script": 202118
+          },
+          "typedBytes": 202118
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 555,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 555
+          },
+          "typedBytes": 555
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 555,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 555
+          },
+          "typedBytes": 555
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 575.9,
+      "byGroup": {
+        "scriptEvaluation": 295.9,
+        "other": 152.8,
+        "scriptParseCompile": 51.7,
+        "styleLayout": 34.7,
+        "parseHTML": 34.6,
+        "paintCompositeRender": 6.2
+      },
+      "bootupMs": 329,
+      "longTasks": 2,
+      "longestTaskMs": 160
+    },
+    "dom": {
+      "elements": 2102,
+      "depth": 16,
+      "maxChildren": 74
+    },
+    "waste": {
+      "unusedJsBytes": 80819,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 23,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 30
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2558,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:09:31.154Z",
+      "runtimeMs": 7511.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.4",
+      "source": "meta",
+      "raw": "Astro v7.4.4"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.4",
+        "Starlight v0.42.8"
+      ],
+      "marks": [
+        "astro",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "amazons3",
+      "name": "Amazon S3",
+      "icon": "Amazon",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AmazonS3",
+      "via": "1.1 bcb262a3e951c47276ddeac5e3baf150.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "UJ-fgHYM3t-S-gnnqZEhDREmBaLhmHQnnvoeBAHBrLLdfKmTpxgYBg=="
+    },
+    "violations": 0,
+    "passes": 373,
+    "incomplete": 0,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fe388b649fd9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "68261",
+          "etag": "W/\"b7d9dd058f73b42912b675d0f98cd2f2\"",
+          "last-modified": "Wed, 18 Nov 2026 16:49:20 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "fe388b649fd9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "68269",
+          "etag": "W/\"b7d9dd058f73b42912b675d0f98cd2f2\"",
+          "last-modified": "Wed, 18 Nov 2026 16:49:20 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "fe388b649fd9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "68276",
+          "etag": "W/\"b7d9dd058f73b42912b675d0f98cd2f2\"",
+          "last-modified": "Wed, 18 Nov 2026 16:49:20 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "fe388b649fd9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "68283",
+          "etag": "W/\"b7d9dd058f73b42912b675d0f98cd2f2\"",
+          "last-modified": "Wed, 18 Nov 2026 16:49:20 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

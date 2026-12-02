@@ -1,0 +1,424 @@
+{
+  "url": "https://www.pmg.com/",
+  "name": "www.pmg.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796203403812,
+  "date": "2026-12-02T09:23:23.812Z",
+  "runId": "2026-12-02T08-58-07-799Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 42589,
+  "error": null,
+  "variance": {
+    "min": 63,
+    "max": 72,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.pmg.com/",
+    "finalUrl": "https://www.pmg.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 64,
+      "accessibility": 97,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2049,
+      "lcp": 3311,
+      "si": 3898,
+      "tbt": 1346,
+      "tti": 15262,
+      "cls": 0,
+      "ttfb": 611,
+      "maxPotentialFid": 327,
+      "serverResponseTime": 2,
+      "networkRtt": 98.8,
+      "networkServerLatency": 355.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 3.9,
+      "resourceLoadDelay": 28.8,
+      "resourceLoadDuration": 30.9,
+      "elementRenderDelay": 120.4
+    },
+    "weight": {
+      "total": 3364793,
+      "requests": 134,
+      "mainDocument": 83873,
+      "byType": {
+        "total": {
+          "bytes": 3364793,
+          "requests": 134
+        },
+        "script": {
+          "bytes": 1436203,
+          "requests": 44
+        },
+        "media": {
+          "bytes": 1322083,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 299586,
+          "requests": 61
+        },
+        "font": {
+          "bytes": 162660,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 83873,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 60388,
+          "requests": 24
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3051349,
+          "requests": 100
+        }
+      },
+      "scripts": 44,
+      "stylesheets": 0,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 14,
+      "bytes": 3047518,
+      "mainThreadMs": 561,
+      "top": [
+        {
+          "entity": "ctfassets.net",
+          "bytes": 1474848,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 152765,
+            "media": 1322083
+          },
+          "typedBytes": 1474848
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 541885,
+          "mainThreadMs": 269.1,
+          "byType": {
+            "script": 541885
+          },
+          "typedBytes": 541885
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 333213,
+          "mainThreadMs": 65.1,
+          "byType": {
+            "script": 160331,
+            "other": 51252,
+            "image": 121630
+          },
+          "typedBytes": 333213
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 306208,
+          "mainThreadMs": 87.7,
+          "byType": {
+            "script": 300632,
+            "other": 2758,
+            "image": 2818
+          },
+          "typedBytes": 306208
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 261758,
+          "mainThreadMs": 103.7,
+          "byType": {
+            "script": 261738,
+            "image": 20
+          },
+          "typedBytes": 261758
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 9018.9,
+      "byGroup": {
+        "other": 2697.1,
+        "scriptEvaluation": 2669.9,
+        "styleLayout": 1790.2,
+        "paintCompositeRender": 1163.3,
+        "scriptParseCompile": 455.3,
+        "parseHTML": 181.7,
+        "garbageCollection": 61.4
+      },
+      "bootupMs": 2964.1,
+      "longTasks": 20,
+      "longestTaskMs": 327
+    },
+    "dom": {
+      "elements": 2157,
+      "depth": 17,
+      "maxChildren": 39
+    },
+    "waste": {
+      "unusedJsBytes": 528380,
+      "unusedCssBytes": 50158,
+      "legacyJsBytes": 33574,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 764,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 641236.3458333334,
+      "poorlyCachedCount": 14
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 31,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 4
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 15
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 71
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2509,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:23:37.679Z",
+      "runtimeMs": 12940
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.16.5",
+      "source": "meta",
+      "raw": "Astro v5.16.5"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.16.5"
+      ],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::iad1::wfs52-1796203442716-077140dffccd"
+    },
+    "violations": 9,
+    "passes": 2698,
+    "incomplete": 110,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[aria-label=\"Explore Our Capabilities\"]",
+            "snippet": "<a data-theme=\"primary\" aria-label=\"Explore Our Capabilities\" data-reveal=\"block\" data-reveal-delay=\"0.7s\" class=\"_root_1v88f_1 _root_mhmp5_3 _primary_mhmp5_112 _dark_mhmp5_108 button-lg _cta_fv70l_1…"
+          },
+          {
+            "selector": "a[aria-label=\"Explore Team & Culture\"]",
+            "snippet": "<a data-theme=\"primary\" aria-label=\"Explore Team & Culture\" data-reveal=\"block\" data-reveal-delay=\"0.7s\" class=\"_root_1v88f_1 _root_mhmp5_3 _primary_mhmp5_112 _dark_mhmp5_108 button-lg _cta_fv70l_11\"…"
+          },
+          {
+            "selector": "a[aria-label=\"Explore the About Page\"]",
+            "snippet": "<a data-theme=\"primary\" aria-label=\"Explore the About Page\" data-reveal=\"block\" data-reveal-delay=\"0.7s\" class=\"_root_1v88f_1 _root_mhmp5_3 _primary_mhmp5_112 _dark_mhmp5_108 button-lg _cta_fv70l_11\"…"
+          },
+          {
+            "selector": "._carouselItem_1t6w1_21._item_nc897_15:nth-child(1) > pmg-shape-image-card > ._content_j6dyq_59 > ._cta_j6dyq_74._root_1v88f_1[data-theme=\"secondary\"]",
+            "snippet": "<a data-theme=\"secondary\" aria-label=\"PMG to Debut ‘AI & T...\" class=\"_root_1v88f_1 _root_...\" href=\"/insights-and-news/p...\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#onetrust-accept-btn-handler",
+            "snippet": "<button id=\"onetrust-accept-btn-handler\">Accept All Cookies</button>"
+          },
+          {
+            "selector": "#onetrust-reject-all-handler",
+            "snippet": "<button id=\"onetrust-reject-all-handler\">Reject Optional Cookies</button>"
+          },
+          {
+            "selector": "#onetrust-pc-btn-handler",
+            "snippet": "<button id=\"onetrust-pc-btn-handler\" aria-label=\"Cookies Settings, Opens the preference center dialog\" aria-haspopup=\"dialog\">Cookies Settings</button>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "pmg-hero-headline-with-media",
+            "snippet": "<pmg-hero-headline-with-media class=\"_root_fugw5_3\" aria-labelledby=\"pmg-hero-headline-with-media-scbmjn8h\" role=\"region\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#onetrust-banner-sdk",
+            "snippet": "<div id=\"onetrust-banner-sdk\" class=\"otFloatingFlat ot-bottom-left ot-wo-title\" tabindex=\"0\" aria-label=\"Privacy\" aria-describedby=\"onetrust-policy-text\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "5599da6582ac",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "5599da6582ac",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "25",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "5599da6582ac",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "38",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "5599da6582ac",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "50",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

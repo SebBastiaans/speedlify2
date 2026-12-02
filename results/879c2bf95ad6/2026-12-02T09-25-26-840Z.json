@@ -1,0 +1,422 @@
+{
+  "url": "https://www.rollins.edu/",
+  "name": "www.rollins.edu",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796203526840,
+  "date": "2026-12-02T09:25:26.840Z",
+  "runId": "2026-12-02T08-58-07-799Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 70788,
+  "error": null,
+  "variance": {
+    "min": 39,
+    "max": 63,
+    "spread": 24,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.rollins.edu/",
+    "finalUrl": "https://www.rollins.edu/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 62,
+      "accessibility": 92,
+      "best-practices": 77,
+      "seo": 85,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 913,
+      "lcp": 913,
+      "si": 9999,
+      "tbt": 2559,
+      "tti": 37787,
+      "cls": 0,
+      "ttfb": 613,
+      "maxPotentialFid": 639,
+      "serverResponseTime": 3,
+      "networkRtt": 67.5,
+      "networkServerLatency": 1519.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.9,
+      "elementRenderDelay": 112.5
+    },
+    "weight": {
+      "total": 6885812,
+      "requests": 660,
+      "mainDocument": 12859,
+      "byType": {
+        "total": {
+          "bytes": 6870364,
+          "requests": 656
+        },
+        "script": {
+          "bytes": 3962473,
+          "requests": 533
+        },
+        "image": {
+          "bytes": 1961915,
+          "requests": 34
+        },
+        "font": {
+          "bytes": 743425,
+          "requests": 17
+        },
+        "stylesheet": {
+          "bytes": 106953,
+          "requests": 14
+        },
+        "document": {
+          "bytes": 69022,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 26576,
+          "requests": 51
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 6486775,
+          "requests": 635
+        }
+      },
+      "scripts": 533,
+      "stylesheets": 14,
+      "fonts": 17
+    },
+    "thirdParty": {
+      "count": 25,
+      "bytes": 3140156,
+      "mainThreadMs": 2242.6,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 1232461,
+          "mainThreadMs": 562.2,
+          "byType": {
+            "script": 1232461
+          },
+          "typedBytes": 1232461
+        },
+        {
+          "entity": "sanity.io",
+          "bytes": 373775,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 373775
+          },
+          "typedBytes": 373775
+        },
+        {
+          "entity": "audioeye.com",
+          "bytes": 308375,
+          "mainThreadMs": 1122.7,
+          "byType": {
+            "script": 294811,
+            "stylesheet": 12323,
+            "font": 1120,
+            "other": 121
+          },
+          "typedBytes": 308375
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 297483,
+          "mainThreadMs": 215.6,
+          "byType": {
+            "script": 297483
+          },
+          "typedBytes": 297483
+        },
+        {
+          "entity": "heyhalda.com",
+          "bytes": 244973,
+          "mainThreadMs": 52.1,
+          "byType": {
+            "script": 239191,
+            "other": 5782
+          },
+          "typedBytes": 244973
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 12187,
+      "byGroup": {
+        "scriptEvaluation": 9104.4,
+        "other": 1144.8,
+        "scriptParseCompile": 956.6,
+        "styleLayout": 594.3,
+        "garbageCollection": 232.6,
+        "paintCompositeRender": 94.7,
+        "parseHTML": 59.5
+      },
+      "bootupMs": 9700.9,
+      "longTasks": 20,
+      "longestTaskMs": 639
+    },
+    "dom": {
+      "elements": 703,
+      "depth": 14,
+      "maxChildren": 55
+    },
+    "waste": {
+      "unusedJsBytes": 1044212,
+      "unusedCssBytes": 26610,
+      "legacyJsBytes": 75026,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2493,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 2144164.633541667,
+      "poorlyCachedCount": 51
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 29,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 38
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 81
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2523,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T09:26:10.795Z",
+      "runtimeMs": 21898.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.0",
+      "source": "meta",
+      "raw": "Astro v7.4.0"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.0"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "amazons3",
+      "name": "Amazon S3",
+      "icon": "Amazon",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AmazonS3",
+      "via": "1.1 61c1975e6aa05b258b8f9dc4d26c4eba.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "XzwTIctKYLIsoohD-ovbt1vxwZ8Rh7lGngAeR-MKF-Bbz2wPzNmJpQ=="
+    },
+    "violations": 8,
+    "passes": 904,
+    "incomplete": 29,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 4,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#hs-eu-policy-wording",
+            "snippet": "<div id=\"hs-eu-policy-wording\">"
+          },
+          {
+            "selector": ".focus\\:not-sr-only",
+            "snippet": "<a href=\"#main-content\" class=\"sr-only focus:not-sr-only focus:absolute focus:z-[10000] focus:bg-white focus:px-4 focus:py-2 focus:font-bold focus:text-blue-800\">Skip to main content</a>"
+          },
+          {
+            "selector": "#banners",
+            "snippet": "<div id=\"banners\" class=\"banners\">"
+          },
+          {
+            "selector": "img[width=\"1\"]",
+            "snippet": "<img src=\"https://arttrk.com/pixel/?ad_log=referer&amp;action=lead&amp;pixid=6d7f5123-c92f-403d-9970-5048f2a8bbf3\" width=\"1\" height=\"1\" border=\"0\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#toggle-menu",
+            "snippet": "<button type=\"button\" id=\"toggle-menu\" class=\"header__hamburger\" aria-controls=\"mobile-menu-wrapper\" aria-label=\"Menu\" aria-haspopup=\"dialog\"> Toggle Menu </button>"
+          },
+          {
+            "selector": "#virtualtour_iframe_0 >>> #href",
+            "snippet": "<a class=\"YouVisitThreeSixtyAd...\" aria-label=\"Explore Our Campus N...\" alt=\"Explore Our Campus N...\" id=\"href\" href=\"https://www.youvisit...\" style=\"width:100%;height:10...\" onmouseover=\"_onmouseove…"
+          },
+          {
+            "selector": "#halda-hub-medallion-container #halda-hub-medallion",
+            "snippet": "<button id=\"halda-hub-medallion\" aria-label=\"Toggle Personalized ...\" style=\" all: unset; ...\" onmouseover=\"this.style.transform...\" onmouseout=\"this.style.transform...\" aria-haspopup=\"dialog\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[width=\"1\"]",
+            "snippet": "<img src=\"https://arttrk.com/pixel/?ad_log=referer&amp;action=lead&amp;pixid=6d7f5123-c92f-403d-9970-5048f2a8bbf3\" width=\"1\" height=\"1\" border=\"0\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fc3daac47668",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "57138",
+          "etag": "W/\"bfb6b6031fc0d20934be1ef3035928fb\"",
+          "last-modified": "Tue, 01 Dec 2026 17:28:01 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "fc3daac47668",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "57159",
+          "etag": "W/\"bfb6b6031fc0d20934be1ef3035928fb\"",
+          "last-modified": "Tue, 01 Dec 2026 17:28:01 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "fc3daac47668",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "57180",
+          "etag": "W/\"bfb6b6031fc0d20934be1ef3035928fb\"",
+          "last-modified": "Tue, 01 Dec 2026 17:28:01 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "fc3daac47668",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "57201",
+          "etag": "W/\"bfb6b6031fc0d20934be1ef3035928fb\"",
+          "last-modified": "Tue, 01 Dec 2026 17:28:01 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
