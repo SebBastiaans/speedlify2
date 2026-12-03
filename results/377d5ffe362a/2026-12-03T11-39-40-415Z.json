@@ -1,0 +1,364 @@
+{
+  "url": "https://www.solid-toast.com/",
+  "name": "www.solid-toast.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796297980415,
+  "date": "2026-12-03T11:39:40.415Z",
+  "runId": "2026-12-03T11-29-19-856Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 20660,
+  "error": null,
+  "variance": {
+    "min": 79,
+    "max": 83,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.solid-toast.com/",
+    "finalUrl": "https://www.solid-toast.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 81,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2321,
+      "lcp": 4389,
+      "si": 2321,
+      "tbt": 116,
+      "tti": 4874,
+      "cls": 0.003,
+      "ttfb": 639,
+      "maxPotentialFid": 282,
+      "serverResponseTime": 33,
+      "networkRtt": 0.1,
+      "networkServerLatency": 48.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 34.2,
+      "resourceLoadDelay": 13.6,
+      "resourceLoadDuration": 98.6,
+      "elementRenderDelay": 26
+    },
+    "weight": {
+      "total": 802250,
+      "requests": 18,
+      "mainDocument": 7623,
+      "byType": {
+        "total": {
+          "bytes": 730358,
+          "requests": 16
+        },
+        "image": {
+          "bytes": 449549,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 171256,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 51145,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 44473,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 7623,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 6312,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 217005,
+          "requests": 7
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 3,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 217005,
+      "mainThreadMs": 0.2,
+      "top": [
+        {
+          "entity": "Unpkg",
+          "bytes": 171256,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 171256
+          },
+          "typedBytes": 171256
+        },
+        {
+          "entity": "Adobe TypeKit",
+          "bytes": 45487,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1014,
+            "font": 44473
+          },
+          "typedBytes": 45487
+        },
+        {
+          "entity": "splitbee.io",
+          "bytes": 262,
+          "mainThreadMs": 0,
+          "byType": {
+            "script": 262
+          },
+          "typedBytes": 262
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 544.8,
+      "byGroup": {
+        "scriptEvaluation": 340.3,
+        "other": 140.4,
+        "styleLayout": 33.4,
+        "parseHTML": 13.2,
+        "paintCompositeRender": 9.4,
+        "garbageCollection": 4.4,
+        "scriptParseCompile": 3.8
+      },
+      "bootupMs": 328,
+      "longTasks": 1,
+      "longestTaskMs": 282
+    },
+    "dom": {
+      "elements": 336,
+      "depth": 14,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1532,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 17.199999999999996,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 14,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 8
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 9
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4286,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-03T11:39:54.787Z",
+      "runtimeMs": 6026
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "solid"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::bcfkj-1796297999837-7de7f94ed620"
+    },
+    "violations": 10,
+    "passes": 307,
+    "incomplete": 1,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".h-\\[18rem\\] > .min-h-full.example-pre.w-full > .shiki > code > .line:nth-child(1) > span",
+            "snippet": "<span style=\"color: #93A1A1; font-style: italic\">// Success Toast</span>"
+          },
+          {
+            "selector": ".h-\\[18rem\\] > .min-h-full.example-pre.w-full > .shiki > code > .line:nth-child(2) > span:nth-child(1)",
+            "snippet": "<span style=\"color: #268BD2\">toast</span>"
+          },
+          {
+            "selector": ".h-\\[18rem\\] > .min-h-full.example-pre.w-full > .shiki > code > .line:nth-child(2) > span:nth-child(3)",
+            "snippet": "<span style=\"color: #268BD2\">success</span>"
+          },
+          {
+            "selector": ".line:nth-child(2) > span:nth-child(5)",
+            "snippet": "<span style=\"color: #2AA198\">'Toast launched successfully!'</span>"
+          },
+          {
+            "selector": ".line:nth-child(1) > span:nth-child(2)",
+            "snippet": "<span style=\"color: #859900\">Toaster</span>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".max-w-5xl > nav",
+            "snippet": "<nav class=\"flex-1\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".h-\\[18rem\\]",
+            "snippet": "<div class=\"bg-st-theme-yellow-300 code-example border-2 border-st-theme-yellow-400/40 p-4 rounded-lg h-[18rem] overflow-auto\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a2749ee632ab",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "890430",
+          "etag": "W/\"0ffa7f0589c6e1a7c0332024f60aa320\"",
+          "last-modified": "Mon, 23 Nov 2026 04:19:11 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a2749ee632ab",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "890437",
+          "etag": "W/\"0ffa7f0589c6e1a7c0332024f60aa320\"",
+          "last-modified": "Mon, 23 Nov 2026 04:19:11 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a2749ee632ab",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "890443",
+          "etag": "W/\"0ffa7f0589c6e1a7c0332024f60aa320\"",
+          "last-modified": "Mon, 23 Nov 2026 04:19:11 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a2749ee632ab",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"0ffa7f0589c6e1a7c0332024f60aa320\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,388 @@
+{
+  "url": "https://www.mariecurie.org.uk/",
+  "name": "www.mariecurie.org.uk",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796297829415,
+  "date": "2026-12-03T11:37:09.415Z",
+  "runId": "2026-12-03T11-29-19-856Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 34564,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 70,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.mariecurie.org.uk/",
+    "finalUrl": "https://www.mariecurie.org.uk/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 68,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 3840,
+      "lcp": 5796,
+      "si": 4046,
+      "tbt": 115,
+      "tti": 12176,
+      "cls": 0,
+      "ttfb": 690,
+      "maxPotentialFid": 118,
+      "serverResponseTime": 4,
+      "networkRtt": 0.1,
+      "networkServerLatency": 169.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 5.6,
+      "resourceLoadDelay": 11.9,
+      "resourceLoadDuration": 14.5,
+      "elementRenderDelay": 39.5
+    },
+    "weight": {
+      "total": 4017739,
+      "requests": 156,
+      "mainDocument": 590971,
+      "byType": {
+        "total": {
+          "bytes": 4017739,
+          "requests": 156
+        },
+        "image": {
+          "bytes": 2246052,
+          "requests": 28
+        },
+        "script": {
+          "bytes": 1056442,
+          "requests": 106
+        },
+        "document": {
+          "bytes": 590971,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 52888,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 51212,
+          "requests": 17
+        },
+        "stylesheet": {
+          "bytes": 20174,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 730112,
+          "requests": 30
+        }
+      },
+      "scripts": 106,
+      "stylesheets": 1,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 692057,
+      "mainThreadMs": 85.9,
+      "top": [
+        {
+          "entity": "8x8.com",
+          "bytes": 254132,
+          "mainThreadMs": 14.1,
+          "byType": {
+            "script": 250642,
+            "image": 2526,
+            "other": 964
+          },
+          "typedBytes": 254132
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 225460,
+          "mainThreadMs": 30.9,
+          "byType": {
+            "script": 147328,
+            "other": 43819,
+            "image": 34313
+          },
+          "typedBytes": 225460
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 212465,
+          "mainThreadMs": 40.9,
+          "byType": {
+            "script": 212465
+          },
+          "typedBytes": 212465
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1629.7,
+      "byGroup": {
+        "scriptEvaluation": 742.2,
+        "other": 583.2,
+        "scriptParseCompile": 112.2,
+        "styleLayout": 90.9,
+        "parseHTML": 47.3,
+        "paintCompositeRender": 36.8,
+        "garbageCollection": 17.1
+      },
+      "bootupMs": 770.3,
+      "longTasks": 4,
+      "longestTaskMs": 118
+    },
+    "dom": {
+      "elements": 913,
+      "depth": 16,
+      "maxChildren": 15
+    },
+    "waste": {
+      "unusedJsBytes": 397717,
+      "unusedCssBytes": 19993,
+      "legacyJsBytes": 38007,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 1379452.7000000002,
+      "poorlyCachedCount": 45
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 29,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 40
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4203,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-03T11:37:23.536Z",
+      "runtimeMs": 9513
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 58,
+    "passes": 887,
+    "incomplete": 4,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 54,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".x1bm7a04 > div:nth-child(1)",
+            "snippet": "<div style=\"border:0;clip:rect(0 0 0 0);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap\">Home</div>"
+          },
+          {
+            "selector": ".x1ed6fcf > .xyynv0s.x16vua25.xblkxjs",
+            "snippet": "<p class=\"x1ghz6dp xu20wam x1kpy6jm xyynv0s x16vua25 xblkxjs x1289nlq x1no40vr x1h4wwuj x1fzhlzt\" data-section-type=\"Text\" data-component-type=\"Text\">0800 090 2309</p>"
+          },
+          {
+            "selector": "body > div:nth-child(5)",
+            "snippet": "<div>"
+          },
+          {
+            "selector": ".xqaanda > div > div:nth-child(1)",
+            "snippet": "<div style=\"border:0;clip:rect(0 0 0 0);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap\">Donation type</div>"
+          },
+          {
+            "selector": ".xc5w3nw.x1ve325t[data-component-type=\"Background\"]:nth-child(2) > .xt970qd.xaodldi.x1mi5jdu",
+            "snippet": "<div class=\"x78zum5 xdt5ytf xaodldi x1mi5jdu xh8yej3 xt970qd\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h6",
+            "snippet": "<h6 class=\"xtv54pw xt8xbzj x1ghz6dp x1no40vr xh9l5ic x10sgnkw x1itdbps x2xn3en x1w2vvpw\" data-section-type=\"ShareBar\" data-component-type=\"Title\">Share this page</h6>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://www.mariecurie.org.uk/privacy/cookie-policy\" aria-label=\"Find our more about our cookies here, opens in a new tab\" rel=\"noopener noreferrer\" target=\"_bl…"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]:nth-child(25)",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no\">"
+          }
+        ]
+      },
+      {
+        "id": "nested-interactive",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Interactive controls must not be nested",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".xwmmdgj.x1tmrll2[role=\"button\"]",
+            "snippet": "<div tabindex=\"-1\" role=\"button\" data-section-type=\"DonatePanelCard\" data-component-type=\"Card\" class=\"x2j3ixl xwmmdgj x1tmrll2 xu6drv2 x1y0btm7 xdh2fpr x1ypdohk x78zum5 xdt5ytf xgoesnc x1a2a7pz xb3r…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "3167ed94a85b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "TCP_REMOTE_HIT"
+        }
+      },
+      {
+        "hash": "3167ed94a85b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "TCP_HIT"
+        }
+      },
+      {
+        "hash": "3167ed94a85b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "TCP_HIT"
+        }
+      },
+      {
+        "hash": "3167ed94a85b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "TCP_HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
