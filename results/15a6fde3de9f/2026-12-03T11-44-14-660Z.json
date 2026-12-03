@@ -1,0 +1,452 @@
+{
+  "url": "https://jeremenichelli.io/",
+  "name": "jeremenichelli.io",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796298254660,
+  "date": "2026-12-03T11:44:14.660Z",
+  "runId": "2026-12-03T11-29-22-515Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 53712,
+  "error": null,
+  "variance": {
+    "min": 60,
+    "max": 63,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://jeremenichelli.io/",
+    "finalUrl": "https://jeremenichelli.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 60,
+      "accessibility": 81,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 19
+    },
+    "timings": {
+      "fcp": 1858,
+      "lcp": 26666,
+      "si": 2309,
+      "tbt": 204,
+      "tti": 27303,
+      "cls": 0.214,
+      "ttfb": 640,
+      "maxPotentialFid": 246,
+      "serverResponseTime": 479,
+      "networkRtt": 0.5,
+      "networkServerLatency": 39.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 481.2,
+      "resourceLoadDelay": 73.5,
+      "resourceLoadDuration": 191.9,
+      "elementRenderDelay": 122.2
+    },
+    "weight": {
+      "total": 12120513,
+      "requests": 119,
+      "mainDocument": 49248,
+      "byType": {
+        "total": {
+          "bytes": 12118881,
+          "requests": 118
+        },
+        "image": {
+          "bytes": 11803830,
+          "requests": 101
+        },
+        "script": {
+          "bytes": 94954,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 86667,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 51925,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 49248,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 32257,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2686138,
+          "requests": 35
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 6,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 2686138,
+      "mainThreadMs": 10.1,
+      "top": [
+        {
+          "entity": "cloudfont.xyz",
+          "bytes": 2112018,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2112018
+          },
+          "typedBytes": 2112018
+        },
+        {
+          "entity": "cloudfiledinary.com",
+          "bytes": 558216,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 558216
+          },
+          "typedBytes": 558216
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 9.5,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 4474,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 4474
+          },
+          "typedBytes": 4474
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 1079,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1079
+          },
+          "typedBytes": 1079
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2682.8,
+      "byGroup": {
+        "other": 1368.9,
+        "paintCompositeRender": 500.5,
+        "scriptEvaluation": 455.7,
+        "styleLayout": 289.3,
+        "parseHTML": 48,
+        "garbageCollection": 15.3,
+        "scriptParseCompile": 5.1
+      },
+      "bootupMs": 426.5,
+      "longTasks": 4,
+      "longestTaskMs": 246
+    },
+    "dom": {
+      "elements": 1843,
+      "depth": 14,
+      "maxChildren": 53
+    },
+    "waste": {
+      "unusedJsBytes": 23241,
+      "unusedCssBytes": 15146,
+      "legacyJsBytes": 20074,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1676,
+      "renderBlockingCount": 6,
+      "poorlyCachedBytes": 60409.39999999999,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 26,
+      "failingNodes": 25,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 20
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "aria-dialog-name",
+          "title": "Elements with `role=\"dialog\"` or `role=\"alertdialog\"` do not have accessible names.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 36
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3468.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-03T11:44:51.015Z",
+      "runtimeMs": 15911.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.14.9"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a64252bc3e52f989-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 132,
+    "passes": 1157,
+    "incomplete": 31,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 106,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".left-1\\/2.-translate-x-1\\/2[href$=\"jeremenichelli.io\"]",
+            "snippet": "<a href=\"https://jeremenichelli.io\" class=\"absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center z-20\"> <img src=\"https://jeremenichelli.io/storage/logos/LKuNhprmbBG86duqUSv7J…"
+          },
+          {
+            "selector": ".pengumuman > .ml-2",
+            "snippet": "<span class=\"ml-2\">Pengumuman:</span>"
+          },
+          {
+            "selector": "marquee",
+            "snippet": "<marquee behavior=\"\" direction=\"\" class=\"min-h-6\">"
+          },
+          {
+            "selector": ".swiper-slide-visible > .block[href=\"#\"] > .lg\\:hidden.aspect-\\[33\\/20\\].w-full > .skeleton-img-wrapper.h-full.overflow-hidden > .aspect-\\[33\\/20\\][alt=\"#\"][loading=\"eager\"]",
+            "snippet": "<img src=\"storage/uploads/1793302100_6ae39e543fe40.jpg\" alt=\"#\" loading=\"eager\" class=\"skeleton-img relative z-10 w-full h-full object-cover rounded-lg aspect-[33/20]\">"
+          },
+          {
+            "selector": ".swiper-slide-next.swiper-slide[data-swiper-slide-index=\"1\"] > .block[href=\"#\"] > .lg\\:hidden.aspect-\\[33\\/20\\].w-full > .skeleton-img-wrapper.h-full.overflow-hidden > .aspect-\\[33\\/20\\][alt=\"#\"][loading=\"eager\"]",
+            "snippet": "<img src=\"storage/uploads/1779378814_6a0f2a7e0b05b.jpg\" alt=\"#\" loading=\"eager\" class=\"skeleton-img relative z-10 w-full h-full object-cover rounded-lg aspect-[33/20]\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 20,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".gap-1.flex-col[href$=\"jeremenichelli.io\"] > span",
+            "snippet": "<span>Home</span>"
+          },
+          {
+            "selector": ".gap-1.flex-col.text-xs:nth-child(2) > span",
+            "snippet": "<span>Promosi</span>"
+          },
+          {
+            "selector": ".mt-1.font-semibold.text-xs",
+            "snippet": "<span class=\"mt-1 text-xs font-semibold text-white\"> Login </span>"
+          },
+          {
+            "selector": ".gap-1:nth-child(4) > span",
+            "snippet": "<span>Daftar</span>"
+          },
+          {
+            "selector": ".gap-1.flex-col[target=\"_blank\"] > span",
+            "snippet": "<span>Live Chat</span>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".z-30",
+            "snippet": "<button @click=\"mobileSidebarOpen = !mobileSidebarOpen\" type=\"button\" class=\"text-white relative z-30 cursor-pointer hover:opacity-80 transition-opacity\">"
+          },
+          {
+            "selector": ".ml-auto > button[\\@click=\"showLoginModal = true\"]",
+            "snippet": "<button @click=\"showLoginModal = true\" class=\"text-white\">"
+          },
+          {
+            "selector": ".bottom-\\[65\\%\\]",
+            "snippet": "<button @click=\"showLoginModal = true\" class=\"absolute left-1/2 bottom-[65%] -translate-x-1/2 z-20 flex flex-col items-center\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-dialog-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-dialog-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[x-init=\"init()\"]",
+            "snippet": "<div x-data=\"{ open: false,...\" x-init=\"init()\" x-show=\"open\" class=\"fixed inset-0 z-50\" aria-modal=\"true\" role=\"dialog\" @keydown.escape.wind...=\"closeForDuration()\">"
+          }
+        ]
+      },
+      {
+        "id": "marquee",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<marquee> elements are deprecated and must not be used",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/marquee?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "marquee",
+            "snippet": "<marquee behavior=\"\" direction=\"\" class=\"min-h-6\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "54453a0b6bdb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "ac14b87a66bc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "bd99eb5427b4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "4571aa979594",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
