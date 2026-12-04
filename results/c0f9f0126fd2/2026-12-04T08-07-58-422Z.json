@@ -1,0 +1,321 @@
+{
+  "url": "https://robinbakker.nl/",
+  "name": "robinbakker.nl",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796371678422,
+  "date": "2026-12-04T08:07:58.422Z",
+  "runId": "2026-12-04T07-52-50-434Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 21045,
+  "error": null,
+  "variance": {
+    "min": 89,
+    "max": 94,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://robinbakker.nl/",
+    "finalUrl": "https://robinbakker.nl/en/",
+    "redirect": {
+      "from": "https://robinbakker.nl/",
+      "to": "https://robinbakker.nl/en",
+      "chain": [
+        {
+          "url": "https://robinbakker.nl/",
+          "status": 200
+        },
+        {
+          "url": "https://robinbakker.nl/en/",
+          "status": null
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 94,
+      "accessibility": 96,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 951,
+      "lcp": 3031,
+      "si": 951,
+      "tbt": 26,
+      "tti": 3150,
+      "cls": 0,
+      "ttfb": 616,
+      "maxPotentialFid": 81,
+      "serverResponseTime": 16,
+      "networkRtt": 0,
+      "networkServerLatency": 19.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 17.6,
+      "elementRenderDelay": 1063.9
+    },
+    "weight": {
+      "total": 571326,
+      "requests": 13,
+      "mainDocument": 18066,
+      "byType": {
+        "total": {
+          "bytes": 571326,
+          "requests": 11
+        },
+        "image": {
+          "bytes": 195588,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 168589,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 150649,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 21231,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 18066,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 17203,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 167214,
+          "requests": 1
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 0,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 167214,
+      "mainThreadMs": 38.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 167214,
+          "mainThreadMs": 38.9,
+          "byType": {
+            "script": 167214
+          },
+          "typedBytes": 167214
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 487.8,
+      "byGroup": {
+        "other": 169,
+        "scriptEvaluation": 158.1,
+        "styleLayout": 81.9,
+        "paintCompositeRender": 30.5,
+        "scriptParseCompile": 27,
+        "parseHTML": 12.7,
+        "garbageCollection": 8.7
+      },
+      "bootupMs": 172,
+      "longTasks": 2,
+      "longestTaskMs": 81
+    },
+    "dom": {
+      "elements": 324,
+      "depth": 13,
+      "maxChildren": 8
+    },
+    "waste": {
+      "unusedJsBytes": 75376,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 26,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 11
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3448.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T08:08:13.100Z",
+      "runtimeMs": 5907.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M901HMBJK4BP8T1AJYH10Q0Z"
+    },
+    "violations": 2,
+    "passes": 431,
+    "incomplete": 41,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".start-title > p",
+            "snippet": "<p>web developer</p>"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".logo--skipcast",
+            "snippet": "<h2 class=\"logo logo--skipcast\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8e75916fe362",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "21023",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31514977",
+          "etag": "W/\"296bc88a2e975bd241dd5c3cfef0ce67-ssl\""
+        }
+      },
+      {
+        "hash": "8e75916fe362",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "21030",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31514970",
+          "etag": "W/\"296bc88a2e975bd241dd5c3cfef0ce67-ssl\""
+        }
+      },
+      {
+        "hash": "8e75916fe362",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "21036",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31514964",
+          "etag": "W/\"296bc88a2e975bd241dd5c3cfef0ce67-ssl\""
+        }
+      },
+      {
+        "hash": "8e75916fe362",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31514959",
+          "etag": "W/\"296bc88a2e975bd241dd5c3cfef0ce67-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
