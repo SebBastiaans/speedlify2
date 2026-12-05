@@ -1,0 +1,302 @@
+{
+  "url": "https://pnetto.com/",
+  "name": "pnetto.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796512695796,
+  "date": "2026-12-05T23:18:15.796Z",
+  "runId": "2026-12-05T23-14-41-262Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 47561,
+  "error": null,
+  "partialErrors": [
+    "NO_FCP: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)"
+  ],
+  "variance": {
+    "min": 95,
+    "max": 96,
+    "spread": 1,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://pnetto.com/",
+    "finalUrl": "https://pnetto.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 95,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2374,
+      "lcp": 2374,
+      "si": 2374,
+      "tbt": 0,
+      "tti": 2374,
+      "cls": 0,
+      "ttfb": 720,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 20,
+      "networkRtt": 10.9,
+      "networkServerLatency": 257
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 104.5,
+      "elementRenderDelay": 292.2
+    },
+    "weight": {
+      "total": 396646,
+      "requests": 28,
+      "mainDocument": 8261,
+      "byType": {
+        "total": {
+          "bytes": 396646,
+          "requests": 28
+        },
+        "image": {
+          "bytes": 239829,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 55392,
+          "requests": 14
+        },
+        "script": {
+          "bytes": 45502,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 33473,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 14189,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 8261,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 281050,
+          "requests": 11
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 4,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 281050,
+      "mainThreadMs": 3.5,
+      "top": [
+        {
+          "entity": "pnetto.store",
+          "bytes": 239829,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 239829
+          },
+          "typedBytes": 239829
+        },
+        {
+          "entity": "Adobe TypeKit",
+          "bytes": 34812,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 1339,
+            "font": 33473
+          },
+          "typedBytes": 34812
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 6409,
+          "mainThreadMs": 3.1,
+          "byType": {
+            "script": 5436,
+            "other": 973
+          },
+          "typedBytes": 6409
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 362.3,
+      "byGroup": {
+        "other": 170.7,
+        "styleLayout": 102.2,
+        "scriptEvaluation": 43.3,
+        "paintCompositeRender": 26.8,
+        "parseHTML": 11.9,
+        "garbageCollection": 4.2,
+        "scriptParseCompile": 3.2
+      },
+      "bootupMs": 16.3,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 468,
+      "depth": 11,
+      "maxChildren": 21
+    },
+    "waste": {
+      "unusedJsBytes": 37685,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1663,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 163100.91999999998,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2889,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T23:18:17.011Z",
+      "runtimeMs": 7021.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "sfo1::xjkfq-1796512741755-237ec4ca6f7f"
+    },
+    "violations": 1,
+    "passes": 1094,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".logo",
+            "snippet": "<a href=\"/\" class=\"logo\" aria-label=\"Home\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a215c0606543",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "56711",
+          "etag": "W/\"8751b985555bc5a57de78b986361fe9a\"",
+          "last-modified": "Sat, 05 Dec 2026 07:33:05 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a215c0606543",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "56718",
+          "etag": "W/\"8751b985555bc5a57de78b986361fe9a\"",
+          "last-modified": "Sat, 05 Dec 2026 07:33:05 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a215c0606543",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"8751b985555bc5a57de78b986361fe9a\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

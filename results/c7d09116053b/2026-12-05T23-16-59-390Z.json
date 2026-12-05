@@ -1,0 +1,287 @@
+{
+  "url": "https://cezaraugusto.net/",
+  "name": "cezaraugusto.net",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796512619390,
+  "date": "2026-12-05T23:16:59.390Z",
+  "runId": "2026-12-05T23-14-41-262Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 20226,
+  "error": null,
+  "variance": {
+    "min": 97,
+    "max": 99,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://cezaraugusto.net/",
+    "finalUrl": "https://cezaraugusto.com/",
+    "redirect": {
+      "from": "https://cezaraugusto.net/",
+      "to": "https://cezaraugusto.com/",
+      "chain": [
+        {
+          "url": "https://cezaraugusto.net/",
+          "status": 308
+        },
+        {
+          "url": "https://cezaraugusto.com/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        308
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 97,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 98
+    },
+    "timings": {
+      "fcp": 1573,
+      "lcp": 1573,
+      "si": 1573,
+      "tbt": 85,
+      "tti": 3402,
+      "cls": 0.084,
+      "ttfb": 610,
+      "maxPotentialFid": 99,
+      "serverResponseTime": 9,
+      "networkRtt": 0,
+      "networkServerLatency": 33.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 45.1,
+      "elementRenderDelay": 45.2
+    },
+    "weight": {
+      "total": 235705,
+      "requests": 15,
+      "mainDocument": 9458,
+      "byType": {
+        "total": {
+          "bytes": 230426,
+          "requests": 14
+        },
+        "script": {
+          "bytes": 184454,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 28654,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 9458,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 7335,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 525,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 184537,
+          "requests": 2
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 0,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 235622,
+      "mainThreadMs": 51.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 184454,
+          "mainThreadMs": 47.5,
+          "byType": {
+            "script": 184454
+          },
+          "typedBytes": 184454
+        },
+        {
+          "entity": "cezaraugusto.com",
+          "bytes": 51168,
+          "mainThreadMs": 3.7,
+          "byType": {
+            "document": 9458,
+            "image": 7335,
+            "font": 28654,
+            "other": 5721
+          },
+          "typedBytes": 51168
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 358.8,
+      "byGroup": {
+        "scriptEvaluation": 171.1,
+        "other": 86.5,
+        "styleLayout": 41.5,
+        "scriptParseCompile": 37,
+        "parseHTML": 13.3,
+        "paintCompositeRender": 9.4
+      },
+      "bootupMs": 206.2,
+      "longTasks": 2,
+      "longestTaskMs": 99
+    },
+    "dom": {
+      "elements": 167,
+      "depth": 8,
+      "maxChildren": 11
+    },
+    "waste": {
+      "unusedJsBytes": 78379,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 32989.916666666664,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 25,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 783.2,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 18
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3001.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T23:17:07.488Z",
+      "runtimeMs": 5839.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "sfo1::ffwl5-1796512638387-149fb4e5c189"
+    },
+    "violations": 0,
+    "passes": 435,
+    "incomplete": 1,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9e7a9a12d086",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6b083143-897a\"",
+          "last-modified": "Thu, 26 Nov 2026 13:16:51 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "9e7a9a12d086",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6",
+          "etag": "W/\"6b083143-897a\"",
+          "last-modified": "Thu, 26 Nov 2026 13:16:51 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "9e7a9a12d086",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "12",
+          "etag": "W/\"6b083143-897a\"",
+          "last-modified": "Thu, 26 Nov 2026 13:16:51 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
