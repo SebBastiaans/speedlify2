@@ -1,0 +1,487 @@
+{
+  "url": "https://www.strollmag.com/",
+  "name": "www.strollmag.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796491105517,
+  "date": "2026-12-05T17:18:25.517Z",
+  "runId": "2026-12-05T17-10-50-496Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 33386,
+  "error": null,
+  "variance": {
+    "min": 53,
+    "max": 56,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.strollmag.com/",
+    "finalUrl": "https://www.strollmag.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 55,
+      "accessibility": 80,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 2061,
+      "lcp": 12088,
+      "si": 2061,
+      "tbt": 737,
+      "tti": 14170,
+      "cls": 0.01,
+      "ttfb": 635,
+      "maxPotentialFid": 313,
+      "serverResponseTime": 33,
+      "networkRtt": 65.6,
+      "networkServerLatency": 125.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 34.9,
+      "resourceLoadDelay": 125.8,
+      "resourceLoadDuration": 364.4,
+      "elementRenderDelay": 81.4
+    },
+    "weight": {
+      "total": 3208901,
+      "requests": 50,
+      "mainDocument": 14937,
+      "byType": {
+        "total": {
+          "bytes": 3140892,
+          "requests": 48
+        },
+        "image": {
+          "bytes": 1802271,
+          "requests": 9
+        },
+        "script": {
+          "bytes": 1099257,
+          "requests": 20
+        },
+        "other": {
+          "bytes": 125680,
+          "requests": 13
+        },
+        "font": {
+          "bytes": 79332,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 18960,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 15392,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2884427,
+          "requests": 38
+        }
+      },
+      "scripts": 20,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 12,
+      "bytes": 2884055,
+      "mainThreadMs": 407.8,
+      "top": [
+        {
+          "entity": "Amazon Web Services",
+          "bytes": 1793729,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1793729
+          },
+          "typedBytes": 1793729
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 528135,
+          "mainThreadMs": 207.6,
+          "byType": {
+            "script": 528135
+          },
+          "typedBytes": 528135
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 207287,
+          "mainThreadMs": 82.6,
+          "byType": {
+            "script": 207270,
+            "image": 17
+          },
+          "typedBytes": 207287
+        },
+        {
+          "entity": "LiveHelpNow",
+          "bytes": 95920,
+          "mainThreadMs": 26.8,
+          "byType": {
+            "script": 95581,
+            "other": 339
+          },
+          "typedBytes": 95920
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 81492,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 2160,
+            "font": 79332
+          },
+          "typedBytes": 81492
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2955.2,
+      "byGroup": {
+        "scriptEvaluation": 1605,
+        "other": 555.6,
+        "scriptParseCompile": 334.6,
+        "styleLayout": 237.3,
+        "parseHTML": 147.6,
+        "paintCompositeRender": 45,
+        "garbageCollection": 30.1
+      },
+      "bootupMs": 1834.9,
+      "longTasks": 12,
+      "longestTaskMs": 313
+    },
+    "dom": {
+      "elements": 674,
+      "depth": 11,
+      "maxChildren": 465
+    },
+    "waste": {
+      "unusedJsBytes": 445494,
+      "unusedCssBytes": 35282,
+      "legacyJsBytes": 22102,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 13107,
+      "renderBlockingMs": 1844,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 2117648.432001862,
+      "poorlyCachedCount": 18
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 24,
+      "failingNodes": 21,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 9
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 4
+        },
+        {
+          "id": "aria-allowed-attr",
+          "title": "`[aria-*]` attributes do not match their roles",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 5
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 19
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2591,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T17:18:37.049Z",
+      "runtimeMs": 8942.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M93KEH86RGWSJ3E2RR584AKV"
+    },
+    "violations": 23,
+    "passes": 756,
+    "incomplete": 4,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 9,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".col-md-4.mt-0-md.px-1-md:nth-child(1) > .mb-0.spanish-gray-text.h4",
+            "snippet": "<p class=\"h4 spanish-gray-text mb-0\">FEATURED FAMILIES</p>"
+          },
+          {
+            "selector": ".col-md-4.mt-0-md.px-1-md:nth-child(2) > .mb-0.spanish-gray-text.h4",
+            "snippet": "<p class=\"h4 spanish-gray-text mb-0\">PRECIOUS PETS</p>"
+          },
+          {
+            "selector": ".col-md-4.mt-0-md.px-1-md:nth-child(3) > .mb-0.spanish-gray-text.h4",
+            "snippet": "<p class=\"h4 spanish-gray-text mb-0\">NEIGHBORHOOD EVENTS</p>"
+          },
+          {
+            "selector": ".glide__slide--active > .mauve-text.mb-0.mt-4",
+            "snippet": "<p class=\"h4 mt-4 mb-0 mauve-text\">APRIL B.</p>"
+          },
+          {
+            "selector": ".glide__slide--active > .h6.mt-0.spanish-gray-text",
+            "snippet": "<p class=\"h6 mt-0 spanish-gray-text\">Stroll Reader</p>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".award-link",
+            "snippet": "<a class=\"award-link\" href=\"https://n2co.com/awards\" target=\"_blank\"> <svg class=\"award-link__icon\"><use xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"/assets/images/sprite.svg#award\"></use>…"
+          },
+          {
+            "selector": ".social-nav__menu-item:nth-child(1) > .social-nav__menu-link--light.social-nav__menu-link[target=\"_blank\"]",
+            "snippet": "<a class=\"social-nav__menu-link social-nav__menu-link--light\" href=\"https://www.facebook.com/strollmag\" target=\"_blank\">"
+          },
+          {
+            "selector": ".social-nav__menu-item:nth-child(2) > .social-nav__menu-link--light.social-nav__menu-link[target=\"_blank\"]",
+            "snippet": "<a class=\"social-nav__menu-link social-nav__menu-link--light\" href=\"https://www.instagram.com/thestrollmag/\" target=\"_blank\">"
+          },
+          {
+            "selector": ".social-nav__menu-item:nth-child(3) > .social-nav__menu-link--light.social-nav__menu-link[target=\"_blank\"]",
+            "snippet": "<a class=\"social-nav__menu-link social-nav__menu-link--light\" href=\"https://www.linkedin.com/company/strollmag\" target=\"_blank\">"
+          },
+          {
+            "selector": ".social-nav__menu-item:nth-child(4) > .social-nav__menu-link--light.social-nav__menu-link[target=\"_blank\"]",
+            "snippet": "<a class=\"social-nav__menu-link social-nav__menu-link--light\" href=\"https://www.pinterest.com/TheN2Company/stroll/\" target=\"_blank\">"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 4,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".nav__open-menu",
+            "snippet": "<button class=\"nav__open-menu nav__open-menu--show js-open-menu\" type=\"button\"> <svg class=\"nav__open-menu-icon\"><use xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"/assets/images/sprite.svg#…"
+          },
+          {
+            "selector": ".glide__bullet--active",
+            "snippet": "<button class=\"glide__bullet quotes-carousel__bullets glide__bullet--active\" data-glide-dir=\"=0\"></button>"
+          },
+          {
+            "selector": "button[data-glide-dir=\"=1\"]",
+            "snippet": "<button class=\"glide__bullet quotes-carousel__bullets\" data-glide-dir=\"=1\"></button>"
+          },
+          {
+            "selector": "button[data-glide-dir=\"=2\"]",
+            "snippet": "<button class=\"glide__bullet quotes-carousel__bullets\" data-glide-dir=\"=2\"></button>"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-item=\"\"]",
+            "snippet": "<div class=\"choices__item choices__placeholder choices__item--selectable\" data-item=\"\" data-id=\"1\" data-value=\"\" data-custom-properties=\"[object Object]\" aria-selected=\"true\">Find My Stroll</div>"
+          }
+        ]
+      },
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".header__video-background",
+            "snippet": "<iframe data-src=\"https://player.vimeo...\" width=\"1145\" height=\"488\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen=\"\" class=\"header__video-backgr...\" src=\"https://player.vimeo...\" styl…"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".pr-6-lg > h3",
+            "snippet": "<h3>Stroll magazines introduce neighbors each month through the stories and photos we share.</h3>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".nav",
+            "snippet": "<nav class=\"nav js-nav\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d2ed0ae507b4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=stale; fwd-status=200; stored",
+          "etag": "W/\"aa9dd3a709e45292f88e22a693693101-ssl\""
+        }
+      },
+      {
+        "hash": "d2ed0ae507b4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535990",
+          "etag": "W/\"aa9dd3a709e45292f88e22a693693101-ssl\""
+        }
+      },
+      {
+        "hash": "d2ed0ae507b4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535981",
+          "etag": "W/\"aa9dd3a709e45292f88e22a693693101-ssl\""
+        }
+      },
+      {
+        "hash": "d2ed0ae507b4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535973",
+          "etag": "W/\"aa9dd3a709e45292f88e22a693693101-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
