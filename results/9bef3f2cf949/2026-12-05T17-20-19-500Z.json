@@ -1,0 +1,330 @@
+{
+  "url": "https://www.tomroseveare.com/",
+  "name": "www.tomroseveare.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796491219500,
+  "date": "2026-12-05T17:20:19.500Z",
+  "runId": "2026-12-05T17-10-41-574Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23778,
+  "error": null,
+  "variance": {
+    "min": 76,
+    "max": 95,
+    "spread": 19,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.tomroseveare.com/",
+    "finalUrl": "https://www.tomroseveare.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 91,
+      "accessibility": 100,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1722,
+      "lcp": 3353,
+      "si": 1722,
+      "tbt": 0,
+      "tti": 3353,
+      "cls": 0,
+      "ttfb": 482,
+      "maxPotentialFid": 22,
+      "serverResponseTime": 35,
+      "networkRtt": 0.1,
+      "networkServerLatency": 31.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 36.8,
+      "resourceLoadDelay": 7.9,
+      "resourceLoadDuration": 41.9,
+      "elementRenderDelay": 68
+    },
+    "weight": {
+      "total": 1157963,
+      "requests": 50,
+      "mainDocument": 8088,
+      "byType": {
+        "total": {
+          "bytes": 1157963,
+          "requests": 50
+        },
+        "image": {
+          "bytes": 946807,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 147133,
+          "requests": 16
+        },
+        "script": {
+          "bytes": 34990,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 15980,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 8088,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 4965,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 24609,
+          "requests": 4
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 1,
+      "fonts": 16
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 24609,
+      "mainThreadMs": 5.3,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 23922,
+          "mainThreadMs": 5.3,
+          "byType": {
+            "script": 23922
+          },
+          "typedBytes": 23922
+        },
+        {
+          "entity": "netlify.app",
+          "bytes": 687,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 687
+          },
+          "typedBytes": 687
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 679.1,
+      "byGroup": {
+        "other": 369.6,
+        "styleLayout": 115,
+        "scriptEvaluation": 83.5,
+        "paintCompositeRender": 72,
+        "parseHTML": 27.1,
+        "scriptParseCompile": 7.5,
+        "garbageCollection": 4.5
+      },
+      "bootupMs": 57.4,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 256,
+      "depth": 12,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 21,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 32
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4214,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T17:20:29.526Z",
+      "runtimeMs": 6267.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": null,
+      "source": "meta",
+      "raw": "Eleventy"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a654b9040d29de0b-LAX",
+      "server": "cloudflare",
+      "x-nf-request-id": "01M82QMCM6V1ZQ2DSHG8ZJJNQH"
+    },
+    "violations": 2,
+    "passes": 262,
+    "incomplete": 25,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "button[title=\"言語を切替\"]",
+            "snippet": "<button lang=\"ja\" type=\"button\" title=\"言語を切替\" aria-label=\"言語を切替\" width=\"48\" height=\"34\" class=\"lang-toggle\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-nav",
+            "snippet": "<nav class=\"footer-nav\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "67e1cf63c3f7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "REVALIDATED"
+        }
+      },
+      {
+        "hash": "67e1cf63c3f7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "REVALIDATED"
+        }
+      },
+      {
+        "hash": "67e1cf63c3f7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "REVALIDATED"
+        }
+      },
+      {
+        "hash": "67e1cf63c3f7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "REVALIDATED"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
