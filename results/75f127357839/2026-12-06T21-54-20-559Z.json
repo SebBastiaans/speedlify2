@@ -1,0 +1,311 @@
+{
+  "url": "https://pages.github.com/",
+  "name": "GitHub Pages",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796594060559,
+  "date": "2026-12-06T21:54:20.559Z",
+  "runId": "2026-12-06T21-50-14-630Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 66951,
+  "error": null,
+  "variance": {
+    "min": 64,
+    "max": 93,
+    "spread": 29,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://pages.github.com/",
+    "finalUrl": "https://docs.github.com/en/pages",
+    "redirect": {
+      "from": "https://pages.github.com/",
+      "to": "https://docs.github.com/en/pages",
+      "chain": [
+        {
+          "url": "https://pages.github.com/",
+          "status": 200
+        },
+        {
+          "url": "https://docs.github.com/pages",
+          "status": 302
+        },
+        {
+          "url": "https://docs.github.com/en/pages",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200,
+        302
+      ],
+      "change": "host+path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 2
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 91,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1670,
+      "lcp": 1670,
+      "si": 2495,
+      "tbt": 339,
+      "tti": 9136,
+      "cls": 0.02,
+      "ttfb": 607,
+      "maxPotentialFid": 332,
+      "serverResponseTime": 5,
+      "networkRtt": 2,
+      "networkServerLatency": 39.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 36.6,
+      "elementRenderDelay": 168.5
+    },
+    "weight": {
+      "total": 3730918,
+      "requests": 50,
+      "mainDocument": null,
+      "byType": {
+        "total": {
+          "bytes": 3729559,
+          "requests": 50
+        },
+        "image": {
+          "bytes": 2749253,
+          "requests": 17
+        },
+        "script": {
+          "bytes": 504752,
+          "requests": 17
+        },
+        "font": {
+          "bytes": 260223,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 178309,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 20828,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 16194,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3729559,
+          "requests": 50
+        }
+      },
+      "scripts": null,
+      "stylesheets": null,
+      "fonts": null
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": null,
+    "dom": {
+      "elements": 441,
+      "depth": 22,
+      "maxChildren": 11
+    },
+    "waste": {
+      "unusedJsBytes": 157640,
+      "unusedCssBytes": 148398,
+      "legacyJsBytes": 12262,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 754,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 3535.899999999999,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 28,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1520.2,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 45
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2514,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T21:54:21.839Z",
+      "runtimeMs": 7817.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1706.9,
+    "elementRenderDelay": 2299.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "b95d064688675e25aa50627a9d6546c56eb06aa5",
+      "x-github-request-id": "A314:8467E:3411B35:3AB0F66:6B15D80D",
+      "x-served-by": "cache-iad-khef600092-IAD"
+    },
+    "violations": 1,
+    "passes": 578,
+    "incomplete": 2,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Primer_Brand__SubdomainNavBar-module__SubdomainNavBar-title___Zm_g2",
+            "snippet": "<a href=\"/en\" aria-label=\"Docs home\" class=\"Primer_Brand__SubdomainNavBar-module__SubdomainNavBar-title___Zm_g2\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fd449d5ec835",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gssp"
+        ],
+        "headers": {
+          "age": "278",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "fd449d5ec835",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gssp"
+        ],
+        "headers": {
+          "age": "286",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "fd449d5ec835",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gssp"
+        ],
+        "headers": {
+          "age": "294",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "fd449d5ec835",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gssp"
+        ],
+        "headers": {
+          "age": "318",
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
