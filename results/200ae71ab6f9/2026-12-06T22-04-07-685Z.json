@@ -1,0 +1,408 @@
+{
+  "url": "https://www.adobe.com/",
+  "name": "Adobe",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796594647685,
+  "date": "2026-12-06T22:04:07.685Z",
+  "runId": "2026-12-06T21-50-15-747Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 415617,
+  "error": null,
+  "variance": {
+    "min": 25,
+    "max": 25,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.adobe.com/",
+    "finalUrl": "https://www.adobe.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 25,
+      "accessibility": 95,
+      "best-practices": 54,
+      "seo": 100,
+      "agentic-browsing": 24
+    },
+    "timings": {
+      "fcp": 815,
+      "lcp": 6129,
+      "si": 27354,
+      "tbt": 5981,
+      "tti": 47785,
+      "cls": 0.257,
+      "ttfb": 647,
+      "maxPotentialFid": 980,
+      "serverResponseTime": 33,
+      "networkRtt": 62.2,
+      "networkServerLatency": 141.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 37.6,
+      "resourceLoadDelay": 754.7,
+      "resourceLoadDuration": 68.2,
+      "elementRenderDelay": 75.9
+    },
+    "weight": {
+      "total": 10854015,
+      "requests": 658,
+      "mainDocument": 8836,
+      "byType": {
+        "total": {
+          "bytes": 10851764,
+          "requests": 650
+        },
+        "script": {
+          "bytes": 8602096,
+          "requests": 194
+        },
+        "font": {
+          "bytes": 749853,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 601708,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 592967,
+          "requests": 127
+        },
+        "other": {
+          "bytes": 152663,
+          "requests": 276
+        },
+        "stylesheet": {
+          "bytes": 123398,
+          "requests": 30
+        },
+        "document": {
+          "bytes": 29079,
+          "requests": 13
+        },
+        "third-party": {
+          "bytes": 1817202,
+          "requests": 357
+        }
+      },
+      "scripts": 201,
+      "stylesheets": 30,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 28,
+      "bytes": 7534406,
+      "mainThreadMs": 1114,
+      "top": [
+        {
+          "entity": "adobe.com",
+          "bytes": 5828860,
+          "mainThreadMs": 337,
+          "byType": {
+            "script": 5740732,
+            "document": 6605,
+            "stylesheet": 64696,
+            "other": 15273
+          },
+          "typedBytes": 5827306
+        },
+        {
+          "entity": "Adobe TypeKit",
+          "bytes": 753121,
+          "mainThreadMs": 0.7,
+          "byType": {
+            "stylesheet": 3268,
+            "font": 749853
+          },
+          "typedBytes": 753121
+        },
+        {
+          "entity": "Forter",
+          "bytes": 247135,
+          "mainThreadMs": 269.1,
+          "byType": {
+            "script": 242072,
+            "other": 5063
+          },
+          "typedBytes": 247135
+        },
+        {
+          "entity": "ContentSquare",
+          "bytes": 183285,
+          "mainThreadMs": 171.5,
+          "byType": {
+            "script": 183159,
+            "other": 42,
+            "image": 84
+          },
+          "typedBytes": 183285
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 162482,
+          "mainThreadMs": 108.9,
+          "byType": {
+            "script": 161690,
+            "other": 792
+          },
+          "typedBytes": 162482
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 30881.7,
+      "byGroup": {
+        "scriptEvaluation": 13114.1,
+        "styleLayout": 8544.7,
+        "other": 6717.2,
+        "scriptParseCompile": 1256.1,
+        "paintCompositeRender": 570.4,
+        "garbageCollection": 448.6,
+        "parseHTML": 230.5
+      },
+      "bootupMs": 12433.4,
+      "longTasks": 20,
+      "longestTaskMs": 980
+    },
+    "dom": {
+      "elements": 2661,
+      "depth": 20,
+      "maxChildren": 98
+    },
+    "waste": {
+      "unusedJsBytes": 1726562,
+      "unusedCssBytes": 82409,
+      "legacyJsBytes": 9000,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 31930,
+      "unminifiedCssBytes": 4790,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 1902767.0005436586,
+      "poorlyCachedCount": 82
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 33,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "aria-required-children",
+          "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 40
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 8
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 94
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2560,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T22:05:23.827Z",
+      "runtimeMs": 74433.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.4,
+    "resourceLoadDelay": 4433.7,
+    "resourceLoadDuration": 1265.6,
+    "elementRenderDelay": 34.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "x-served-by": "cache-iad-kiad7000165-IAD, cache-iad-kiad7000165-IAD, cache-yyz-cyyz770058-YYZ"
+    },
+    "violations": 8,
+    "passes": 1469,
+    "incomplete": 39,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 6,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[daa-ll=\"rm-nav-1--Save 55 or more on C\"] > .rm-card-icon[alt=\"It’s Cyber Monday\"][loading=\"lazy\"]",
+            "snippet": "<img class=\"rm-card-icon\" src=\"https://www.adobe.com/federal/assets/svgs/creative-cloud.svg\" loading=\"lazy\" alt=\"It’s Cyber Monday\">"
+          },
+          {
+            "selector": "a[daa-ll=\"rm-nav-2--Save 57 for a year\"] > .rm-card-icon[alt=\"Creativity and design\"][loading=\"lazy\"]",
+            "snippet": "<img class=\"rm-card-icon\" src=\"https://www.adobe.com/federal/assets/svgs/creative-cloud.svg\" loading=\"lazy\" alt=\"Creativity and design\">"
+          },
+          {
+            "selector": "a[daa-ll=\"rm-nav-3--Save up to 60 on Fir\"] > .rm-card-icon[alt=\"Content creation\"][loading=\"lazy\"]",
+            "snippet": "<img class=\"rm-card-icon\" src=\"https://www.adobe.com/federal/assets/svgs/firefly-appicon-256.svg\" loading=\"lazy\" alt=\"Content creation\">"
+          },
+          {
+            "selector": "a[daa-ll=\"rm-nav-4--Get work done Faster\"] > .rm-card-icon[alt=\"PDF and document essentials\"][loading=\"lazy\"]",
+            "snippet": "<img class=\"rm-card-icon\" src=\"https://www.adobe.com/federal/assets/svgs/acrobat-pro.svg\" loading=\"lazy\" alt=\"PDF and document essentials\">"
+          },
+          {
+            "selector": "a[daa-ll=\"rm-nav-5--Orchestrate customer\"] > .rm-card-icon[alt=\"Adobe for Business\"][loading=\"lazy\"]",
+            "snippet": "<img class=\"rm-card-icon\" src=\"https://www.adobe.com/federal/assets/svgs/experience-cloud-logo.svg\" loading=\"lazy\" alt=\"Adobe for Business\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-required-children",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Certain ARIA roles must contain particular children",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-viewport=\"mobile\"] > .rm-controls > .rm-cards[role=\"tablist\"]",
+            "snippet": "<div class=\"rm-cards\" role=\"tablist\" style=\"transition: transform 300ms cubic-bezier(0.42, 0, 0, 1); transform: translateX(0px);\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[aria-describedby=\"elastic-carousel-slide-1\"]",
+            "snippet": "<a class=\"elastic-carousel-ite...\" tabindex=\"0\" href=\"https://www.adobe.co...\" data-index=\"1\" role=\"link\" aria-roledescription=\"slide\" aria-label=\"Adobe products, caro...\" aria-describedby=\"elastic-c…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b28c4bada750",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Fri, 04 Dec 2026 14:50:11 GMT"
+        }
+      },
+      {
+        "hash": "b28c4bada750",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Fri, 04 Dec 2026 14:50:11 GMT"
+        }
+      },
+      {
+        "hash": "b28c4bada750",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Fri, 04 Dec 2026 14:50:11 GMT"
+        }
+      },
+      {
+        "hash": "b28c4bada750",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Fri, 04 Dec 2026 14:50:11 GMT"
+        }
+      },
+      {
+        "hash": "b28c4bada750",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Fri, 04 Dec 2026 14:50:11 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
