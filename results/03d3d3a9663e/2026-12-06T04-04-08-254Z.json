@@ -1,0 +1,347 @@
+{
+  "url": "https://blog.khoiuna.info/",
+  "name": "blog.khoiuna.info",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796529848254,
+  "date": "2026-12-06T04:04:08.254Z",
+  "runId": "2026-12-06T03-57-00-850Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 21736,
+  "error": null,
+  "variance": {
+    "min": 93,
+    "max": 94,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://blog.khoiuna.info/",
+    "finalUrl": "https://blog.imkhoi.com/",
+    "redirect": {
+      "from": "https://blog.khoiuna.info/",
+      "to": "https://blog.imkhoi.com/",
+      "chain": [
+        {
+          "url": "https://blog.khoiuna.info/",
+          "status": 307
+        },
+        {
+          "url": "https://blog.imkhoi.com/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        307
+      ],
+      "change": "host",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 94,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2466,
+      "lcp": 2466,
+      "si": 2466,
+      "tbt": 0,
+      "tti": 2466,
+      "cls": 0,
+      "ttfb": 624,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 20,
+      "networkRtt": 0.1,
+      "networkServerLatency": 163.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 55.2,
+      "elementRenderDelay": 64.2
+    },
+    "weight": {
+      "total": 50110,
+      "requests": 10,
+      "mainDocument": 3478,
+      "byType": {
+        "total": {
+          "bytes": 49638,
+          "requests": 9
+        },
+        "script": {
+          "bytes": 35988,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 9708,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 3478,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 464,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 39356,
+          "requests": 5
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 4,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 50028,
+      "mainThreadMs": 11.1,
+      "top": [
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 34336,
+          "mainThreadMs": 3.7,
+          "byType": {
+            "script": 31432,
+            "stylesheet": 2904
+          },
+          "typedBytes": 34336
+        },
+        {
+          "entity": "imkhoi.com",
+          "bytes": 10754,
+          "mainThreadMs": 5.4,
+          "byType": {
+            "document": 3478,
+            "stylesheet": 6804,
+            "other": 472
+          },
+          "typedBytes": 10754
+        },
+        {
+          "entity": "zgo.at",
+          "bytes": 4556,
+          "mainThreadMs": 2,
+          "byType": {
+            "script": 4556
+          },
+          "typedBytes": 4556
+        },
+        {
+          "entity": "goatcounter.com",
+          "bytes": 382,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 382
+          },
+          "typedBytes": 382
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 181.2,
+      "byGroup": {
+        "other": 82.8,
+        "scriptEvaluation": 41.7,
+        "styleLayout": 27.4,
+        "scriptParseCompile": 13.3,
+        "parseHTML": 8.6,
+        "paintCompositeRender": 7.3
+      },
+      "bootupMs": 27.2,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 190,
+      "depth": 10,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 26178,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 910,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 3433.5999999999995,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 781.6,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 21
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2888.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T04:04:17.480Z",
+      "runtimeMs": 5866.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": null,
+      "source": "meta",
+      "raw": "Eleventy"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy"
+      ],
+      "marks": [
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "sfo1::xtrmv-1796529868578-d45892e2fb6a"
+    },
+    "violations": 2,
+    "passes": 360,
+    "incomplete": 7,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".pt-5",
+            "snippet": "<nav class=\"pt-5 flex justify-between\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "20bdb7a2ceb2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "66164",
+          "etag": "W/\"7d2ee5c6e571064f357136efd0e568b2\"",
+          "last-modified": "Sat, 05 Dec 2026 09:41:25 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "20bdb7a2ceb2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "66172",
+          "etag": "W/\"7d2ee5c6e571064f357136efd0e568b2\"",
+          "last-modified": "Sat, 05 Dec 2026 09:41:25 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "20bdb7a2ceb2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "66178",
+          "etag": "W/\"7d2ee5c6e571064f357136efd0e568b2\"",
+          "last-modified": "Sat, 05 Dec 2026 09:41:25 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

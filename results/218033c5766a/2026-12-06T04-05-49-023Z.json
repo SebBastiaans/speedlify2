@@ -1,0 +1,441 @@
+{
+  "url": "https://brennan.day/",
+  "name": "brennan.day",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796529949023,
+  "date": "2026-12-06T04:05:49.023Z",
+  "runId": "2026-12-06T03-57-00-850Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 47620,
+  "error": null,
+  "variance": {
+    "min": 80,
+    "max": 87,
+    "spread": 7,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://brennan.day/",
+    "finalUrl": "https://brennan.day/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 87,
+      "accessibility": 88,
+      "best-practices": 92,
+      "seo": 77,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2306,
+      "lcp": 3551,
+      "si": 2953,
+      "tbt": 0,
+      "tti": 3559,
+      "cls": 0,
+      "ttfb": 1044,
+      "maxPotentialFid": 41,
+      "serverResponseTime": 1042,
+      "networkRtt": 9.4,
+      "networkServerLatency": 165.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 1044.2,
+      "elementRenderDelay": 399.4
+    },
+    "weight": {
+      "total": 448823,
+      "requests": 59,
+      "mainDocument": 47705,
+      "byType": {
+        "total": {
+          "bytes": 446776,
+          "requests": 58
+        },
+        "font": {
+          "bytes": 213884,
+          "requests": 11
+        },
+        "script": {
+          "bytes": 63936,
+          "requests": 12
+        },
+        "image": {
+          "bytes": 54008,
+          "requests": 9
+        },
+        "stylesheet": {
+          "bytes": 53398,
+          "requests": 17
+        },
+        "document": {
+          "bytes": 47705,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 13845,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 279404,
+          "requests": 32
+        }
+      },
+      "scripts": 12,
+      "stylesheets": 17,
+      "fonts": 11
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 279739,
+      "mainThreadMs": 11.5,
+      "top": [
+        {
+          "entity": "bunny.net",
+          "bytes": 202653,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1596,
+            "font": 201057
+          },
+          "typedBytes": 202653
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 21349,
+          "mainThreadMs": 3.9,
+          "byType": {
+            "script": 21349
+          },
+          "typedBytes": 21349
+        },
+        {
+          "entity": "webring.fun",
+          "bytes": 16232,
+          "mainThreadMs": 1.3,
+          "byType": {
+            "script": 13877,
+            "other": 2355
+          },
+          "typedBytes": 16232
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 13361,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 534,
+            "font": 12827
+          },
+          "typedBytes": 13361
+        },
+        {
+          "entity": "possiblyaxolotl.com",
+          "bytes": 9224,
+          "mainThreadMs": 1.9,
+          "byType": {
+            "stylesheet": 821,
+            "script": 3445,
+            "image": 4958
+          },
+          "typedBytes": 9224
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1123.2,
+      "byGroup": {
+        "styleLayout": 440.5,
+        "other": 356.3,
+        "paintCompositeRender": 122.5,
+        "scriptEvaluation": 110.3,
+        "parseHTML": 59.1,
+        "scriptParseCompile": 28.8,
+        "garbageCollection": 5.7
+      },
+      "bootupMs": 41.3,
+      "longTasks": 1,
+      "longestTaskMs": 90
+    },
+    "dom": {
+      "elements": 2046,
+      "depth": 12,
+      "maxChildren": 365
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 9978,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 4474,
+      "renderBlockingCount": 21,
+      "poorlyCachedBytes": 25072.98333333333,
+      "poorlyCachedCount": 8
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 30,
+      "failingNodes": 14,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 3,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 37
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3009,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T04:06:05.653Z",
+      "runtimeMs": 14598.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": null,
+      "source": "meta",
+      "raw": "Eleventy"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy"
+      ],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "nginx",
+      "x-nf-request-id": "01M94RGE720QM5XDG6ASGHTM2F"
+    },
+    "violations": 11,
+    "passes": 1630,
+    "incomplete": 12,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".webring-widget-static-prev",
+            "snippet": "<a href=\"https://birdbyrocket.com\" class=\"webring-widget-static-site webring-widget-static-prev\" style=\"--hover-color: #0c885e\">"
+          },
+          {
+            "selector": ".webring-widget-static-random",
+            "snippet": "<a href=\"https://swizzard.pizza\" class=\"webring-widget-static-site webring-widget-static-random\" style=\"--hover-color: #228833\">"
+          },
+          {
+            "selector": ".webring-widget-static-next",
+            "snippet": "<a href=\"https://burgeonlab.com\" class=\"webring-widget-static-site webring-widget-static-next\" style=\"--hover-color: #e24613\">"
+          },
+          {
+            "selector": "journal-ring .prev-button",
+            "snippet": "<a class=\"prev-button\" href=\"https://esoterical.org/main\"><img src=\"https://nenrikido.neocities.org/images/webrings/journalring/icons/blue-prev-arrow.png\"></a>"
+          },
+          {
+            "selector": "journal-ring a:nth-child(2)",
+            "snippet": "<a href=\"https://nenrikido.neocities.org/webrings/journalring/\"><img src=\"https://nenrikido.neocities.org/images/webrings/journalring/icons/blue-icon.png\" class=\"icon icon-blue\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "journal-ring .prev-button > img",
+            "snippet": "<img src=\"https://nenrikido.neocities.org/images/webrings/journalring/icons/blue-prev-arrow.png\">"
+          },
+          {
+            "selector": "journal-ring .icon",
+            "snippet": "<img src=\"https://nenrikido.neocities.org/images/webrings/journalring/icons/blue-icon.png\" class=\"icon icon-blue\">"
+          },
+          {
+            "selector": "journal-ring .next-button > img",
+            "snippet": "<img src=\"https://nenrikido.neocities.org/images/webrings/journalring/icons/blue-next-arrow.png\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".pagination",
+            "snippet": "<nav class=\"pagination\"> <a href=\"/archive/\" class=\"pagination-link\">View all posts →</a> <a href=\"/collections/\" class=\"pagination-link\">View collections →</a> </nav>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".to-top",
+            "snippet": "<a class=\"to-top js-required\" href=\"#top\">↑ TOP</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "91f62878e466",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7236",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31528764",
+          "etag": "W/\"0c99eb07771edac20ede0c28b9dbb0d7-ssl\""
+        }
+      },
+      {
+        "hash": "91f62878e466",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7576",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31528424",
+          "etag": "W/\"0c99eb07771edac20ede0c28b9dbb0d7-ssl\""
+        }
+      },
+      {
+        "hash": "91f62878e466",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6661",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31529339",
+          "etag": "W/\"0c99eb07771edac20ede0c28b9dbb0d7-ssl\""
+        }
+      },
+      {
+        "hash": "91f62878e466",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6674",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31529326",
+          "etag": "W/\"0c99eb07771edac20ede0c28b9dbb0d7-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
