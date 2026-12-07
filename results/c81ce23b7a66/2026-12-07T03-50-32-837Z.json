@@ -1,0 +1,400 @@
+{
+  "url": "https://designremotely.co/",
+  "name": "designremotely.co",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796615432837,
+  "date": "2026-12-07T03:50:32.837Z",
+  "runId": "2026-12-07T03-27-01-154Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23234,
+  "error": null,
+  "variance": {
+    "min": 91,
+    "max": 94,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://designremotely.co/",
+    "finalUrl": "https://designremotely.co/closing-down/",
+    "redirect": {
+      "from": "https://designremotely.co/",
+      "to": "https://designremotely.co/closing-down",
+      "chain": [
+        {
+          "url": "https://designremotely.co/",
+          "status": 301
+        },
+        {
+          "url": "https://designremotely.co/closing-down/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 93,
+      "accessibility": 95,
+      "best-practices": 73,
+      "seo": 83,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2072,
+      "lcp": 2072,
+      "si": 2072,
+      "tbt": 223,
+      "tti": 5404,
+      "cls": 0.023,
+      "ttfb": 675,
+      "maxPotentialFid": 138,
+      "serverResponseTime": 73,
+      "networkRtt": 0.1,
+      "networkServerLatency": 75.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 155,
+      "elementRenderDelay": 121.5
+    },
+    "weight": {
+      "total": 830374,
+      "requests": 20,
+      "mainDocument": 8044,
+      "byType": {
+        "total": {
+          "bytes": 830374,
+          "requests": 20
+        },
+        "script": {
+          "bytes": 783386,
+          "requests": 11
+        },
+        "stylesheet": {
+          "bytes": 17952,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 17493,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 8044,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 3482,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 17,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 799001,
+          "requests": 13
+        }
+      },
+      "scripts": 11,
+      "stylesheets": 2,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 798736,
+      "mainThreadMs": 173.4,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 479527,
+          "mainThreadMs": 86,
+          "byType": {
+            "script": 479527
+          },
+          "typedBytes": 479527
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 218691,
+          "mainThreadMs": 57.4,
+          "byType": {
+            "script": 218674,
+            "image": 17
+          },
+          "typedBytes": 218691
+        },
+        {
+          "entity": "Netlify",
+          "bytes": 55030,
+          "mainThreadMs": 18.3,
+          "byType": {
+            "script": 55030
+          },
+          "typedBytes": 55030
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 26090,
+          "mainThreadMs": 11,
+          "byType": {
+            "script": 26090
+          },
+          "typedBytes": 26090
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 18480,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 987,
+            "font": 17493
+          },
+          "typedBytes": 18480
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 948.4,
+      "byGroup": {
+        "scriptEvaluation": 595.5,
+        "scriptParseCompile": 146,
+        "other": 138.6,
+        "garbageCollection": 31.2,
+        "styleLayout": 18.5,
+        "parseHTML": 15.9,
+        "paintCompositeRender": 2.6
+      },
+      "bootupMs": 627.2,
+      "longTasks": 5,
+      "longestTaskMs": 138
+    },
+    "dom": {
+      "elements": 36,
+      "depth": 10,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 352581,
+      "unusedCssBytes": 37640,
+      "legacyJsBytes": 10864,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 13107,
+      "renderBlockingMs": 3069,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 193179.03333333333,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 9
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 194
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 825.5,
+      "consoleErrors": 9,
+      "baselineLimitedFeatures": 24
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3547.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-07T03:50:41.969Z",
+      "runtimeMs": 6775.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "2.0.1",
+      "source": "meta",
+      "raw": "Eleventy v2.0.1"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v2.0.1"
+      ],
+      "marks": [
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.17.6"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M97A0FXEDGGBD3TT99PMD3SH"
+    },
+    "violations": 3,
+    "passes": 32,
+    "incomplete": 1,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" class=\"h-full min-h-full js-focus-visible scroll-m-[24rem]\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" class=\"h-full min-h-full js-focus-visible scroll-m-[24rem]\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mt-4",
+            "snippet": "<div class=\"mt-4 sm:mx-auto sm:w-full sm:max-w-[540px]\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "15f1fda78c92",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "767",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535234",
+          "etag": "W/\"d75b62793bde232c6f9679ca634ff843-ssl\""
+        }
+      },
+      {
+        "hash": "15f1fda78c92",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "775",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535226",
+          "etag": "W/\"d75b62793bde232c6f9679ca634ff843-ssl\""
+        }
+      },
+      {
+        "hash": "15f1fda78c92",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "782",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535219",
+          "etag": "W/\"d75b62793bde232c6f9679ca634ff843-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
