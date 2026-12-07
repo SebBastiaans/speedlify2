@@ -1,0 +1,362 @@
+{
+  "url": "https://www.anthropic.com/",
+  "name": "Anthropic",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1796656548120,
+  "date": "2026-12-07T15:15:48.120Z",
+  "runId": "2026-12-07T15-12-03-049Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 73444,
+  "error": null,
+  "variance": {
+    "min": 50,
+    "max": 51,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.anthropic.com/",
+    "finalUrl": "https://www.anthropic.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 51,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1742,
+      "lcp": 9018,
+      "si": 6884,
+      "tbt": 671,
+      "tti": 15288,
+      "cls": 0.003,
+      "ttfb": 542,
+      "maxPotentialFid": 230,
+      "serverResponseTime": 49,
+      "networkRtt": 1.6,
+      "networkServerLatency": 92.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 50.9,
+      "resourceLoadDelay": 12.6,
+      "resourceLoadDuration": 38.5,
+      "elementRenderDelay": 209.6
+    },
+    "weight": {
+      "total": 2669076,
+      "requests": 88,
+      "mainDocument": 31185,
+      "byType": {
+        "total": {
+          "bytes": 2664531,
+          "requests": 87
+        },
+        "script": {
+          "bytes": 1333103,
+          "requests": 50
+        },
+        "font": {
+          "bytes": 738271,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 197645,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 169183,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 160534,
+          "requests": 14
+        },
+        "document": {
+          "bytes": 58453,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 7342,
+          "requests": 6
+        },
+        "third-party": {
+          "bytes": 949746,
+          "requests": 24
+        }
+      },
+      "scripts": 50,
+      "stylesheets": 14,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 1015272,
+      "mainThreadMs": 169.6,
+      "top": [
+        {
+          "entity": "claude.com",
+          "bytes": 432356,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 168759,
+            "media": 263171,
+            "other": 426
+          },
+          "typedBytes": 432356
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 321761,
+          "mainThreadMs": 96.2,
+          "byType": {
+            "script": 321761
+          },
+          "typedBytes": 321761
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 163242,
+          "mainThreadMs": 55.3,
+          "byType": {
+            "script": 161358,
+            "other": 1884
+          },
+          "typedBytes": 163242
+        },
+        {
+          "entity": "claude.ai",
+          "bytes": 52508,
+          "mainThreadMs": 5.2,
+          "byType": {
+            "script": 52508
+          },
+          "typedBytes": 52508
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 45405,
+          "mainThreadMs": 12.9,
+          "byType": {
+            "script": 44981,
+            "image": 424
+          },
+          "typedBytes": 45405
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4618.8,
+      "byGroup": {
+        "scriptEvaluation": 2162.2,
+        "styleLayout": 1148.6,
+        "other": 703.2,
+        "scriptParseCompile": 400.9,
+        "parseHTML": 85.4,
+        "paintCompositeRender": 61.9,
+        "garbageCollection": 56.6
+      },
+      "bootupMs": 2219.5,
+      "longTasks": 17,
+      "longestTaskMs": 230
+    },
+    "dom": {
+      "elements": 541,
+      "depth": 16,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 417397,
+      "unusedCssBytes": 95753,
+      "legacyJsBytes": 14210,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 15575,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 750,
+      "renderBlockingCount": 14,
+      "poorlyCachedBytes": 43136.36666666667,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 28,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 71
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2489.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-07T15:16:10.858Z",
+      "runtimeMs": 9714.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 611,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 4037.2,
+    "elementRenderDelay": 1201.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6647e9738a9ca5f-IAD",
+      "server": "cloudflare",
+      "via": "1.1 google"
+    },
+    "violations": 0,
+    "passes": 759,
+    "incomplete": 1,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "88dfe30a9f08",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "14",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "88dfe30a9f08",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "25",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "c49ec325e688",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "5",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "c49ec325e688",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "88dfe30a9f08",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "22",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
