@@ -1,0 +1,404 @@
+{
+  "url": "https://www.samsung.com/",
+  "name": "Samsung",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796614800105,
+  "date": "2026-12-07T03:40:00.105Z",
+  "runId": "2026-12-07T03-27-03-622Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 196547,
+  "error": null,
+  "variance": {
+    "min": 32,
+    "max": 37,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.samsung.com/",
+    "finalUrl": "https://www.samsung.com/us/",
+    "redirect": {
+      "from": "https://www.samsung.com/",
+      "to": "https://www.samsung.com/us",
+      "chain": [
+        {
+          "url": "https://www.samsung.com/",
+          "status": 301
+        },
+        {
+          "url": "https://www.samsung.com/us/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 34,
+      "accessibility": 100,
+      "best-practices": 50,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2556,
+      "lcp": 6195,
+      "si": 14188,
+      "tbt": 14541,
+      "tti": 47318,
+      "cls": 0.008,
+      "ttfb": 709,
+      "maxPotentialFid": 10000,
+      "serverResponseTime": 408,
+      "networkRtt": 193.8,
+      "networkServerLatency": 361.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 709.2,
+      "resourceLoadDelay": 17.3,
+      "resourceLoadDuration": 118.9,
+      "elementRenderDelay": 207.7
+    },
+    "weight": {
+      "total": 4832821,
+      "requests": 317,
+      "mainDocument": 49330,
+      "byType": {
+        "total": {
+          "bytes": 4832822,
+          "requests": 307
+        },
+        "script": {
+          "bytes": 2959570,
+          "requests": 118
+        },
+        "other": {
+          "bytes": 938480,
+          "requests": 90
+        },
+        "font": {
+          "bytes": 419285,
+          "requests": 9
+        },
+        "image": {
+          "bytes": 329805,
+          "requests": 40
+        },
+        "stylesheet": {
+          "bytes": 117816,
+          "requests": 34
+        },
+        "document": {
+          "bytes": 67866,
+          "requests": 16
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2741960,
+          "requests": 233
+        }
+      },
+      "scripts": 119,
+      "stylesheets": 34,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 35,
+      "bytes": 2702319,
+      "mainThreadMs": 4568.1,
+      "top": [
+        {
+          "entity": "audioeye.com",
+          "bytes": 375276,
+          "mainThreadMs": 2844.3,
+          "byType": {
+            "script": 362823,
+            "stylesheet": 12392,
+            "other": 61
+          },
+          "typedBytes": 375276
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 361493,
+          "mainThreadMs": 37.3,
+          "byType": {
+            "script": 361493
+          },
+          "typedBytes": 361493
+        },
+        {
+          "entity": "Wunderkind",
+          "bytes": 346764,
+          "mainThreadMs": 186.9,
+          "byType": {
+            "script": 337476,
+            "stylesheet": 6042,
+            "other": 2181,
+            "image": 1065
+          },
+          "typedBytes": 346764
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 302696,
+          "mainThreadMs": 234.4,
+          "byType": {
+            "script": 302676,
+            "image": 20
+          },
+          "typedBytes": 302696
+        },
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 190171,
+          "mainThreadMs": 163.6,
+          "byType": {
+            "script": 185951,
+            "image": 4220
+          },
+          "typedBytes": 190171
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 58263.2,
+      "byGroup": {
+        "scriptEvaluation": 52013.2,
+        "other": 3006.2,
+        "scriptParseCompile": 1316.7,
+        "styleLayout": 1006.5,
+        "garbageCollection": 457.6,
+        "parseHTML": 261.6,
+        "paintCompositeRender": 201.5
+      },
+      "bootupMs": 51878.3,
+      "longTasks": 20,
+      "longestTaskMs": 10000
+    },
+    "dom": {
+      "elements": 3948,
+      "depth": 16,
+      "maxChildren": 427
+    },
+    "waste": {
+      "unusedJsBytes": 1177675,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 72963,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 10127,
+      "unminifiedCssBytes": 6402,
+      "renderBlockingMs": 2519,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 1402158.0756944444,
+      "poorlyCachedCount": 133
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 32,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 6,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 49
+        },
+        {
+          "id": "notification-on-start",
+          "title": "Requests the notification permission on page load",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 13,
+      "redirectMs": 819.9,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 59
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2517.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-07T03:40:01.383Z",
+      "runtimeMs": 46533.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1341.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 2374.3,
+    "elementRenderDelay": 312.5
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 3,
+    "passes": 1492,
+    "incomplete": 17,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".truste-custom-wrapper",
+            "snippet": "<div class=\"truste-custom-wrapper\"> <div class=\"truste-custom-img\"> <img alt=\"Samsung\" src=\"https://consent.trustarc.com/get?name=samsungblack_logo.png\"> </div> </div>"
+          },
+          {
+            "selector": ".truste-custom-text-wrapper",
+            "snippet": "<p class=\"truste-custom-text-wrapper\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-copyright-wrap > .footer-language > .footer-language__anchor[data-di-id=\"di-id-8a51b6e9-9a22d789\"][an-ac=\"footer\"]",
+            "snippet": "<a class=\"footer-language__anc...\" href=\"/us/function/ipredir...\" aria-label=\"Choose your location...\" an-tr=\"nv02_footer bottom--...\" an-ca=\"navigation\" an-ac=\"footer\" an-la=\"bottom:country selec...…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7701b859a963",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"63632-662022a6be290\"",
+          "last-modified": "Mon, 07 Dec 2026 02:41:41 GMT"
+        }
+      },
+      {
+        "hash": "004e8a629f2e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"63632-662022a6be290\"",
+          "last-modified": "Mon, 07 Dec 2026 02:41:41 GMT"
+        }
+      },
+      {
+        "hash": "ed3107de8588",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"63632-662022a6be290\"",
+          "last-modified": "Mon, 07 Dec 2026 02:41:41 GMT"
+        }
+      },
+      {
+        "hash": "6dc18e58d3de",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"63632-662022a6be290\"",
+          "last-modified": "Mon, 07 Dec 2026 02:41:41 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

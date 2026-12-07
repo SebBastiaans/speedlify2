@@ -1,0 +1,360 @@
+{
+  "url": "https://tanstack.com/",
+  "name": "TanStack",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796614529420,
+  "date": "2026-12-07T03:35:29.420Z",
+  "runId": "2026-12-07T03-27-03-622Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 140358,
+  "error": null,
+  "variance": {
+    "min": 45,
+    "max": 50,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tanstack.com/",
+    "finalUrl": "https://tanstack.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 47,
+      "accessibility": 96,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1835,
+      "lcp": 7992,
+      "si": 4876,
+      "tbt": 1234,
+      "tti": 13934,
+      "cls": 0.031,
+      "ttfb": 468,
+      "maxPotentialFid": 533,
+      "serverResponseTime": 86,
+      "networkRtt": 1,
+      "networkServerLatency": 167.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 87.4,
+      "resourceLoadDelay": 787.8,
+      "resourceLoadDuration": 73.3,
+      "elementRenderDelay": 227.6
+    },
+    "weight": {
+      "total": 9772162,
+      "requests": 274,
+      "mainDocument": 61457,
+      "byType": {
+        "total": {
+          "bytes": 9741395,
+          "requests": 260
+        },
+        "image": {
+          "bytes": 6799782,
+          "requests": 183
+        },
+        "media": {
+          "bytes": 1691487,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 899682,
+          "requests": 52
+        },
+        "font": {
+          "bytes": 180575,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 77823,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 61457,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 30589,
+          "requests": 16
+        },
+        "third-party": {
+          "bytes": 6761844,
+          "requests": 168
+        }
+      },
+      "scripts": 52,
+      "stylesheets": 2,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 18,
+      "bytes": 6757044,
+      "mainThreadMs": 10.1,
+      "top": [
+        {
+          "entity": "GitHub",
+          "bytes": 6415873,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 6415873
+          },
+          "typedBytes": 6415873
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 108366,
+          "mainThreadMs": 0.6,
+          "byType": {
+            "stylesheet": 1200,
+            "font": 107166
+          },
+          "typedBytes": 108366
+        },
+        {
+          "entity": "Imgur",
+          "bytes": 87064,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 87064
+          },
+          "typedBytes": 87064
+        },
+        {
+          "entity": "superhumanizer.ai",
+          "bytes": 57701,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 57701
+          },
+          "typedBytes": 57701
+        },
+        {
+          "entity": "website-files.com",
+          "bytes": 25403,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 25403
+          },
+          "typedBytes": 25403
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 10903,
+      "byGroup": {
+        "other": 3995.8,
+        "scriptEvaluation": 3642.4,
+        "styleLayout": 2345.8,
+        "paintCompositeRender": 641.9,
+        "garbageCollection": 116.5,
+        "parseHTML": 86.7,
+        "scriptParseCompile": 74.1
+      },
+      "bootupMs": 3692.7,
+      "longTasks": 17,
+      "longestTaskMs": 533
+    },
+    "dom": {
+      "elements": 1756,
+      "depth": 18,
+      "maxChildren": 155
+    },
+    "waste": {
+      "unusedJsBytes": 275954,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10356,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1518,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 7847197.108333332,
+      "poorlyCachedCount": 146
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 27,
+      "failingNodes": 98,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 98
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 81
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2564,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-07T03:35:53.816Z",
+      "runtimeMs": 23094.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "resourceLoadDelay": 8310.1,
+    "resourceLoadDuration": 31364.1,
+    "elementRenderDelay": -28906.4
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "vite",
+      "name": "Vite",
+      "icon": "Vite",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "vite"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6607e314e4b87a3-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 2800,
+    "incomplete": 61,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".min-\\[1120px\\]\\:gap-3",
+            "snippet": "<div class=\"flex min-w-0 flex-1 items-center gap-2 min-[1120px]:gap-3\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "2dcf0f86bc5f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "c1927a314930",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "52906e8290ac",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "320643aa3dc0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "4473b483c3d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {},
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
