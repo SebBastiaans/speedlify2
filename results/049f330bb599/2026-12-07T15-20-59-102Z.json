@@ -1,0 +1,278 @@
+{
+  "url": "https://debitpay.directory/",
+  "name": "debitpay.directory",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796656859102,
+  "date": "2026-12-07T15:20:59.102Z",
+  "runId": "2026-12-07T15-12-03-544Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 29718,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 77,
+    "max": 99,
+    "spread": 22,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://debitpay.directory/",
+    "finalUrl": "https://debitpay.directory/",
+    "redirect": null,
+    "statusCode": "error",
+    "scores": {
+      "performance": 77,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 36,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 962,
+      "lcp": 962,
+      "si": 996,
+      "tbt": 1147,
+      "tti": 5187,
+      "cls": 0.007,
+      "ttfb": 475,
+      "maxPotentialFid": 419,
+      "serverResponseTime": 18,
+      "networkRtt": 15.3,
+      "networkServerLatency": 25.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 50.1,
+      "elementRenderDelay": 228.7
+    },
+    "weight": {
+      "total": 2222403,
+      "requests": 18,
+      "mainDocument": 5323,
+      "byType": {
+        "total": {
+          "bytes": 2222406,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 1738461,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 233905,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 232954,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 17086,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1824042,
+          "requests": 6
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 0,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 28403,
+      "mainThreadMs": 12.4,
+      "top": [
+        {
+          "entity": "cloudflare.com",
+          "bytes": 28403,
+          "mainThreadMs": 12.4,
+          "byType": {
+            "script": 28403
+          },
+          "typedBytes": 28403
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1868.6,
+      "byGroup": {
+        "scriptEvaluation": 1552.8,
+        "other": 174.3,
+        "scriptParseCompile": 61,
+        "garbageCollection": 36.3,
+        "styleLayout": 28.5,
+        "parseHTML": 8.9,
+        "paintCompositeRender": 6.7
+      },
+      "bootupMs": 1609.3,
+      "longTasks": 8,
+      "longestTaskMs": 419
+    },
+    "dom": {
+      "elements": 36,
+      "depth": 8,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 46377,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 13343.919999999998,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "meta-refresh",
+          "title": "The document uses `<meta http-equiv=\"refresh\">`",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 4,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "weight": 4.043478260869565,
+          "nodes": 1
+        },
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has unsuccessful HTTP status code",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 84
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 775.4,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 34
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2606,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-07T15:21:08.096Z",
+      "runtimeMs": 7673.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a66485193edfead1-DFW",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "85538895253e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 19 Nov 2026 17:22:11 GMT"
+        }
+      },
+      {
+        "hash": "ebaa04251b15",
+        "nonce": "37da472c66c6",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
