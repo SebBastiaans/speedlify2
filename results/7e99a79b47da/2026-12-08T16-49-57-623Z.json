@@ -1,0 +1,353 @@
+{
+  "url": "https://about.google/",
+  "name": "Alphabet",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796748597623,
+  "date": "2026-12-08T16:49:57.623Z",
+  "runId": "2026-12-08T16-39-14-943Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 56284,
+  "error": null,
+  "variance": {
+    "min": 61,
+    "max": 62,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://about.google/",
+    "finalUrl": "https://about.google/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 61,
+      "accessibility": 99,
+      "best-practices": 92,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2117,
+      "lcp": 10133,
+      "si": 2117,
+      "tbt": 489,
+      "tti": 10133,
+      "cls": 0,
+      "ttfb": 606,
+      "maxPotentialFid": 245,
+      "serverResponseTime": 7,
+      "networkRtt": 3.6,
+      "networkServerLatency": 22.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 26.7,
+      "resourceLoadDelay": 10.5,
+      "resourceLoadDuration": 32.4,
+      "elementRenderDelay": 1059.8
+    },
+    "weight": {
+      "total": 1179875,
+      "requests": 50,
+      "mainDocument": 29941,
+      "byType": {
+        "total": {
+          "bytes": 1179875,
+          "requests": 49
+        },
+        "script": {
+          "bytes": 648104,
+          "requests": 23
+        },
+        "image": {
+          "bytes": 258238,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 153895,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 85513,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 30782,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 3343,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1149530,
+          "requests": 47
+        }
+      },
+      "scripts": 23,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 1113524,
+      "mainThreadMs": 220.7,
+      "top": [
+        {
+          "entity": "Google CDN",
+          "bytes": 517508,
+          "mainThreadMs": 44.4,
+          "byType": {
+            "script": 177433,
+            "stylesheet": 79718,
+            "image": 258238,
+            "other": 2119
+          },
+          "typedBytes": 517508
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 317508,
+          "mainThreadMs": 150.2,
+          "byType": {
+            "script": 317508
+          },
+          "typedBytes": 317508
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 159690,
+          "mainThreadMs": 1.4,
+          "byType": {
+            "stylesheet": 5795,
+            "font": 153895
+          },
+          "typedBytes": 159690
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 118263,
+          "mainThreadMs": 24.7,
+          "byType": {
+            "script": 118263
+          },
+          "typedBytes": 118263
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 555,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 555
+          },
+          "typedBytes": 555
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1750.6,
+      "byGroup": {
+        "scriptEvaluation": 816.4,
+        "other": 459,
+        "styleLayout": 197.7,
+        "scriptParseCompile": 161.2,
+        "paintCompositeRender": 60.5,
+        "parseHTML": 43,
+        "garbageCollection": 12.7
+      },
+      "bootupMs": 823.4,
+      "longTasks": 6,
+      "longestTaskMs": 245
+    },
+    "dom": {
+      "elements": 573,
+      "depth": 17,
+      "maxChildren": 77
+    },
+    "waste": {
+      "unusedJsBytes": 278798,
+      "unusedCssBytes": 73289,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1987,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 185754.58333333334,
+      "poorlyCachedCount": 17
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 33,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": null,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 29
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3042,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T16:49:58.863Z",
+      "runtimeMs": 7449
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 691.3,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 959,
+    "elementRenderDelay": 3334
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "sffe",
+      "name": "Google",
+      "icon": "Google",
+      "source": "server"
+    },
+    "headers": {
+      "server": "sffe"
+    },
+    "violations": 2,
+    "passes": 493,
+    "incomplete": 3,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h6",
+            "snippet": "<h6 class=\"glue-headline glue-headline--headline-4 glue-spacer-2-bottom\" data-cy=\"title\"> <div class=\"cms-textAlign-center\"></div> </h6>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h6",
+            "snippet": "<h6 class=\"glue-headline glue-headline--headline-4 glue-spacer-2-bottom\" data-cy=\"title\"> <div class=\"cms-textAlign-center\"></div> </h6>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "4d44e042b7fe",
+        "nonce": "071e12df05a0",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "4d44e042b7fe",
+        "nonce": "01ac416e03b9",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "4d44e042b7fe",
+        "nonce": "eadc3afe2fa4",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "4d44e042b7fe",
+        "nonce": "941624754a27",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "4d44e042b7fe",
+        "nonce": "29c3c53be29d",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

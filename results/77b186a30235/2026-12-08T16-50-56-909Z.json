@@ -1,0 +1,334 @@
+{
+  "url": "https://www.amazon.com/",
+  "name": "Amazon",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796748656909,
+  "date": "2026-12-08T16:50:56.909Z",
+  "runId": "2026-12-08T16-39-14-943Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 41651,
+  "error": null,
+  "variance": {
+    "min": 98,
+    "max": 99,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.amazon.com/",
+    "finalUrl": "https://www.amazon.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 96,
+      "best-practices": 81,
+      "seo": 91,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1941,
+      "lcp": 1941,
+      "si": 1941,
+      "tbt": 0,
+      "tti": 1941,
+      "cls": 0,
+      "ttfb": 571,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 326,
+      "networkRtt": 2.6,
+      "networkServerLatency": 120.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 330.9,
+      "elementRenderDelay": 247.5
+    },
+    "weight": {
+      "total": 82551,
+      "requests": 7,
+      "mainDocument": 1359,
+      "byType": {
+        "total": {
+          "bytes": 81803,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 44620,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 19339,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 17116,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 728,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "script": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 81803,
+          "requests": 6
+        }
+      },
+      "scripts": 0,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 36455,
+      "mainThreadMs": 1.2,
+      "top": [
+        {
+          "entity": "Marketplace Web Service",
+          "bytes": 36455,
+          "mainThreadMs": 1.2,
+          "byType": {
+            "stylesheet": 19339,
+            "image": 17116
+          },
+          "typedBytes": 36455
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 724.8,
+      "byGroup": {
+        "scriptEvaluation": 585.8,
+        "other": 99.5,
+        "styleLayout": 21.4,
+        "parseHTML": 12.4,
+        "paintCompositeRender": 3.3,
+        "scriptParseCompile": 2.3
+      },
+      "bootupMs": 586.5,
+      "longTasks": 1,
+      "longestTaskMs": 584
+    },
+    "dom": {
+      "elements": 32,
+      "depth": 12,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 18116,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 910,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 11,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 870.6,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 3
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2952,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T16:50:58.109Z",
+      "runtimeMs": 7650.8
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "elementRenderDelay": 173.5
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Server",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Server"
+    },
+    "violations": 5,
+    "passes": 41,
+    "incomplete": 3,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".a-alert",
+            "snippet": "<div class=\"a-box a-alert a-alert-info a-spacing-base\"> <div class=\"a-box-inner\"> <i class=\"a-icon a-icon-alert\" alt=\"Alert icon\"></i> <h4>Click the button below to continue shopping</h4> </div> </di…"
+          },
+          {
+            "selector": ".a-spacing-small",
+            "snippet": "<div class=\"a-text-center a-spacing-small a-size-mini\">"
+          },
+          {
+            "selector": ".a-color-base",
+            "snippet": "<div class=\"a-text-center a-size-mini a-color-base\"> © 1996-2025, Amazon.com, Inc. or its affiliates </div>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html class=\"a-no-js\" lang=\"en-us\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html class=\"a-no-js\" lang=\"en-us\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "297971c57c7c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "NotCacheable from child"
+        }
+      },
+      {
+        "hash": "dc50f6c11121",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "NotCacheable from child"
+        }
+      },
+      {
+        "hash": "d96c86401d33",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "NotCacheable from child"
+        }
+      },
+      {
+        "hash": "7d7abaaf6641",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "NotCacheable from child"
+        }
+      },
+      {
+        "hash": "6768f5fb7784",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "NotCacheable from child"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

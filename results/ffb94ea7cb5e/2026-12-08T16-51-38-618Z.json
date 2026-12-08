@@ -1,0 +1,364 @@
+{
+  "url": "https://www.fastly.com/",
+  "name": "Fastly",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796748698618,
+  "date": "2026-12-08T16:51:38.618Z",
+  "runId": "2026-12-08T16-39-14-943Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 96803,
+  "error": null,
+  "variance": {
+    "min": 53,
+    "max": 69,
+    "spread": 16,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.fastly.com/",
+    "finalUrl": "https://www.fastly.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 55,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1068,
+      "lcp": 11499,
+      "si": 3187,
+      "tbt": 797,
+      "tti": 14118,
+      "cls": 0,
+      "ttfb": 612,
+      "maxPotentialFid": 311,
+      "serverResponseTime": 3,
+      "networkRtt": 85.4,
+      "networkServerLatency": 108.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.7,
+      "resourceLoadDelay": 69,
+      "resourceLoadDuration": 17,
+      "elementRenderDelay": 525.8
+    },
+    "weight": {
+      "total": 2067267,
+      "requests": 164,
+      "mainDocument": 43682,
+      "byType": {
+        "total": {
+          "bytes": 2060408,
+          "requests": 160
+        },
+        "script": {
+          "bytes": 1367395,
+          "requests": 40
+        },
+        "image": {
+          "bytes": 571624,
+          "requests": 62
+        },
+        "document": {
+          "bytes": 44442,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 29878,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 27367,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 19702,
+          "requests": 44
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 729197,
+          "requests": 84
+        }
+      },
+      "scripts": 41,
+      "stylesheets": 11,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 25,
+      "bytes": 726070,
+      "mainThreadMs": 177.9,
+      "top": [
+        {
+          "entity": "Pendo",
+          "bytes": 207368,
+          "mainThreadMs": 24.2,
+          "byType": {
+            "script": 206906,
+            "other": 364,
+            "image": 98
+          },
+          "typedBytes": 207368
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 190765,
+          "mainThreadMs": 58.2,
+          "byType": {
+            "script": 190748,
+            "image": 17
+          },
+          "typedBytes": 190765
+        },
+        {
+          "entity": "intellimize.co",
+          "bytes": 117672,
+          "mainThreadMs": 24.9,
+          "byType": {
+            "script": 114711,
+            "other": 2961
+          },
+          "typedBytes": 117672
+        },
+        {
+          "entity": "zoominfo.com",
+          "bytes": 35872,
+          "mainThreadMs": 9.2,
+          "byType": {
+            "script": 32306,
+            "other": 3566
+          },
+          "typedBytes": 35872
+        },
+        {
+          "entity": "Bizible",
+          "bytes": 26174,
+          "mainThreadMs": 7.9,
+          "byType": {
+            "script": 25780,
+            "image": 394
+          },
+          "typedBytes": 26174
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4399.8,
+      "byGroup": {
+        "scriptEvaluation": 2395.4,
+        "other": 1003.8,
+        "styleLayout": 386.9,
+        "scriptParseCompile": 359.8,
+        "paintCompositeRender": 104.9,
+        "garbageCollection": 78.5,
+        "parseHTML": 70.4
+      },
+      "bootupMs": 2451,
+      "longTasks": 14,
+      "longestTaskMs": 311
+    },
+    "dom": {
+      "elements": 1537,
+      "depth": 16,
+      "maxChildren": 21
+    },
+    "waste": {
+      "unusedJsBytes": 512014,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10926,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2499,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 464505.9395833334,
+      "poorlyCachedCount": 18
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 30,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 36
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 61
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2948,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T16:52:17.349Z",
+      "runtimeMs": 12433.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "resourceLoadDelay": 1074.9,
+    "resourceLoadDuration": 1067.4,
+    "elementRenderDelay": 68.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Artisanal bits",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Artisanal bits",
+      "x-served-by": "cache-iad-khef600084-IAD"
+    },
+    "violations": 1,
+    "passes": 1127,
+    "incomplete": 27,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._internal_wrryh_31",
+            "snippet": "<div class=\"_internal_wrryh_31 _dismissible_wrryh_61\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "1cd8ab201522",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 07 Dec 2026 23:44:32 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "1cd8ab201522",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 07 Dec 2026 23:44:32 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "1cd8ab201522",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 07 Dec 2026 23:44:32 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "1cd8ab201522",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 07 Dec 2026 23:44:32 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "1cd8ab201522",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
