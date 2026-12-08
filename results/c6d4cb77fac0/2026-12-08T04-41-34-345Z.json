@@ -1,0 +1,377 @@
+{
+  "url": "https://www.ti.com/",
+  "name": "Texas Instruments",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796704894345,
+  "date": "2026-12-08T04:41:34.345Z",
+  "runId": "2026-12-08T04-21-14-173Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 147337,
+  "error": null,
+  "variance": {
+    "min": 12,
+    "max": 15,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.ti.com/",
+    "finalUrl": "https://www.ti.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 15,
+      "accessibility": 95,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 0
+    },
+    "timings": {
+      "fcp": 1407,
+      "lcp": 12054,
+      "si": 7047,
+      "tbt": 2149,
+      "tti": 30306,
+      "cls": 2.037,
+      "ttfb": 657,
+      "maxPotentialFid": 585,
+      "serverResponseTime": 23,
+      "networkRtt": 6.5,
+      "networkServerLatency": 209.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 24.4,
+      "resourceLoadDelay": 683.8,
+      "resourceLoadDuration": 14.5,
+      "elementRenderDelay": 163.2
+    },
+    "weight": {
+      "total": 39054347,
+      "requests": 283,
+      "mainDocument": 86506,
+      "byType": {
+        "total": {
+          "bytes": 39051433,
+          "requests": 276
+        },
+        "media": {
+          "bytes": 34308213,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 3723865,
+          "requests": 162
+        },
+        "image": {
+          "bytes": 485750,
+          "requests": 26
+        },
+        "font": {
+          "bytes": 357735,
+          "requests": 9
+        },
+        "document": {
+          "bytes": 91027,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 48755,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 36088,
+          "requests": 64
+        },
+        "third-party": {
+          "bytes": 2488947,
+          "requests": 149
+        }
+      },
+      "scripts": 167,
+      "stylesheets": 8,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 19,
+      "bytes": 5988139,
+      "mainThreadMs": 746.4,
+      "top": [
+        {
+          "entity": "katalon.com",
+          "bytes": 3973326,
+          "mainThreadMs": 207.8,
+          "byType": {
+            "script": 3971926,
+            "other": 1400
+          },
+          "typedBytes": 3973326
+        },
+        {
+          "entity": "Optimizely",
+          "bytes": 1035796,
+          "mainThreadMs": 146.8,
+          "byType": {
+            "script": 1035722,
+            "other": 74
+          },
+          "typedBytes": 1035796
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 362722,
+          "mainThreadMs": 146,
+          "byType": {
+            "script": 362722
+          },
+          "typedBytes": 362722
+        },
+        {
+          "entity": "coveo.com",
+          "bytes": 255335,
+          "mainThreadMs": 37.6,
+          "byType": {
+            "script": 250651,
+            "other": 4684
+          },
+          "typedBytes": 255335
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 213184,
+          "mainThreadMs": 81.8,
+          "byType": {
+            "script": 213184
+          },
+          "typedBytes": 213184
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 10098.6,
+      "byGroup": {
+        "scriptEvaluation": 5455,
+        "other": 2138.3,
+        "scriptParseCompile": 1073.6,
+        "styleLayout": 719.7,
+        "paintCompositeRender": 461.7,
+        "parseHTML": 132.8,
+        "garbageCollection": 117.4
+      },
+      "bootupMs": 6068.4,
+      "longTasks": 20,
+      "longestTaskMs": 585
+    },
+    "dom": {
+      "elements": 2086,
+      "depth": 27,
+      "maxChildren": 141
+    },
+    "waste": {
+      "unusedJsBytes": 2206426,
+      "unusedCssBytes": 19712,
+      "legacyJsBytes": 101605,
+      "duplicatedJsBytes": 8852,
+      "unminifiedJsBytes": 11670,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 3461372.968750002,
+      "poorlyCachedCount": 182
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 29,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "aria-required-children",
+          "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 43
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 65
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 76
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3404,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T04:41:56.956Z",
+      "runtimeMs": 19493.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.1,
+    "resourceLoadDelay": 9898.4,
+    "resourceLoadDuration": 2052.4,
+    "elementRenderDelay": 23.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Apache",
+      "detailIcon": "Apache",
+      "source": "server"
+    },
+    "headers": {
+      "server": "Apache"
+    },
+    "violations": 1,
+    "passes": 1569,
+    "incomplete": 20,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-required-children",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Certain ARIA roles must contain particular children",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ti_p-responsiveHeader-nav-bar-list",
+            "snippet": "<ul class=\"ti_p-responsiveHeader-nav-bar-list\" role=\"menubar\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e211c684b6be",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"spobb3gv2dhr0c\"",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "e211c684b6be",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"spobb3gv2dhr0c\"",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "e211c684b6be",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"spobb3gv2dhr0c\"",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "e211c684b6be",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"spobb3gv2dhr0c\"",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "e211c684b6be",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"spobb3gv2dhr0c\"",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

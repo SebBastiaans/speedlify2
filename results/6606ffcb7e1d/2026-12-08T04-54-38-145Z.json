@@ -1,0 +1,367 @@
+{
+  "url": "https://emberjs.com/",
+  "name": "Ember",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796705678145,
+  "date": "2026-12-08T04:54:38.145Z",
+  "runId": "2026-12-08T04-21-14-173Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 50084,
+  "error": null,
+  "variance": {
+    "min": 73,
+    "max": 81,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://emberjs.com/",
+    "finalUrl": "https://emberjs.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1081,
+      "lcp": 5378,
+      "si": 1081,
+      "tbt": 268,
+      "tti": 7125,
+      "cls": 0,
+      "ttfb": 631,
+      "maxPotentialFid": 235,
+      "serverResponseTime": 31,
+      "networkRtt": 0,
+      "networkServerLatency": 30.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 32.4,
+      "resourceLoadDelay": 156.7,
+      "resourceLoadDuration": 40.7,
+      "elementRenderDelay": 114.7
+    },
+    "weight": {
+      "total": 1164098,
+      "requests": 48,
+      "mainDocument": 27719,
+      "byType": {
+        "total": {
+          "bytes": 1163126,
+          "requests": 46
+        },
+        "script": {
+          "bytes": 554624,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 332732,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 224976,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 27719,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 21684,
+          "requests": 19
+        },
+        "other": {
+          "bytes": 1391,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 191131,
+          "requests": 4
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 19,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 191131,
+      "mainThreadMs": 40,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 169496,
+          "mainThreadMs": 30.2,
+          "byType": {
+            "script": 169496
+          },
+          "typedBytes": 169496
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 21635,
+          "mainThreadMs": 9.8,
+          "byType": {
+            "script": 21597,
+            "other": 38
+          },
+          "typedBytes": 21635
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1235.2,
+      "byGroup": {
+        "scriptEvaluation": 483.8,
+        "other": 360.2,
+        "styleLayout": 158.1,
+        "scriptParseCompile": 118.6,
+        "paintCompositeRender": 54.3,
+        "parseHTML": 38.6,
+        "garbageCollection": 21.5
+      },
+      "bootupMs": 530.9,
+      "longTasks": 5,
+      "longestTaskMs": 235
+    },
+    "dom": {
+      "elements": 523,
+      "depth": 11,
+      "maxChildren": 25
+    },
+    "waste": {
+      "unusedJsBytes": 324494,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 20,
+      "poorlyCachedBytes": 16233.85,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 27,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 12
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3459,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T04:54:47.916Z",
+      "runtimeMs": 7147.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "resourceLoadDelay": 756.3,
+    "resourceLoadDuration": 649,
+    "elementRenderDelay": 39.9
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "ember",
+      "name": "Ember.js",
+      "icon": "Emberdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "ember"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M9A03BGC186ACEJ8Q2J36XT8"
+    },
+    "violations": 6,
+    "passes": 938,
+    "incomplete": 44,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#ember-addons-panel-0 > code > pre",
+            "snippet": "<pre class=\"mt-3\">&gt; ember install ember-concurrency</pre>"
+          },
+          {
+            "selector": ".bg-shape-boxes > .container > .grid.lg\\:grid-2.list-unstyled > .card--link.card:nth-child(1) > .card__content > h3 > a",
+            "snippet": "<a href=\"https://guides.emberjs.com/release/\">Read the Guides</a>"
+          },
+          {
+            "selector": "h3 > a[href$=\"blog.emberjs.com\"]",
+            "snippet": "<a href=\"https://blog.emberjs.com\">Read Our Blog</a>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-help > .py-1.container > a:nth-child(1)",
+            "snippet": "<a href=\"mailto:help@emberjs.com?subject=Help\">email</a>"
+          },
+          {
+            "selector": ".py-1.container > a:nth-child(2)",
+            "snippet": "<a href=\"https://github.com/ember-learn/ember-website/issues/new\"> issue</a>"
+          },
+          {
+            "selector": ".py-1.container > a[href$=\"emberjs\"]",
+            "snippet": "<a href=\"https://discord.gg/emberjs\">Ember Discord</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "46bb7a7d8a44",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6212",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31529789",
+          "etag": "W/\"93690dc016be6a95eb3136b2e0fd0f24-ssl\""
+        }
+      },
+      {
+        "hash": "46bb7a7d8a44",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6220",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31529781",
+          "etag": "W/\"93690dc016be6a95eb3136b2e0fd0f24-ssl\""
+        }
+      },
+      {
+        "hash": "46bb7a7d8a44",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6228",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31529773",
+          "etag": "W/\"93690dc016be6a95eb3136b2e0fd0f24-ssl\""
+        }
+      },
+      {
+        "hash": "46bb7a7d8a44",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6235",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31529766",
+          "etag": "W/\"93690dc016be6a95eb3136b2e0fd0f24-ssl\""
+        }
+      },
+      {
+        "hash": "46bb7a7d8a44",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31529743",
+          "etag": "W/\"93690dc016be6a95eb3136b2e0fd0f24-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
