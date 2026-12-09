@@ -1,0 +1,421 @@
+{
+  "url": "https://x.ai/",
+  "name": "xAI",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1796785243668,
+  "date": "2026-12-09T03:00:43.668Z",
+  "runId": "2026-12-09T02-34-24-187Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 419707,
+  "error": null,
+  "variance": {
+    "min": 57,
+    "max": 58,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://x.ai/",
+    "finalUrl": "https://spacexsi.com/",
+    "redirect": {
+      "from": "https://x.ai/",
+      "to": "https://spacexsi.com/",
+      "chain": [
+        {
+          "url": "https://x.ai/",
+          "status": 308
+        },
+        {
+          "url": "https://spacexsi.com/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        308
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 58,
+      "accessibility": 95,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2423,
+      "lcp": 2423,
+      "si": 7215,
+      "tbt": 153843,
+      "tti": 177698,
+      "cls": 0,
+      "ttfb": 633,
+      "maxPotentialFid": 1213,
+      "serverResponseTime": 97,
+      "networkRtt": 68,
+      "networkServerLatency": 114.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 294.5,
+      "elementRenderDelay": 71.6
+    },
+    "weight": {
+      "total": 2794111,
+      "requests": 134,
+      "mainDocument": 121098,
+      "byType": {
+        "total": {
+          "bytes": 2794111,
+          "requests": 134
+        },
+        "script": {
+          "bytes": 2134903,
+          "requests": 63
+        },
+        "other": {
+          "bytes": 248187,
+          "requests": 48
+        },
+        "image": {
+          "bytes": 154324,
+          "requests": 12
+        },
+        "document": {
+          "bytes": 121999,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 82512,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 52186,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1343874,
+          "requests": 65
+        }
+      },
+      "scripts": 63,
+      "stylesheets": 6,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 15,
+      "bytes": 2765984,
+      "mainThreadMs": 42758.9,
+      "top": [
+        {
+          "entity": "spacexsi.com",
+          "bytes": 1450123,
+          "mainThreadMs": 42443.1,
+          "byType": {
+            "script": 874072,
+            "document": 121098,
+            "stylesheet": 51959,
+            "other": 195323,
+            "image": 125159,
+            "font": 82512
+          },
+          "typedBytes": 1450123
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 522934,
+          "mainThreadMs": 129.5,
+          "byType": {
+            "script": 522934
+          },
+          "typedBytes": 522934
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 228836,
+          "mainThreadMs": 16.7,
+          "byType": {
+            "script": 161729,
+            "other": 41011,
+            "image": 26096
+          },
+          "typedBytes": 228836
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 221695,
+          "mainThreadMs": 78.8,
+          "byType": {
+            "script": 221675,
+            "image": 20
+          },
+          "typedBytes": 221695
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 165185,
+          "mainThreadMs": 48.6,
+          "byType": {
+            "script": 161367,
+            "other": 3818
+          },
+          "typedBytes": 165185
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 178907.6,
+      "byGroup": {
+        "scriptEvaluation": 171589,
+        "other": 5724.8,
+        "scriptParseCompile": 580.1,
+        "styleLayout": 547.3,
+        "paintCompositeRender": 198.1,
+        "garbageCollection": 194.1,
+        "parseHTML": 74.2
+      },
+      "bootupMs": 171743.6,
+      "longTasks": 20,
+      "longestTaskMs": 1213
+    },
+    "dom": {
+      "elements": 943,
+      "depth": 17,
+      "maxChildren": 25
+    },
+    "waste": {
+      "unusedJsBytes": 635354,
+      "unusedCssBytes": 25152,
+      "legacyJsBytes": 100434,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 155,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 505019.15402777767,
+      "poorlyCachedCount": 16
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 30,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 29
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 848.8,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 73
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2949,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-09T03:00:44.915Z",
+      "runtimeMs": 73935.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1696.2,
+    "elementRenderDelay": 849.8
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a670c84eee300332-SEA",
+      "server": "cloudflare"
+    },
+    "violations": 5,
+    "passes": 987,
+    "incomplete": 69,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-eyebrow-lead",
+            "snippet": "<p class=\"text-eyebrow-lead text-sm leading-4 font-medium\">Scale faster</p>"
+          },
+          {
+            "selector": "h1",
+            "snippet": "<h1 class=\"font-display text-2xl leading-8 tracking-normal text-balance sm:text-[2rem] sm:leading-10 text-primary mt-2\">Frontier AI models<br>for everything you build.</h1>"
+          },
+          {
+            "selector": ".mt-\\[15px\\]",
+            "snippet": "<div class=\"relative z-10 mt-[15px] grid items-start gap-4 max-sm:min-h-[216px] max-sm:content-start lg:grid-cols-[1fr_auto]\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".justify-self-start",
+            "snippet": "<a aria-label=\"Meet Grok 4.7, our n...\" data-track=\"home.hero.meet-grok-...\" class=\"group/trigger inline...\" href=\"/news/grok-4-7\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, height=device-height, initial-scale=1, maximum-scale=1\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6f454d603096",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1\n1"
+        }
+      },
+      {
+        "hash": "6f454d603096",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1\n1"
+        }
+      },
+      {
+        "hash": "6f454d603096",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1\n1"
+        }
+      },
+      {
+        "hash": "6f454d603096",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1\n1"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
