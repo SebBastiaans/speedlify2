@@ -1,0 +1,408 @@
+{
+  "url": "https://geolytix.com/",
+  "name": "geolytix.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796783695897,
+  "date": "2026-12-09T02:34:55.897Z",
+  "runId": "2026-12-09T02-34-21-085Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 31700,
+  "error": null,
+  "variance": {
+    "min": 68,
+    "max": 89,
+    "spread": 21,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://geolytix.com/",
+    "finalUrl": "https://geolytix.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 88,
+      "accessibility": 88,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1224,
+      "lcp": 3790,
+      "si": 1224,
+      "tbt": 90,
+      "tti": 3931,
+      "cls": 0.003,
+      "ttfb": 617,
+      "maxPotentialFid": 123,
+      "serverResponseTime": 11,
+      "networkRtt": 0.3,
+      "networkServerLatency": 58.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 13,
+      "resourceLoadDelay": 19.9,
+      "resourceLoadDuration": 27.2,
+      "elementRenderDelay": 155
+    },
+    "weight": {
+      "total": 2728919,
+      "requests": 106,
+      "mainDocument": 47337,
+      "byType": {
+        "total": {
+          "bytes": 2723777,
+          "requests": 105
+        },
+        "image": {
+          "bytes": 2456962,
+          "requests": 90
+        },
+        "script": {
+          "bytes": 112505,
+          "requests": 8
+        },
+        "font": {
+          "bytes": 98127,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 47337,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 7749,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1097,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2526813,
+          "requests": 80
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 1,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 2526813,
+      "mainThreadMs": 41,
+      "top": [
+        {
+          "entity": "Cloudinary",
+          "bytes": 2429753,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2429753
+          },
+          "typedBytes": 2429753
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 97060,
+          "mainThreadMs": 41,
+          "byType": {
+            "script": 95683,
+            "other": 556,
+            "image": 821
+          },
+          "typedBytes": 97060
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1823.1,
+      "byGroup": {
+        "other": 674.6,
+        "scriptEvaluation": 601.3,
+        "styleLayout": 345.7,
+        "paintCompositeRender": 130.1,
+        "parseHTML": 43.4,
+        "scriptParseCompile": 28
+      },
+      "bootupMs": 605.1,
+      "longTasks": 5,
+      "longestTaskMs": 123
+    },
+    "dom": {
+      "elements": 1098,
+      "depth": 15,
+      "maxChildren": 32
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 24685,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 91726.6,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 28,
+      "failingNodes": 43,
+      "failing": [
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 37
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 45
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2528,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-09T02:35:07.634Z",
+      "runtimeMs": 9497.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "cle1::zpftt-1796783725646-63376936b05f"
+    },
+    "violations": 44,
+    "passes": 1538,
+    "incomplete": 31,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": 37,
+        "help": "ARIA hidden element must not be focusable or contain focusable elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#tns1 > .tns-item[aria-hidden=\"true\"]:nth-child(1)",
+            "snippet": "<li class=\"tns-item\" aria-hidden=\"true\" tabindex=\"-1\">"
+          },
+          {
+            "selector": "#tns1 > .tns-item[aria-hidden=\"true\"]:nth-child(2)",
+            "snippet": "<li class=\"tns-item\" aria-hidden=\"true\" tabindex=\"-1\">"
+          },
+          {
+            "selector": "#tns1 > .tns-item[aria-hidden=\"true\"]:nth-child(3)",
+            "snippet": "<li class=\"tns-item\" aria-hidden=\"true\" tabindex=\"-1\">"
+          },
+          {
+            "selector": "#tns1-item6",
+            "snippet": "<li class=\"tns-item\" id=\"tns1-item6\" aria-hidden=\"true\" tabindex=\"-1\">"
+          },
+          {
+            "selector": "#tns1-item7",
+            "snippet": "<li class=\"tns-item\" id=\"tns1-item7\" aria-hidden=\"true\" tabindex=\"-1\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "menu-toggle > .w-\\[10rem\\][href=\"/\"]",
+            "snippet": "<a href=\"/\" class=\"w-[10rem]\">"
+          },
+          {
+            "selector": "a[plain=\"\"]",
+            "snippet": "<a href=\"/ai-location-planning/\" class=\"icon breakout-button text-4\" plain=\"\">"
+          },
+          {
+            "selector": ".w-\\[10rem\\].no-underline[href=\"/\"]",
+            "snippet": "<a href=\"/\" class=\"w-[10rem] no-underline\">"
+          },
+          {
+            "selector": "li:nth-child(1) > a[href$=\"geolytix\"]",
+            "snippet": "<a href=\"https://twitter.com/geolytix\" target=\"_blank\" rel=\"noopener noreferrer\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-salmon",
+            "snippet": "<h3 class=\"max-w-[20ch] text-salmon\">The core of your location or real estate strategy</h3>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".gap-s-l > .space-y-xs:nth-child(1) > h4",
+            "snippet": "<h4 class=\"mono\">Network Strategy</h4>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "aside:nth-child(3)",
+            "snippet": "<aside class=\"relative py-2xl\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8cd45ae95804",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "60875",
+          "etag": "W/\"ac53ea7d360784971ae80024a5548b1d\"",
+          "last-modified": "Tue, 08 Dec 2026 09:40:21 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "8cd45ae95804",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "60886",
+          "etag": "W/\"ac53ea7d360784971ae80024a5548b1d\"",
+          "last-modified": "Tue, 08 Dec 2026 09:40:21 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "8cd45ae95804",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "60895",
+          "etag": "W/\"ac53ea7d360784971ae80024a5548b1d\"",
+          "last-modified": "Tue, 08 Dec 2026 09:40:21 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "8cd45ae95804",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ac53ea7d360784971ae80024a5548b1d\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

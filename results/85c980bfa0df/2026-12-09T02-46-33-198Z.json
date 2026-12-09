@@ -1,0 +1,329 @@
+{
+  "url": "https://wordpress.com/",
+  "name": "WordPress.com",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1796784393198,
+  "date": "2026-12-09T02:46:33.198Z",
+  "runId": "2026-12-09T02-34-21-085Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 63360,
+  "error": null,
+  "variance": {
+    "min": 76,
+    "max": 79,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://wordpress.com/",
+    "finalUrl": "https://wordpress.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 77,
+      "accessibility": 94,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1356,
+      "lcp": 3156,
+      "si": 1655,
+      "tbt": 654,
+      "tti": 11745,
+      "cls": 0.024,
+      "ttfb": 606,
+      "maxPotentialFid": 458,
+      "serverResponseTime": 30,
+      "networkRtt": 9.5,
+      "networkServerLatency": 141.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 32.4,
+      "resourceLoadDelay": 20.9,
+      "resourceLoadDuration": 8.6,
+      "elementRenderDelay": 97.2
+    },
+    "weight": {
+      "total": 1898562,
+      "requests": 70,
+      "mainDocument": 72629,
+      "byType": {
+        "total": {
+          "bytes": 1898562,
+          "requests": 68
+        },
+        "image": {
+          "bytes": 815817,
+          "requests": 32
+        },
+        "script": {
+          "bytes": 810280,
+          "requests": 20
+        },
+        "font": {
+          "bytes": 136300,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 72649,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 55746,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 7770,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1871080,
+          "requests": 62
+        }
+      },
+      "scripts": 20,
+      "stylesheets": 4,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 723084,
+      "mainThreadMs": 339.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 355193,
+          "mainThreadMs": 194.1,
+          "byType": {
+            "script": 355193
+          },
+          "typedBytes": 355193
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 212249,
+          "mainThreadMs": 93.9,
+          "byType": {
+            "script": 212249
+          },
+          "typedBytes": 212249
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 104495,
+          "mainThreadMs": 11.7,
+          "byType": {
+            "script": 103878,
+            "other": 168,
+            "stylesheet": 385,
+            "image": 64
+          },
+          "typedBytes": 104495
+        },
+        {
+          "entity": "Parse.ly",
+          "bytes": 22510,
+          "mainThreadMs": 17.9,
+          "byType": {
+            "script": 22356,
+            "image": 154
+          },
+          "typedBytes": 22510
+        },
+        {
+          "entity": "Bing Ads",
+          "bytes": 17140,
+          "mainThreadMs": 13.5,
+          "byType": {
+            "script": 17017,
+            "image": 123
+          },
+          "typedBytes": 17140
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3612.1,
+      "byGroup": {
+        "scriptEvaluation": 1564.6,
+        "styleLayout": 752.4,
+        "other": 705.5,
+        "scriptParseCompile": 256.6,
+        "paintCompositeRender": 155,
+        "parseHTML": 111.5,
+        "garbageCollection": 66.4
+      },
+      "bootupMs": 1704.9,
+      "longTasks": 13,
+      "longestTaskMs": 458
+    },
+    "dom": {
+      "elements": 1506,
+      "depth": 15,
+      "maxChildren": 46
+    },
+    "waste": {
+      "unusedJsBytes": 310866,
+      "unusedCssBytes": 34205,
+      "legacyJsBytes": 24097,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 233405.65454920597,
+      "poorlyCachedCount": 16
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 33,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "presentation-role-conflict",
+          "title": "Elements with `role=\"none\"` or `role=\"presentation\"` have conflicts",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 5
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 50
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2533.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-09T02:46:43.891Z",
+      "runtimeMs": 9142.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 710.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1271,
+    "elementRenderDelay": 171.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Checking your browser...",
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c3405e81d87f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "c3405e81d87f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "c3405e81d87f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "c3405e81d87f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
