@@ -1,0 +1,375 @@
+{
+  "url": "https://railway.com/",
+  "name": "Railway",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796834849225,
+  "date": "2026-12-09T16:47:29.225Z",
+  "runId": "2026-12-09T16-33-08-517Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 253197,
+  "error": null,
+  "variance": {
+    "min": 35,
+    "max": 37,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://railway.com/",
+    "finalUrl": "https://railway.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 36,
+      "accessibility": 96,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 93
+    },
+    "timings": {
+      "fcp": 2647,
+      "lcp": 8477,
+      "si": 4632,
+      "tbt": 2382,
+      "tti": 19601,
+      "cls": 0.124,
+      "ttfb": 675,
+      "maxPotentialFid": 746,
+      "serverResponseTime": 20,
+      "networkRtt": 9.6,
+      "networkServerLatency": 79.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 22.2,
+      "resourceLoadDelay": 9.5,
+      "resourceLoadDuration": 51.2,
+      "elementRenderDelay": 189
+    },
+    "weight": {
+      "total": 3346972,
+      "requests": 214,
+      "mainDocument": 207950,
+      "byType": {
+        "total": {
+          "bytes": 3341742,
+          "requests": 211
+        },
+        "script": {
+          "bytes": 2304942,
+          "requests": 143
+        },
+        "image": {
+          "bytes": 523811,
+          "requests": 22
+        },
+        "font": {
+          "bytes": 209348,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 207950,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 79316,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 16375,
+          "requests": 33
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 466471,
+          "requests": 42
+        }
+      },
+      "scripts": 145,
+      "stylesheets": 6,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 10,
+      "bytes": 466534,
+      "mainThreadMs": 230.3,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 212325,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "stylesheet": 2977,
+            "font": 209348
+          },
+          "typedBytes": 212325
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 163907,
+          "mainThreadMs": 65.5,
+          "byType": {
+            "script": 163907
+          },
+          "typedBytes": 163907
+        },
+        {
+          "entity": "Osano CMP",
+          "bytes": 74659,
+          "mainThreadMs": 162.1,
+          "byType": {
+            "script": 71897,
+            "other": 2762
+          },
+          "typedBytes": 74659
+        },
+        {
+          "entity": "browser-intake-datadoghq.com",
+          "bytes": 5810,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 5810
+          },
+          "typedBytes": 5810
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3215,
+          "mainThreadMs": 0.9,
+          "byType": {
+            "script": 2781,
+            "image": 434
+          },
+          "typedBytes": 3215
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 10581.6,
+      "byGroup": {
+        "scriptEvaluation": 6001.6,
+        "other": 2534.4,
+        "styleLayout": 1045.6,
+        "garbageCollection": 543,
+        "paintCompositeRender": 246.3,
+        "scriptParseCompile": 119.4,
+        "parseHTML": 91.3
+      },
+      "bootupMs": 5727.2,
+      "longTasks": 20,
+      "longestTaskMs": 746
+    },
+    "dom": {
+      "elements": 7905,
+      "depth": 25,
+      "maxChildren": 360
+    },
+    "waste": {
+      "unusedJsBytes": 1045261,
+      "unusedCssBytes": 70607,
+      "legacyJsBytes": 20298,
+      "duplicatedJsBytes": 2113,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1371,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 621451.9583333334,
+      "poorlyCachedCount": 19
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 26,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 9
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 67
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2976,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-09T16:49:33.995Z",
+      "runtimeMs": 61016.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 592.4,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 7060.9,
+    "elementRenderDelay": 36.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "vite",
+      "name": "Vite",
+      "icon": "Vite",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react",
+        "lit",
+        "vite"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "railway",
+      "name": "Railway",
+      "icon": "Railway",
+      "source": "server"
+    },
+    "headers": {
+      "server": "railway-hikari"
+    },
+    "violations": 3,
+    "passes": 7130,
+    "incomplete": 77,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".whitespace-pre > .text-gray-400",
+            "snippet": "<span class=\"text-gray-400\">Write a RailQL query, or type anything to search your logs</span>"
+          },
+          {
+            "selector": ".opacity-40.sm\\:flex-row.sm\\:items-center > .items-center.flex:nth-child(1) > .leading-6.text-base.font-medium",
+            "snippet": "<div class=\"text-base leading-6 font-medium text-white\">Alternative to</div>"
+          },
+          {
+            "selector": ".w-\\[360px\\].h-\\[246px\\].pt-6:nth-child(1) > .gap-3.items-center.flex > .text-sm.leading-5 > .text-white\\/50",
+            "snippet": "<div class=\"text-white/50\">@thalesgelinger_</div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f6ed47e19545",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "235e7e76364b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "630fff506918",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "ad64a0c8a6cc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "b3781a5ea330",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

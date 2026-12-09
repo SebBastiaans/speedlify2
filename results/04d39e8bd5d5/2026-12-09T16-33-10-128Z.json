@@ -1,0 +1,288 @@
+{
+  "url": "https://openai.com/",
+  "name": "OpenAI",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1796833990128,
+  "date": "2026-12-09T16:33:10.128Z",
+  "runId": "2026-12-09T16-33-08-517Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 152716,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://openai.com/",
+    "finalUrl": "https://openai.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 29,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 6464,
+      "lcp": 25865,
+      "si": 6464,
+      "tbt": 3702,
+      "tti": 42976,
+      "cls": 0,
+      "ttfb": 703,
+      "maxPotentialFid": 805,
+      "serverResponseTime": 218,
+      "networkRtt": 11,
+      "networkServerLatency": 103.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 295.7,
+      "resourceLoadDelay": 76.3,
+      "resourceLoadDuration": 160.2,
+      "elementRenderDelay": 315.6
+    },
+    "weight": {
+      "total": 6905193,
+      "requests": 283,
+      "mainDocument": 53277,
+      "byType": {
+        "total": {
+          "bytes": 6905193,
+          "requests": 283
+        },
+        "script": {
+          "bytes": 5507128,
+          "requests": 120
+        },
+        "other": {
+          "bytes": 688719,
+          "requests": 65
+        },
+        "stylesheet": {
+          "bytes": 336236,
+          "requests": 84
+        },
+        "font": {
+          "bytes": 167281,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 152552,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 53277,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 566544,
+          "requests": 30
+        }
+      },
+      "scripts": 120,
+      "stylesheets": 84,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 566544,
+      "mainThreadMs": 35.3,
+      "top": [
+        {
+          "entity": "chatgpt.com",
+          "bytes": 403275,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 403275
+          },
+          "typedBytes": 403275
+        },
+        {
+          "entity": "ctfassets.net",
+          "bytes": 152552,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 152552
+          },
+          "typedBytes": 152552
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 35.3,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        },
+        {
+          "entity": "statsigapi.net",
+          "bytes": 204,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 204
+          },
+          "typedBytes": 204
+        },
+        {
+          "entity": "cloudflareinsights.com",
+          "bytes": 35,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 35
+          },
+          "typedBytes": 35
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 14197.8,
+      "byGroup": {
+        "scriptEvaluation": 6317.4,
+        "other": 3869.1,
+        "styleLayout": 2268,
+        "scriptParseCompile": 1119.5,
+        "garbageCollection": 235,
+        "parseHTML": 215,
+        "paintCompositeRender": 173.7
+      },
+      "bootupMs": 6725.3,
+      "longTasks": 20,
+      "longestTaskMs": 805
+    },
+    "dom": {
+      "elements": 814,
+      "depth": 16,
+      "maxChildren": 56
+    },
+    "waste": {
+      "unusedJsBytes": 4040376,
+      "unusedCssBytes": 87596,
+      "legacyJsBytes": 39590,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3589,
+      "renderBlockingMs": 1661,
+      "renderBlockingCount": 84,
+      "poorlyCachedBytes": 4191.2,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 27,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 16
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 853.4,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 94
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2727.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-09T16:33:11.803Z",
+      "runtimeMs": 65111.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6756c952ee5dce4-IAD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "219b25600584",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "596",
+          "cf-cache-status": "DYNAMIC",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
