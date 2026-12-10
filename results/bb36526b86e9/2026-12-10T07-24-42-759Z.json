@@ -1,0 +1,336 @@
+{
+  "url": "https://doddle.agency/",
+  "name": "doddle.agency",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796887482759,
+  "date": "2026-12-10T07:24:42.759Z",
+  "runId": "2026-12-10T06-50-20-270Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24875,
+  "error": null,
+  "variance": {
+    "min": 93,
+    "max": 98,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://doddle.agency/",
+    "finalUrl": "https://doddle.agency/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 94,
+      "accessibility": 95,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 41
+    },
+    "timings": {
+      "fcp": 1760,
+      "lcp": 1760,
+      "si": 1760,
+      "tbt": 62,
+      "tti": 6039,
+      "cls": 0.13,
+      "ttfb": 686,
+      "maxPotentialFid": 158,
+      "serverResponseTime": 86,
+      "networkRtt": 0,
+      "networkServerLatency": 85.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 87.5,
+      "elementRenderDelay": 179.9
+    },
+    "weight": {
+      "total": 1189744,
+      "requests": 28,
+      "mainDocument": 12230,
+      "byType": {
+        "total": {
+          "bytes": 1182263,
+          "requests": 27
+        },
+        "image": {
+          "bytes": 613816,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 495125,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 45763,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 15329,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 12230,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 2
+        },
+        "third-party": {
+          "bytes": 1045353,
+          "requests": 12
+        }
+      },
+      "scripts": 15,
+      "stylesheets": 5,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 1045353,
+      "mainThreadMs": 75.6,
+      "top": [
+        {
+          "entity": "Cloudinary",
+          "bytes": 612925,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 612925
+          },
+          "typedBytes": 612925
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 326311,
+          "mainThreadMs": 63.1,
+          "byType": {
+            "script": 326311
+          },
+          "typedBytes": 326311
+        },
+        {
+          "entity": "termsfeed.com",
+          "bytes": 59268,
+          "mainThreadMs": 12.3,
+          "byType": {
+            "script": 59268
+          },
+          "typedBytes": 59268
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 46849,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1086,
+            "font": 45763
+          },
+          "typedBytes": 46849
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 804.4,
+      "byGroup": {
+        "scriptEvaluation": 339,
+        "other": 192.6,
+        "styleLayout": 132.7,
+        "scriptParseCompile": 89.2,
+        "paintCompositeRender": 28.1,
+        "parseHTML": 17.9,
+        "garbageCollection": 4.9
+      },
+      "bootupMs": 350.7,
+      "longTasks": 2,
+      "longestTaskMs": 158
+    },
+    "dom": {
+      "elements": 448,
+      "depth": 11,
+      "maxChildren": 24
+    },
+    "waste": {
+      "unusedJsBytes": 199813,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1693,
+      "renderBlockingCount": 6,
+      "poorlyCachedBytes": 58811,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 26,
+      "failingNodes": 15,
+      "failing": [
+        {
+          "id": "aria-allowed-attr",
+          "title": "`[aria-*]` attributes do not match their roles",
+          "weight": 10,
+          "nodes": 15
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 20
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2961.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-10T07:24:52.131Z",
+      "runtimeMs": 7277.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "LiteSpeed",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "LiteSpeed"
+    },
+    "violations": 15,
+    "passes": 806,
+    "incomplete": 22,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 15,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".accordion:nth-child(1) > .accordion-header",
+            "snippet": "<div class=\"accordion-header\" aria-expanded=\"false\">"
+          },
+          {
+            "selector": ".accordion:nth-child(2) > .accordion-header",
+            "snippet": "<div class=\"accordion-header\" aria-expanded=\"false\">"
+          },
+          {
+            "selector": ".accordion:nth-child(3) > .accordion-header",
+            "snippet": "<div class=\"accordion-header\" aria-expanded=\"false\">"
+          },
+          {
+            "selector": ".accordion:nth-child(4) > .accordion-header",
+            "snippet": "<div class=\"accordion-header\" aria-expanded=\"false\">"
+          },
+          {
+            "selector": ".accordion:nth-child(5) > .accordion-header",
+            "snippet": "<div class=\"accordion-header\" aria-expanded=\"false\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "4fa9dced416d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 21 Oct 2024 07:36:12 GMT"
+        }
+      },
+      {
+        "hash": "4fa9dced416d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 21 Oct 2024 07:36:12 GMT"
+        }
+      },
+      {
+        "hash": "4fa9dced416d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 21 Oct 2024 07:36:12 GMT"
+        }
+      },
+      {
+        "hash": "4fa9dced416d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 21 Oct 2024 07:36:12 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
