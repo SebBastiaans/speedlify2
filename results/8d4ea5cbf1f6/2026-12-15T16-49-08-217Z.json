@@ -1,0 +1,454 @@
+{
+  "url": "https://buildawesome.one/",
+  "name": "buildawesome.one",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797353348217,
+  "date": "2026-12-15T16:49:08.217Z",
+  "runId": "2026-12-15T16-45-54-179Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 22518,
+  "error": null,
+  "variance": {
+    "min": 98,
+    "max": 98,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://buildawesome.one/",
+    "finalUrl": "https://buildawesome.one/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 74,
+      "best-practices": 100,
+      "seo": 82,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1666,
+      "lcp": 1666,
+      "si": 1666,
+      "tbt": 102,
+      "tti": 5531,
+      "cls": 0.001,
+      "ttfb": 609,
+      "maxPotentialFid": 186,
+      "serverResponseTime": 9,
+      "networkRtt": 0.2,
+      "networkServerLatency": 121.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 10.9,
+      "elementRenderDelay": 91.9
+    },
+    "weight": {
+      "total": 613087,
+      "requests": 29,
+      "mainDocument": 3305,
+      "byType": {
+        "total": {
+          "bytes": 603010,
+          "requests": 28
+        },
+        "script": {
+          "bytes": 321672,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 235621,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 32906,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 8293,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 4026,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 492,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 597732,
+          "requests": 25
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 4,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 597621,
+      "mainThreadMs": 90.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 311438,
+          "mainThreadMs": 80.7,
+          "byType": {
+            "script": 311438
+          },
+          "typedBytes": 311438
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 273056,
+          "mainThreadMs": 7.4,
+          "byType": {
+            "stylesheet": 31654,
+            "script": 5781,
+            "font": 235621
+          },
+          "typedBytes": 273056
+        },
+        {
+          "entity": "gstatic.com",
+          "bytes": 5933,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 5933
+          },
+          "typedBytes": 5933
+        },
+        {
+          "entity": "zgo.at",
+          "bytes": 4453,
+          "mainThreadMs": 2.1,
+          "byType": {
+            "script": 4453
+          },
+          "typedBytes": 4453
+        },
+        {
+          "entity": "shields.io",
+          "bytes": 2360,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2360
+          },
+          "typedBytes": 2360
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 841,
+      "byGroup": {
+        "scriptEvaluation": 333,
+        "other": 218.8,
+        "styleLayout": 150.8,
+        "scriptParseCompile": 81.1,
+        "parseHTML": 33.4,
+        "paintCompositeRender": 24
+      },
+      "bootupMs": 395.1,
+      "longTasks": 4,
+      "longestTaskMs": 186
+    },
+    "dom": {
+      "elements": 284,
+      "depth": 12,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 146710,
+      "unusedCssBytes": 18204,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 906,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 30160.56666666666,
+      "poorlyCachedCount": 15
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 24,
+      "failingNodes": 26,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 9
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 9
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "object-alt",
+          "title": "`<object>` elements do not have alternate text",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 9
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 36
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2534.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-15T16:49:23.524Z",
+      "runtimeMs": 6600.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "build-awesome",
+      "name": "Build Awesome",
+      "icon": "BuildAwesome",
+      "version": null,
+      "source": "meta",
+      "raw": "Build Awesome One Starter (https://starter.buildawesome.one/)"
+    },
+    "probe": {
+      "metas": [
+        "Build Awesome One Starter (https://starter.buildawesome.one/)"
+      ],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M9X9QVHYK0R18J25BKWQV8PY"
+    },
+    "violations": 18,
+    "passes": 460,
+    "incomplete": 4,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 9,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "tr:nth-child(2) > td:nth-child(2) > img",
+            "snippet": "<img src=\"https://img.shields.io/github/languages/code-size/anyblades/buildawesome-content-first?label=&amp;color=green\">"
+          },
+          {
+            "selector": "tr:nth-child(3) > td:nth-child(2) > img",
+            "snippet": "<img src=\"https://img.shields.io/github/languages/code-size/anyblades/buildawesome-micro-starters?label=&amp;color=green\">"
+          },
+          {
+            "selector": "a[title=\"www.11ty.dev\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=www.11ty.dev&amp;sz=64\">"
+          },
+          {
+            "selector": "a[title=\"11tybundle.dev\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=11tybundle.dev&amp;sz=64\">"
+          },
+          {
+            "selector": "a[title=\"blades.dev\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=blades.dev&amp;sz=64\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "ul:nth-child(3) > li:nth-child(1) > a",
+            "snippet": "<a href=\"https://github.com/open-sveti/one\"><i class=\"fa-brands fa-github fa-lg\"></i></a>"
+          },
+          {
+            "selector": "ul:nth-child(3) > li:nth-child(2) > a",
+            "snippet": "<a href=\"https://bsky.app/hashtag/BuildAwesome?author=any.digital\"><i class=\"fa-brands fa-bluesky\"></i></a>"
+          },
+          {
+            "selector": "ul:nth-child(3) > li:nth-child(3) > a",
+            "snippet": "<a href=\"https://mastodon.social/@anydigital/tagged/BuildAwesome?boosts=1\"><i class=\"fa-brands fa-mastodon fa-lg\"></i></a>"
+          },
+          {
+            "selector": "ul:nth-child(3) > li:nth-child(5) > a",
+            "snippet": "<a href=\"https://github.com/open-sveti/one-docs/tree/main/content\"><i class=\"fa-solid fa-laptop-code faded\"></i></a>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p:nth-child(1) > a:nth-child(1)",
+            "snippet": "<a href=\"//github.com/open-sveti/one/blob/main/LICENSE.md\">MIT</a>"
+          },
+          {
+            "selector": "p:nth-child(1) > a:nth-child(2)",
+            "snippet": "<a href=\"//github.com/open-sveti/one-docs/blob/main/content/LICENSE.md\">CC BY-SA 4.0</a>"
+          },
+          {
+            "selector": "a[href$=\"netlify.com/\"]",
+            "snippet": "<a href=\"//www.netlify.com/\">Netlify</a>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "header > nav",
+            "snippet": "<nav>"
+          }
+        ]
+      },
+      {
+        "id": "object-alt",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<object> elements must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/object-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "object",
+            "snippet": "<object data=\"/gh-content.svg\" class=\"dark-auto\"></object>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "4867c8eb3b87",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9064",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31526937",
+          "etag": "W/\"d4f9e93ed92408e9ea319999532b307b-ssl\""
+        }
+      },
+      {
+        "hash": "4867c8eb3b87",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9071",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31526930",
+          "etag": "W/\"d4f9e93ed92408e9ea319999532b307b-ssl\""
+        }
+      },
+      {
+        "hash": "4867c8eb3b87",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9078",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31526923",
+          "etag": "W/\"d4f9e93ed92408e9ea319999532b307b-ssl\""
+        }
+      },
+      {
+        "hash": "4867c8eb3b87",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31526917",
+          "etag": "W/\"d4f9e93ed92408e9ea319999532b307b-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
