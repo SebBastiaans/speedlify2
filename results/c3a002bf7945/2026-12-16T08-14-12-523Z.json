@@ -1,0 +1,420 @@
+{
+  "url": "https://bruijn.me/",
+  "name": "bruijn.me",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797408852523,
+  "date": "2026-12-16T08:14:12.523Z",
+  "runId": "2026-12-16T08-02-15-313Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25395,
+  "error": null,
+  "variance": {
+    "min": 62,
+    "max": 66,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://bruijn.me/",
+    "finalUrl": "https://bruijn.me/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 64,
+      "accessibility": 75,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 42
+    },
+    "timings": {
+      "fcp": 812,
+      "lcp": 20513,
+      "si": 6924,
+      "tbt": 4,
+      "tti": 20595,
+      "cls": 0.121,
+      "ttfb": 466,
+      "maxPotentialFid": 57,
+      "serverResponseTime": 14,
+      "networkRtt": 5.6,
+      "networkServerLatency": 142.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 15.9,
+      "resourceLoadDelay": 9,
+      "resourceLoadDuration": 19.8,
+      "elementRenderDelay": 61.4
+    },
+    "weight": {
+      "total": 3889212,
+      "requests": 16,
+      "mainDocument": 3419,
+      "byType": {
+        "total": {
+          "bytes": 3889212,
+          "requests": 16
+        },
+        "image": {
+          "bytes": 3777020,
+          "requests": 5
+        },
+        "script": {
+          "bytes": 85206,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 17365,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 5120,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 3419,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1082,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 15705,
+          "requests": 4
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 15705,
+      "mainThreadMs": 10,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 7.2,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 5358,
+          "mainThreadMs": 2.8,
+          "byType": {
+            "script": 4716,
+            "other": 642
+          },
+          "typedBytes": 5358
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1626.8,
+      "byGroup": {
+        "other": 562.3,
+        "styleLayout": 518,
+        "scriptEvaluation": 374.9,
+        "paintCompositeRender": 123.1,
+        "scriptParseCompile": 39.5,
+        "parseHTML": 9
+      },
+      "bootupMs": 377.8,
+      "longTasks": 1,
+      "longestTaskMs": 57
+    },
+    "dom": {
+      "elements": 127,
+      "depth": 11,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 39287,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 17177,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 2635499.44,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 20,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "aria-valid-attr",
+          "title": "`[aria-*]` attributes are not valid or misspelled",
+          "weight": 10,
+          "nodes": 4
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 4
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 4
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 30
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2538.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-16T08:14:22.991Z",
+      "runtimeMs": 7010.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "2.0.1",
+      "source": "meta",
+      "raw": "Eleventy v2.0.1"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v2.0.1"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "cf-ray": "a6ac3c36385f0648-IAD",
+      "server": "cloudflare",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "9642cc1f5ff45382c848c75cd21f4a80508c231d",
+      "x-github-request-id": "CD04:98BF9:2EF5DF:3DC57F:6B224855",
+      "x-served-by": "cache-iad-kiad7000096-IAD"
+    },
+    "violations": 12,
+    "passes": 238,
+    "incomplete": 17,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-valid-attr",
+        "impact": "critical",
+        "nodes": 4,
+        "help": "ARIA attributes must conform to valid names",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".card[href$=\"about/\"][data-mouse-target=\"data-mouse-target\"] > .inner > .card-background[aria-role=\"presentation\"]",
+            "snippet": "<img src=\"/media/about/voxel-pc-animated.webp\" aria-role=\"presentation\" class=\"card-background\" style=\"\">"
+          },
+          {
+            "selector": "section:nth-child(4) > .cards[data-mouse-tracker=\"\"] > .card[data-mouse-target=\"data-mouse-target\"] > .inner > .card-background[aria-role=\"presentation\"]",
+            "snippet": "<img src=\"/media/projects/timeline/timeline.jpg\" aria-role=\"presentation\" class=\"card-background\" style=\"opacity: .8; object-position: bottom right; object-fit: contain;\">"
+          },
+          {
+            "selector": "a[href$=\"distillery+/\"] > .inner > .card-background[aria-role=\"presentation\"]",
+            "snippet": "<img src=\"/media/cases/distillery+/distillery+.png\" aria-role=\"presentation\" class=\"card-background\" style=\"opacity: .3;\">"
+          },
+          {
+            "selector": "a[href$=\"ruwan.nl/\"] > .inner > .card-background[aria-role=\"presentation\"]",
+            "snippet": "<img src=\"/media/cases/ruwan.nl/ruwan.nl.png\" aria-role=\"presentation\" class=\"card-background\" style=\"opacity: .6;\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 4,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".card[href$=\"about/\"][data-mouse-target=\"data-mouse-target\"] > .inner > .card-background[aria-role=\"presentation\"]",
+            "snippet": "<img src=\"/media/about/voxel-pc-animated.webp\" aria-role=\"presentation\" class=\"card-background\" style=\"\">"
+          },
+          {
+            "selector": "section:nth-child(4) > .cards[data-mouse-tracker=\"\"] > .card[data-mouse-target=\"data-mouse-target\"] > .inner > .card-background[aria-role=\"presentation\"]",
+            "snippet": "<img src=\"/media/projects/timeline/timeline.jpg\" aria-role=\"presentation\" class=\"card-background\" style=\"opacity: .8; object-position: bottom right; object-fit: contain;\">"
+          },
+          {
+            "selector": "a[href$=\"distillery+/\"] > .inner > .card-background[aria-role=\"presentation\"]",
+            "snippet": "<img src=\"/media/cases/distillery+/distillery+.png\" aria-role=\"presentation\" class=\"card-background\" style=\"opacity: .3;\">"
+          },
+          {
+            "selector": "a[href$=\"ruwan.nl/\"] > .inner > .card-background[aria-role=\"presentation\"]",
+            "snippet": "<img src=\"/media/cases/ruwan.nl/ruwan.nl.png\" aria-role=\"presentation\" class=\"card-background\" style=\"opacity: .6;\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".section:nth-child(3) > .subtitle",
+            "snippet": "<p class=\"subtitle\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 6.0121px, 0px); opacity: 0.3988;\">"
+          },
+          {
+            "selector": ".section:nth-child(3) > .subtitle > strong",
+            "snippet": "<strong style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 7.1452px, 0px); opacity: 0.2855;\">Interested in my work?</strong>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#nav-toggle",
+            "snippet": "<button id=\"nav-toggle\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;\"> <div class=\"line\"></div> </button>"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "ul",
+            "snippet": "<ul>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7d6259897aec",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Fri, 25 Jul 2025 09:54:14 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "7d6259897aec",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Fri, 25 Jul 2025 09:54:14 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "7d6259897aec",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Fri, 25 Jul 2025 09:54:14 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "7d6259897aec",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "20",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Fri, 25 Jul 2025 09:54:14 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
