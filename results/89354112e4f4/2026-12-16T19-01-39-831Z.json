@@ -1,0 +1,362 @@
+{
+  "url": "https://defiplaza.net/",
+  "name": "defiplaza.net",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797447699831,
+  "date": "2026-12-16T19:01:39.831Z",
+  "runId": "2026-12-16T18-55-56-057Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 44941,
+  "error": null,
+  "variance": {
+    "min": 92,
+    "max": 97,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://defiplaza.net/",
+    "finalUrl": "https://defiplaza.net/liquidity/add",
+    "redirect": {
+      "from": "https://defiplaza.net/",
+      "to": "https://defiplaza.net/liquidity/add",
+      "chain": [
+        {
+          "url": "https://defiplaza.net/",
+          "status": 302
+        },
+        {
+          "url": "https://defiplaza.net/liquidity/add",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 97,
+      "accessibility": 91,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 47
+    },
+    "timings": {
+      "fcp": 1436,
+      "lcp": 1436,
+      "si": 1724,
+      "tbt": 109,
+      "tti": 5565,
+      "cls": 0.084,
+      "ttfb": 536,
+      "maxPotentialFid": 149,
+      "serverResponseTime": 445,
+      "networkRtt": 7,
+      "networkServerLatency": 225.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 525.8,
+      "elementRenderDelay": 141.1
+    },
+    "weight": {
+      "total": 686799,
+      "requests": 70,
+      "mainDocument": 104059,
+      "byType": {
+        "total": {
+          "bytes": 686800,
+          "requests": 68
+        },
+        "script": {
+          "bytes": 402778,
+          "requests": 31
+        },
+        "document": {
+          "bytes": 104059,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 92146,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 65811,
+          "requests": 24
+        },
+        "stylesheet": {
+          "bytes": 14983,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 7023,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 57966,
+          "requests": 26
+        }
+      },
+      "scripts": 32,
+      "stylesheets": 1,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 57966,
+      "mainThreadMs": 4,
+      "top": [
+        {
+          "entity": "astrolescent.com",
+          "bytes": 44873,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 44873
+          },
+          "typedBytes": 44873
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 4,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        },
+        {
+          "entity": "radixdlt.com",
+          "bytes": 2651,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 2651
+          },
+          "typedBytes": 2651
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 95,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 95
+          },
+          "typedBytes": 95
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1250.7,
+      "byGroup": {
+        "scriptEvaluation": 672.6,
+        "other": 327,
+        "styleLayout": 124.5,
+        "paintCompositeRender": 52.7,
+        "parseHTML": 31.2,
+        "garbageCollection": 21.5,
+        "scriptParseCompile": 21.1
+      },
+      "bootupMs": 641.8,
+      "longTasks": 6,
+      "longestTaskMs": 149
+    },
+    "dom": {
+      "elements": 693,
+      "depth": 12,
+      "maxChildren": 36
+    },
+    "waste": {
+      "unusedJsBytes": 70079,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 22420,
+      "duplicatedJsBytes": 52844,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 152,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 6907.68,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 28,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 835.7,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 49
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3483.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-16T19:01:55.950Z",
+      "runtimeMs": 14043.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "reactrouter",
+      "name": "React Router",
+      "icon": "Reactrouter",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "reactrouter",
+        "react",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.1"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6aff128c89fae27-BOS",
+      "server": "cloudflare"
+    },
+    "violations": 4,
+    "passes": 779,
+    "incomplete": 1,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".hover\\:text-primary-100:nth-child(2) > a[href$=\"defiplaza\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://twitter.com/defiplaza\" target=\"_blank\">"
+          },
+          {
+            "selector": ".hover\\:text-primary-100:nth-child(4) > a[target=\"_blank\"]",
+            "snippet": "<a href=\"https://www.coingecko.com/en/coins/defiplaza\" target=\"_blank\">"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "nav > .lg\\:hidden",
+            "snippet": "<button class=\"h-4 w-8 lg:hidden\"><ul class=\"flex h-4 flex-col justify-around\"><li class=\"dark:bg-primary-100 relative h-0.5 bg-black duration-200 ease-in-out\"></li><li class=\"dark:bg-primary-100 rel…"
+          }
+        ]
+      },
+      {
+        "id": "empty-table-header",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Table header text should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-table-header?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "th:nth-child(5)",
+            "snippet": "<th scope=\"col\" class=\"relative pl-3 pr-0 lg:py-3.5 lg:pr-4\"></th>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "842e8c2246a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "842e8c2246a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "842e8c2246a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
