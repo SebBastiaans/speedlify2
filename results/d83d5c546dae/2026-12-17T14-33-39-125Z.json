@@ -1,0 +1,356 @@
+{
+  "url": "https://www.shopify.com/",
+  "name": "Shopify",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1797518019125,
+  "date": "2026-12-17T14:33:39.125Z",
+  "runId": "2026-12-17T14-22-35-378Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 107094,
+  "error": null,
+  "variance": {
+    "min": 65,
+    "max": 68,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.shopify.com/",
+    "finalUrl": "https://www.shopify.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 65,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1711,
+      "lcp": 3007,
+      "si": 4015,
+      "tbt": 1658,
+      "tti": 12454,
+      "cls": 0,
+      "ttfb": 526,
+      "maxPotentialFid": 925,
+      "serverResponseTime": 71,
+      "networkRtt": 21.1,
+      "networkServerLatency": 132.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 111.1,
+      "resourceLoadDelay": 19.3,
+      "resourceLoadDuration": 91,
+      "elementRenderDelay": 122.4
+    },
+    "weight": {
+      "total": 2133213,
+      "requests": 179,
+      "mainDocument": 122125,
+      "byType": {
+        "total": {
+          "bytes": 2132977,
+          "requests": 173
+        },
+        "script": {
+          "bytes": 984697,
+          "requests": 71
+        },
+        "image": {
+          "bytes": 641895,
+          "requests": 59
+        },
+        "other": {
+          "bytes": 325947,
+          "requests": 39
+        },
+        "document": {
+          "bytes": 123922,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 56516,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2132977,
+          "requests": 173
+        }
+      },
+      "scripts": 71,
+      "stylesheets": 0,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 443591,
+      "mainThreadMs": 236.6,
+      "top": [
+        {
+          "entity": "Facebook",
+          "bytes": 251656,
+          "mainThreadMs": 127.6,
+          "byType": {
+            "script": 251636,
+            "image": 20
+          },
+          "typedBytes": 251656
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 164250,
+          "mainThreadMs": 87.4,
+          "byType": {
+            "script": 161391,
+            "other": 2859
+          },
+          "typedBytes": 164250
+        },
+        {
+          "entity": "LinkedIn Ads",
+          "bytes": 24016,
+          "mainThreadMs": 21.1,
+          "byType": {
+            "script": 21966,
+            "image": 1683,
+            "other": 367
+          },
+          "typedBytes": 24016
+        },
+        {
+          "entity": "tiktokw.us",
+          "bytes": 822,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 822
+          },
+          "typedBytes": 822
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 733,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 505,
+            "other": 228
+          },
+          "typedBytes": 733
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5929,
+      "byGroup": {
+        "scriptEvaluation": 3162,
+        "other": 1651.3,
+        "styleLayout": 476,
+        "scriptParseCompile": 307.5,
+        "paintCompositeRender": 126.9,
+        "parseHTML": 122.5,
+        "garbageCollection": 82.7
+      },
+      "bootupMs": 3358.6,
+      "longTasks": 13,
+      "longestTaskMs": 925
+    },
+    "dom": {
+      "elements": 1902,
+      "depth": 18,
+      "maxChildren": 61
+    },
+    "waste": {
+      "unusedJsBytes": 271832,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 19907,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 232953.86666666667,
+      "poorlyCachedCount": 11
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 33,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 11
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 61
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 77
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2657,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T14:33:40.356Z",
+      "runtimeMs": 19381.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 606.8,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 825.8,
+    "elementRenderDelay": 126.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6b6a767fe15b086-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 1162,
+    "incomplete": 59,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".w-\\[50px\\]",
+            "snippet": "<label for=\"bk-nav-hamburger\" aria-label=\"Menu\" aria-controls=\"bk-nav-level1-items\" aria-expanded=\"false\" data-component-name=\"navigation-toggle\" tabindex=\"0\" role=\"button\" class=\"flex flex-col items…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c44420abbe87",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "313",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 17 Dec 2026 14:28:26 GMT"
+        }
+      },
+      {
+        "hash": "c44420abbe87",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "333",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 17 Dec 2026 14:28:26 GMT"
+        }
+      },
+      {
+        "hash": "c44420abbe87",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "352",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 17 Dec 2026 14:28:26 GMT"
+        }
+      },
+      {
+        "hash": "c44420abbe87",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "371",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 17 Dec 2026 14:28:26 GMT"
+        }
+      },
+      {
+        "hash": "c44420abbe87",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "415",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 17 Dec 2026 14:28:26 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
