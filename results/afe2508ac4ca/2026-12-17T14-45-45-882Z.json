@@ -1,0 +1,348 @@
+{
+  "url": "https://www.anthropic.com/",
+  "name": "Anthropic",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1797518745882,
+  "date": "2026-12-17T14:45:45.882Z",
+  "runId": "2026-12-17T14-22-36-280Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 73836,
+  "error": null,
+  "variance": {
+    "min": 58,
+    "max": 61,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.anthropic.com/",
+    "finalUrl": "https://www.anthropic.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 59,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1861,
+      "lcp": 14570,
+      "si": 6377,
+      "tbt": 380,
+      "tti": 16475,
+      "cls": 0,
+      "ttfb": 511,
+      "maxPotentialFid": 179,
+      "serverResponseTime": 34,
+      "networkRtt": 2.1,
+      "networkServerLatency": 102.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 35.3,
+      "elementRenderDelay": 543.3
+    },
+    "weight": {
+      "total": 3023651,
+      "requests": 85,
+      "mainDocument": 30135,
+      "byType": {
+        "total": {
+          "bytes": 3019105,
+          "requests": 84
+        },
+        "image": {
+          "bytes": 1038555,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 1017636,
+          "requests": 49
+        },
+        "font": {
+          "bytes": 738281,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 180641,
+          "requests": 15
+        },
+        "document": {
+          "bytes": 36611,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 7381,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 397644,
+          "requests": 18
+        }
+      },
+      "scripts": 49,
+      "stylesheets": 15,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 397644,
+      "mainThreadMs": 70.1,
+      "top": [
+        {
+          "entity": "TikTok",
+          "bytes": 163562,
+          "mainThreadMs": 53.7,
+          "byType": {
+            "script": 161656,
+            "other": 1906
+          },
+          "typedBytes": 163562
+        },
+        {
+          "entity": "claude.com",
+          "bytes": 155767,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 155339,
+            "other": 428
+          },
+          "typedBytes": 155767
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 45410,
+          "mainThreadMs": 13.2,
+          "byType": {
+            "script": 44986,
+            "image": 424
+          },
+          "typedBytes": 45410
+        },
+        {
+          "entity": "claude.ai",
+          "bytes": 32905,
+          "mainThreadMs": 3.2,
+          "byType": {
+            "script": 32905
+          },
+          "typedBytes": 32905
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4658,
+      "byGroup": {
+        "scriptEvaluation": 2352.3,
+        "other": 944.1,
+        "styleLayout": 902.1,
+        "scriptParseCompile": 254.7,
+        "parseHTML": 79.3,
+        "paintCompositeRender": 72.9,
+        "garbageCollection": 52.6
+      },
+      "bootupMs": 2320.5,
+      "longTasks": 12,
+      "longestTaskMs": 179
+    },
+    "dom": {
+      "elements": 545,
+      "depth": 15,
+      "maxChildren": 46
+    },
+    "waste": {
+      "unusedJsBytes": 274225,
+      "unusedCssBytes": 132873,
+      "legacyJsBytes": 14273,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 3632,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 900,
+      "renderBlockingCount": 15,
+      "poorlyCachedBytes": 650233.0641666665,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 28,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 71
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2551,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T14:46:07.757Z",
+      "runtimeMs": 9718
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "elementRenderDelay": 9187.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6b6b85c68d80081-DFW",
+      "server": "cloudflare",
+      "via": "1.1 google"
+    },
+    "violations": 0,
+    "passes": 745,
+    "incomplete": 1,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "5a7750f7cbf1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "20",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "5a7750f7cbf1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "30",
+          "cf-cache-status": "UPDATING",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "1ea484cedb02",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1\n1"
+        }
+      },
+      {
+        "hash": "1ea484cedb02",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1\n1"
+        }
+      },
+      {
+        "hash": "88f830c0b3e1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "27",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
