@@ -1,0 +1,318 @@
+{
+  "url": "https://www.fffuel.co/",
+  "name": "fffuel.co",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797469157954,
+  "date": "2026-12-17T00:59:17.954Z",
+  "runId": "2026-12-17T00-55-48-823Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 30365,
+  "error": null,
+  "variance": {
+    "min": 90,
+    "max": 91,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.fffuel.co/",
+    "finalUrl": "https://fffuel.co/",
+    "redirect": {
+      "from": "https://www.fffuel.co/",
+      "to": "https://fffuel.co/",
+      "chain": [
+        {
+          "url": "https://www.fffuel.co/",
+          "status": 301
+        },
+        {
+          "url": "https://fffuel.co/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 91,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 2483,
+      "lcp": 3036,
+      "si": 2483,
+      "tbt": 32,
+      "tti": 3036,
+      "cls": 0,
+      "ttfb": 476,
+      "maxPotentialFid": 82,
+      "serverResponseTime": 20,
+      "networkRtt": 0.4,
+      "networkServerLatency": 26.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 33.1,
+      "resourceLoadDelay": 80.4,
+      "resourceLoadDuration": 71.9,
+      "elementRenderDelay": 179.5
+    },
+    "weight": {
+      "total": 522546,
+      "requests": 99,
+      "mainDocument": 12188,
+      "byType": {
+        "total": {
+          "bytes": 515694,
+          "requests": 98
+        },
+        "image": {
+          "bytes": 326476,
+          "requests": 66
+        },
+        "script": {
+          "bytes": 108378,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 50268,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 14387,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 12188,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 3997,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 12267,
+          "requests": 2
+        }
+      },
+      "scripts": 21,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 12267,
+      "mainThreadMs": 7.6,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 6,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        },
+        {
+          "entity": "Plausible",
+          "bytes": 1920,
+          "mainThreadMs": 1.6,
+          "byType": {
+            "script": 1920
+          },
+          "typedBytes": 1920
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1515.2,
+      "byGroup": {
+        "other": 830.8,
+        "styleLayout": 352.5,
+        "scriptEvaluation": 171.6,
+        "paintCompositeRender": 122.2,
+        "parseHTML": 30.5,
+        "scriptParseCompile": 7.6
+      },
+      "bootupMs": 146.8,
+      "longTasks": 2,
+      "longestTaskMs": 109
+    },
+    "dom": {
+      "elements": 343,
+      "depth": 9,
+      "maxChildren": 69
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 4138.8,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 759.8,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 32
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2500.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T00:59:38.292Z",
+      "runtimeMs": 9292.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "sveltekit",
+      "name": "SvelteKit",
+      "icon": "Svelte",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "sveltekit",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6b1fc7caa6781bb-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 2,
+    "passes": 686,
+    "incomplete": 137,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "label",
+            "snippet": "<label for=\"themeSwitch\" class=\"theme-switch__label !top-10\" aria-label=\"Color theme switcher\"><span></span></label>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"syntax.fm/\"]",
+            "snippet": "<a href=\"https://syntax.fm/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Syntax - Web Development Podcast</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "be0c818e7289",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "be0c818e7289",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "be0c818e7289",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
