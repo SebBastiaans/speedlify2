@@ -1,0 +1,378 @@
+{
+  "url": "https://yarnpkg.com/",
+  "name": "Yarn",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797537156523,
+  "date": "2026-12-17T19:52:36.523Z",
+  "runId": "2026-12-17T19-43-42-575Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 53368,
+  "error": null,
+  "variance": {
+    "min": 73,
+    "max": 75,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://yarnpkg.com/",
+    "finalUrl": "https://yarnpkg.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2195,
+      "lcp": 6513,
+      "si": 2195,
+      "tbt": 77,
+      "tti": 8476,
+      "cls": 0.002,
+      "ttfb": 663,
+      "maxPotentialFid": 185,
+      "serverResponseTime": 55,
+      "networkRtt": 0,
+      "networkServerLatency": 234.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 56.2,
+      "resourceLoadDelay": 127.5,
+      "resourceLoadDuration": 172.2,
+      "elementRenderDelay": 47.6
+    },
+    "weight": {
+      "total": 1693058,
+      "requests": 31,
+      "mainDocument": 7007,
+      "byType": {
+        "total": {
+          "bytes": 1693058,
+          "requests": 29
+        },
+        "image": {
+          "bytes": 960317,
+          "requests": 8
+        },
+        "script": {
+          "bytes": 609888,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 57803,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 45553,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 12490,
+          "requests": 11
+        },
+        "document": {
+          "bytes": 7007,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 52545,
+          "requests": 3
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 52545,
+      "mainThreadMs": 22.2,
+      "top": [
+        {
+          "entity": "datadoghq-browser-agent.com",
+          "bytes": 52294,
+          "mainThreadMs": 22.2,
+          "byType": {
+            "script": 52294
+          },
+          "typedBytes": 52294
+        },
+        {
+          "entity": "browser-intake-datadoghq.eu",
+          "bytes": 251,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 251
+          },
+          "typedBytes": 251
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 861.2,
+      "byGroup": {
+        "scriptEvaluation": 436.1,
+        "other": 187,
+        "scriptParseCompile": 135.7,
+        "styleLayout": 62.6,
+        "garbageCollection": 14.2,
+        "parseHTML": 13.2,
+        "paintCompositeRender": 12.5
+      },
+      "bootupMs": 561.2,
+      "longTasks": 3,
+      "longestTaskMs": 185
+    },
+    "dom": {
+      "elements": 162,
+      "depth": 11,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 330976,
+      "unusedCssBytes": 49857,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 155012,
+      "unminifiedCssBytes": 12711,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 1138021.4800000002,
+      "poorlyCachedCount": 17
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 24,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 6
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 7
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 6
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 7,
+      "baselineLimitedFeatures": 23
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3487,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T19:52:53.647Z",
+      "runtimeMs": 7517.8
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "resourceLoadDelay": 465.4,
+    "resourceLoadDuration": 6129.1,
+    "elementRenderDelay": 37.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "docusaurus",
+      "name": "Docusaurus",
+      "icon": "Docusaurus",
+      "version": "3.7.0",
+      "source": "meta",
+      "raw": "Docusaurus v3.7.0"
+    },
+    "probe": {
+      "metas": [
+        "Docusaurus v3.7.0"
+      ],
+      "marks": [
+        "docusaurus",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a6b8795cfd9d8636-PDX",
+      "server": "cloudflare",
+      "x-nf-request-id": "01MA2S25HDXVYSP10516KH0E72"
+    },
+    "violations": 7,
+    "passes": 173,
+    "incomplete": 10,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 6,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[src$=\"icon-workspaces.png\"]",
+            "snippet": "<img class=\"icon_cRwW\" width=\"200\" height=\"180\" src=\"/img/icon-workspaces.png\">"
+          },
+          {
+            "selector": "img[src$=\"icon-stability.png\"]",
+            "snippet": "<img class=\"icon_cRwW\" width=\"200\" height=\"180\" src=\"/img/icon-stability.png\">"
+          },
+          {
+            "selector": "img[src$=\"icon-documentation.png\"]",
+            "snippet": "<img class=\"icon_cRwW\" width=\"200\" height=\"180\" src=\"/img/icon-documentation.png\">"
+          },
+          {
+            "selector": "img[src$=\"icon-plugins.png\"]",
+            "snippet": "<img class=\"icon_cRwW\" width=\"200\" height=\"180\" src=\"/img/icon-plugins.png\">"
+          },
+          {
+            "selector": "img[src$=\"icon-innovation.png\"]",
+            "snippet": "<img class=\"icon_cRwW\" width=\"200\" height=\"180\" src=\"/img/icon-innovation.png\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".col.col--4.feature_CLW0:nth-child(1) > .padding-horiz--md.text--center > h3",
+            "snippet": "<h3>Workspaces</h3>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "056201e6d056",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "23293",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31512707",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "056201e6d056",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1510",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31534490",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "056201e6d056",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1193",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31534807",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "056201e6d056",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "277",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535723",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "056201e6d056",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "861",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535139",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
