@@ -1,0 +1,347 @@
+{
+  "url": "https://vercel.com/",
+  "name": "Vercel",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797493843149,
+  "date": "2026-12-17T07:50:43.149Z",
+  "runId": "2026-12-17T07-14-34-778Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 105832,
+  "error": null,
+  "variance": {
+    "min": 72,
+    "max": 83,
+    "spread": 11,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://vercel.com/",
+    "finalUrl": "https://vercel.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 83,
+      "accessibility": 91,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 73
+    },
+    "timings": {
+      "fcp": 2116,
+      "lcp": 2116,
+      "si": 5190,
+      "tbt": 403,
+      "tti": 11165,
+      "cls": 0,
+      "ttfb": 616,
+      "maxPotentialFid": 215,
+      "serverResponseTime": 3,
+      "networkRtt": 0,
+      "networkServerLatency": 44.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.7,
+      "elementRenderDelay": 162
+    },
+    "weight": {
+      "total": 2806499,
+      "requests": 141,
+      "mainDocument": 59819,
+      "byType": {
+        "total": {
+          "bytes": 2804357,
+          "requests": 140
+        },
+        "script": {
+          "bytes": 1781465,
+          "requests": 86
+        },
+        "other": {
+          "bytes": 398958,
+          "requests": 28
+        },
+        "font": {
+          "bytes": 248298,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 214351,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 101466,
+          "requests": 12
+        },
+        "document": {
+          "bytes": 59819,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 58191,
+          "requests": 4
+        }
+      },
+      "scripts": 86,
+      "stylesheets": 6,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 58191,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "vercel-storage.com",
+          "bytes": 58135,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 57120,
+            "other": 1015
+          },
+          "typedBytes": 58135
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 56,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 56
+          },
+          "typedBytes": 56
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7655.2,
+      "byGroup": {
+        "scriptEvaluation": 3345,
+        "other": 2023.6,
+        "styleLayout": 1291.8,
+        "scriptParseCompile": 584.5,
+        "paintCompositeRender": 205,
+        "parseHTML": 111.6,
+        "garbageCollection": 93.7
+      },
+      "bootupMs": 3388,
+      "longTasks": 16,
+      "longestTaskMs": 215
+    },
+    "dom": {
+      "elements": 1186,
+      "depth": 19,
+      "maxChildren": 127
+    },
+    "waste": {
+      "unusedJsBytes": 633600,
+      "unusedCssBytes": 23516,
+      "legacyJsBytes": 32792,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1050,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 27,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 94
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2644.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T07:51:10.999Z",
+      "runtimeMs": 13193.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127,
+    "elementRenderDelay": 2763
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::2gtkp-1797493944281-ef4d84f47fc5"
+    },
+    "violations": 2,
+    "passes": 1019,
+    "incomplete": 82,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".\\@smd\\:row-span-2",
+            "snippet": "<a aria-description=\"Vercel Backends\" data-cdp-track=\"{\"event\":\"homepage_l...\" data-zone=\"same\" class=\"cursor-pointer focus...\" href=\"/backends\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8b929ccc6888",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2542",
+          "etag": "W/\"73dcad957c145c8ba13297b1f8fb34be\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "8b929ccc6888",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2556",
+          "etag": "W/\"73dcad957c145c8ba13297b1f8fb34be\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "8b929ccc6888",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2569",
+          "etag": "W/\"73dcad957c145c8ba13297b1f8fb34be\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "8b929ccc6888",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2582",
+          "etag": "W/\"73dcad957c145c8ba13297b1f8fb34be\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "8b929ccc6888",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2642",
+          "etag": "\"73dcad957c145c8ba13297b1f8fb34be\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
