@@ -1,0 +1,344 @@
+{
+  "url": "https://www.tesla.com/",
+  "name": "Tesla",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1797538829872,
+  "date": "2026-12-17T20:20:29.872Z",
+  "runId": "2026-12-17T19-43-12-907Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 63066,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://www.tesla.com/",
+    "finalUrl": "https://www.tesla.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 25,
+      "accessibility": 80,
+      "best-practices": 73,
+      "seo": 75,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 8347,
+      "lcp": 37434,
+      "si": 19620,
+      "tbt": 6513,
+      "tti": 51960,
+      "cls": 0.015,
+      "ttfb": 687,
+      "maxPotentialFid": 1122,
+      "serverResponseTime": 261,
+      "networkRtt": 44.6,
+      "networkServerLatency": 976.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 363.5,
+      "resourceLoadDelay": 1869.5,
+      "resourceLoadDuration": 22.7,
+      "elementRenderDelay": 503.4
+    },
+    "weight": {
+      "total": 21520046,
+      "requests": 225,
+      "mainDocument": 474152,
+      "byType": {
+        "total": {
+          "bytes": 21519228,
+          "requests": 183
+        },
+        "media": {
+          "bytes": 12086142,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 6383920,
+          "requests": 31
+        },
+        "image": {
+          "bytes": 892202,
+          "requests": 70
+        },
+        "stylesheet": {
+          "bytes": 865257,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 602801,
+          "requests": 60
+        },
+        "document": {
+          "bytes": 474643,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 214263,
+          "requests": 7
+        },
+        "third-party": {
+          "bytes": 1689703,
+          "requests": 74
+        }
+      },
+      "scripts": 34,
+      "stylesheets": 8,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 12,
+      "bytes": 1726796,
+      "mainThreadMs": 677.1,
+      "top": [
+        {
+          "entity": "Google Maps",
+          "bytes": 661423,
+          "mainThreadMs": 112.5,
+          "byType": {
+            "script": 450626,
+            "other": 5079,
+            "image": 205718
+          },
+          "typedBytes": 661423
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 617910,
+          "mainThreadMs": 336.5,
+          "byType": {
+            "script": 617800,
+            "image": 110
+          },
+          "typedBytes": 617910
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 312655,
+          "mainThreadMs": 206.5,
+          "byType": {
+            "script": 312655
+          },
+          "typedBytes": 312655
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 80049,
+          "mainThreadMs": 1.3,
+          "byType": {
+            "stylesheet": 4977,
+            "font": 75072
+          },
+          "typedBytes": 80049
+        },
+        {
+          "entity": "cloudfront.net",
+          "bytes": 27327,
+          "mainThreadMs": 6,
+          "byType": {
+            "script": 27327
+          },
+          "typedBytes": 27327
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 25426.2,
+      "byGroup": {
+        "scriptEvaluation": 11239.9,
+        "styleLayout": 6958.3,
+        "other": 4404.1,
+        "scriptParseCompile": 1288.7,
+        "garbageCollection": 859,
+        "paintCompositeRender": 373.4,
+        "parseHTML": 302.8
+      },
+      "bootupMs": 12454.5,
+      "longTasks": 20,
+      "longestTaskMs": 1122
+    },
+    "dom": {
+      "elements": 2978,
+      "depth": 29,
+      "maxChildren": 692
+    },
+    "waste": {
+      "unusedJsBytes": 2040505,
+      "unusedCssBytes": 734162,
+      "legacyJsBytes": 10935,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 24542,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 5927,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 1754297.1616666666,
+      "poorlyCachedCount": 27
+    },
+    "accessibility": {
+      "failingCount": 6,
+      "applicableCount": 35,
+      "failingNodes": 40,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 13
+        },
+        {
+          "id": "aria-required-parent",
+          "title": "`[role]`s are not contained by their required parent element",
+          "weight": 10,
+          "nodes": 12
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 9
+        },
+        {
+          "id": "aria-allowed-attr",
+          "title": "`[aria-*]` attributes do not match their roles",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 2
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 9
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 3,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 13
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 137
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2979.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T20:20:31.203Z",
+      "runtimeMs": 28630.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Access Denied",
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d8c6395bca42",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"1797534134\"",
+          "last-modified": "Thu, 17 Dec 2026 19:02:14 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
