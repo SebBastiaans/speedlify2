@@ -1,0 +1,374 @@
+{
+  "url": "https://classic-mahjong.com/",
+  "name": "classic-mahjong.com",
+  "group": "11ty-emeritus",
+  "groupName": "11ty Emeritus",
+  "timestamp": 1797570931390,
+  "date": "2026-12-18T05:15:31.390Z",
+  "runId": "2026-12-18T05-15-25-243Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 50985,
+  "error": null,
+  "variance": {
+    "min": 47,
+    "max": 68,
+    "spread": 21,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://classic-mahjong.com/",
+    "finalUrl": "https://classic-mahjong.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 54,
+      "accessibility": 100,
+      "best-practices": 54,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 936,
+      "lcp": 5114,
+      "si": 3472,
+      "tbt": 1465,
+      "tti": 19110,
+      "cls": 0,
+      "ttfb": 614,
+      "maxPotentialFid": 273,
+      "serverResponseTime": 10,
+      "networkRtt": 155,
+      "networkServerLatency": 172.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 11.9,
+      "elementRenderDelay": 174.5
+    },
+    "weight": {
+      "total": 2974287,
+      "requests": 132,
+      "mainDocument": 11240,
+      "byType": {
+        "total": {
+          "bytes": 2974222,
+          "requests": 126
+        },
+        "script": {
+          "bytes": 2246459,
+          "requests": 45
+        },
+        "image": {
+          "bytes": 334423,
+          "requests": 15
+        },
+        "other": {
+          "bytes": 278196,
+          "requests": 52
+        },
+        "font": {
+          "bytes": 89042,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 14521,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 11581,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2108959,
+          "requests": 103
+        }
+      },
+      "scripts": 48,
+      "stylesheets": 6,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 24,
+      "bytes": 2082922,
+      "mainThreadMs": 616.8,
+      "top": [
+        {
+          "entity": "intergient.com",
+          "bytes": 450936,
+          "mainThreadMs": 154.6,
+          "byType": {
+            "script": 450244,
+            "other": 692
+          },
+          "typedBytes": 450936
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 335795,
+          "mainThreadMs": 49.5,
+          "byType": {
+            "script": 311517,
+            "other": 24278
+          },
+          "typedBytes": 335795
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 335569,
+          "mainThreadMs": 114.3,
+          "byType": {
+            "script": 335569
+          },
+          "typedBytes": 335569
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 216489,
+          "mainThreadMs": 74.7,
+          "byType": {
+            "script": 216489
+          },
+          "typedBytes": 216489
+        },
+        {
+          "entity": "html-load.cc",
+          "bytes": 185415,
+          "mainThreadMs": 53.2,
+          "byType": {
+            "script": 185415
+          },
+          "typedBytes": 185415
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4494.7,
+      "byGroup": {
+        "scriptEvaluation": 2891.7,
+        "other": 796,
+        "scriptParseCompile": 520.7,
+        "styleLayout": 156,
+        "garbageCollection": 50.4,
+        "parseHTML": 49.9,
+        "paintCompositeRender": 30.1
+      },
+      "bootupMs": 2909.9,
+      "longTasks": 19,
+      "longestTaskMs": 273
+    },
+    "dom": {
+      "elements": 460,
+      "depth": 13,
+      "maxChildren": 47
+    },
+    "waste": {
+      "unusedJsBytes": 1217730,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 50298,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 648516.28125,
+      "poorlyCachedCount": 33
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 22,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 30
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 48
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2878,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-18T05:16:03.418Z",
+      "runtimeMs": 16229.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.17.1",
+      "source": "meta",
+      "raw": "Astro v5.17.1"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.17.1"
+      ],
+      "marks": [
+        "astro",
+        "solid"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "amazons3",
+      "name": "Amazon S3",
+      "icon": "Amazon",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AmazonS3",
+      "via": "1.1 4344f0c5a88fb8e9a8bd30a3759d78e8.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "97hRxWkCeEDOjO-PAyQYeWoT9tI030MObKU-Is9YlublwAE4z9ebaw=="
+    },
+    "violations": 2,
+    "passes": 572,
+    "incomplete": 7,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "nav:nth-child(1)",
+            "snippet": "<nav data-astro-cid-sz7xmlte=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._mahjongContainer_19fb4_32",
+            "snippet": "<div class=\"_mahjongContainer_19fb4_32\"><canvas id=\"mahjong-canvas\"></canvas></div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "5e265c33dac3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "11303",
+          "etag": "W/\"eaa871d27a9652947e65a296d0a3f8b0\"",
+          "last-modified": "Sun, 13 Sep 2026 20:38:37 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "5e265c33dac3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "11321",
+          "etag": "W/\"eaa871d27a9652947e65a296d0a3f8b0\"",
+          "last-modified": "Sun, 13 Sep 2026 20:38:37 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "5e265c33dac3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "11331",
+          "etag": "W/\"eaa871d27a9652947e65a296d0a3f8b0\"",
+          "last-modified": "Sun, 13 Sep 2026 20:38:37 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "5e265c33dac3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "11346",
+          "etag": "W/\"eaa871d27a9652947e65a296d0a3f8b0\"",
+          "last-modified": "Sun, 13 Sep 2026 20:38:37 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
