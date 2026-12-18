@@ -1,0 +1,486 @@
+{
+  "url": "https://mikesthoughts.blog/",
+  "name": "mikesthoughts.blog",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797571299499,
+  "date": "2026-12-18T05:21:39.499Z",
+  "runId": "2026-12-18T05-15-31-891Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 105699,
+  "error": null,
+  "variance": {
+    "min": 50,
+    "max": 53,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://mikesthoughts.blog/",
+    "finalUrl": "https://headlinelogic.com/?d=mikesthoughts.blog&pcid=56&a=false&uuid=78fdc2b14eb5df10434f2bcb5d737908&brand=mikesthoughts.blog",
+    "redirect": {
+      "from": "https://mikesthoughts.blog/",
+      "to": "https://headlinelogic.com/?d=mikesthoughts.blog&pcid=56&a=false&uuid=78fdc2b14eb5df10434f2bcb5d737908&brand=mikesthoughts.blog",
+      "chain": [
+        {
+          "url": "https://mikesthoughts.blog/",
+          "status": 200
+        },
+        {
+          "url": "https://headlinelogic.com/?d=mikesthoughts.blog&pcid=56&a=false&uuid=78fdc2b14eb5df10434f2bcb5d737908&brand=mikesthoughts.blog",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "host+query",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 53,
+      "accessibility": 74,
+      "best-practices": 50,
+      "seo": 83,
+      "agentic-browsing": 25
+    },
+    "timings": {
+      "fcp": 7245,
+      "lcp": 8734,
+      "si": 7245,
+      "tbt": 275,
+      "tti": 22588,
+      "cls": 0,
+      "ttfb": 604,
+      "maxPotentialFid": 122,
+      "serverResponseTime": 47,
+      "networkRtt": 172.5,
+      "networkServerLatency": 323.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 149.1,
+      "resourceLoadDelay": 11.6,
+      "resourceLoadDuration": 322.6,
+      "elementRenderDelay": 87.7
+    },
+    "weight": {
+      "total": 4141243,
+      "requests": 279,
+      "mainDocument": null,
+      "byType": {
+        "total": {
+          "bytes": 4141243,
+          "requests": 279
+        },
+        "image": {
+          "bytes": 1408663,
+          "requests": 98
+        },
+        "script": {
+          "bytes": 1320810,
+          "requests": 44
+        },
+        "stylesheet": {
+          "bytes": 752728,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 522411,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 97810,
+          "requests": 111
+        },
+        "document": {
+          "bytes": 38821,
+          "requests": 14
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2184876,
+          "requests": 237
+        }
+      },
+      "scripts": null,
+      "stylesheets": null,
+      "fonts": null
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 214,
+      "mainThreadMs": 0.1,
+      "top": [
+        {
+          "entity": "parklogic.com",
+          "bytes": 214,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 214
+          },
+          "typedBytes": 214
+        },
+        {
+          "entity": "mikesthoughts.blog",
+          "bytes": 0,
+          "mainThreadMs": 0.1
+        }
+      ]
+    },
+    "mainThread": null,
+    "dom": {
+      "elements": 762,
+      "depth": 15,
+      "maxChildren": 27
+    },
+    "waste": {
+      "unusedJsBytes": 597895,
+      "unusedCssBytes": 710149,
+      "legacyJsBytes": 75785,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 12264,
+      "unminifiedCssBytes": 100475,
+      "renderBlockingMs": 12630,
+      "renderBlockingCount": 13,
+      "poorlyCachedBytes": 2415815.2204081966,
+      "poorlyCachedCount": 65
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 21,
+      "failingNodes": 38,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 17
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 16
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 89
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 749
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 784.9,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 60
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3592.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-18T05:22:18.875Z",
+      "runtimeMs": 62447.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "OpenResty",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "openresty"
+    },
+    "violations": 44,
+    "passes": 1145,
+    "incomplete": 12,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 17,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-type=\"_mgwidget\"] .mglogo-link",
+            "snippet": "<a class=\"mglogo-link\" href=\"https://widgets.mgid.com/?utm_source=headlinelogic.com&utm_medium=referral&utm_campaign=widgets&utm_content=1808445\" target=\"_blank\" rel=\"sponsored nofollow noopener\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] .mgadchoices-link",
+            "snippet": "<a class=\"mgadchoices-link\" href=\"https://www.mgid.com/services/privacy-policy\" target=\"_blank\" rel=\"sponsored nofollow noopener\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #\\32 43329f0-faa3-11f1-8188-d404e6f98490 > .image-with-text > .mcimg > a[data-template-macros=\"link\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link\" href=\"https://clck.mgid.co...\" data-hash=\"mWCQTE2EF_pFm0n2BiGb...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #\\32 43329f7-faa3-11f1-8188-d404e6f98490 > .image-with-text > .mcimg > a[data-template-macros=\"link\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link\" href=\"https://clck.mgid.co...\" data-hash=\"mWCQTE2EF_pFm0n2BiGb...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #\\32 43329f8-faa3-11f1-8188-d404e6f98490 > .image-with-text > .mcimg > a[data-template-macros=\"link\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link\" href=\"https://clck.mgid.co...\" data-hash=\"mWCQTE2EF_pFm0n2BiGb...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 16,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #\\32 43329f0-faa3-11f1-8188-d404e6f98490 > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"mWCQTE2EF_pFm0n2BiGb...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #\\32 43329f7-faa3-11f1-8188-d404e6f98490 > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"mWCQTE2EF_pFm0n2BiGb...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #\\32 43329f8-faa3-11f1-8188-d404e6f98490 > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"mWCQTE2EF_pFm0n2BiGb...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #\\32 43329fa-faa3-11f1-8188-d404e6f98490 > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"mWCQTE2EF_pFm0n2BiGb...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #\\32 43329fb-faa3-11f1-8188-d404e6f98490 > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"mWCQTE2EF_pFm0n2BiGb...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-ra-zone=\"3601710\"] .roller-grid-row:nth-child(1) > .roller-card.roller-card-loading[aria-label=\"Loading sponsored content\"]",
+            "snippet": "<a class=\"roller-card roller-card-loading\" aria-busy=\"true\" aria-label=\"Loading sponsored content\">"
+          },
+          {
+            "selector": "div[data-ra-zone=\"3601710\"] .roller-grid-row:nth-child(2) > .roller-card.roller-card-loading[aria-label=\"Loading sponsored content\"]",
+            "snippet": "<a class=\"roller-card roller-card-loading\" aria-busy=\"true\" aria-label=\"Loading sponsored content\">"
+          },
+          {
+            "selector": "div[data-ra-zone=\"3601710\"] .roller-grid-row:nth-child(3) > .roller-card.roller-card-loading[aria-label=\"Loading sponsored content\"]",
+            "snippet": "<a class=\"roller-card roller-card-loading\" aria-busy=\"true\" aria-label=\"Loading sponsored content\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          },
+          {
+            "selector": "iframe[width=\"1\"] >>> html",
+            "snippet": "<html>"
+          },
+          {
+            "selector": "#li_sync_frame >>> html",
+            "snippet": "<html><head></head><body> <script type=\"text/javascript\">window.parent && window.parent.postMessage && window.parent.postMessage(\"_li_ss=CgA\",\"*\");</script> </body></html>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-article-block",
+            "snippet": "<div class=\"footer-article-block\">"
+          },
+          {
+            "selector": "div[data-ezoic-role=\"privacy-policy\"] > h2",
+            "snippet": "<h2 style=\"margin:0; font-size:18px; color:#333333 !important;\">Privacy Preferences</h2>"
+          },
+          {
+            "selector": "p",
+            "snippet": "<p style=\"margin:5px 0; color:#333333 !important; text-align:center !important; max-width:none !important;\">We and our partners share information on your use of this website to help improve your expe…"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#menuToggle",
+            "snippet": "<button class=\"menu-toggle\" id=\"menuToggle\"><i class=\"fa-light fa-bars\"></i></button>"
+          }
+        ]
+      },
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe[width=\"1\"]",
+            "snippet": "<iframe style=\"width: 1px; height: 1px; border: 0; position: absolute; left: -9999px;\" src=\"https://cs-server-s2s.yellowblue.io/sync-iframe?gdpr=0&gdpr_consent=&us_privacy={CCPA_CONSENT}&&redirect=ht…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8b31c252889f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b223b28-a1b4\"",
+          "last-modified": "Wed, 16 Dec 2026 07:18:00 GMT"
+        }
+      },
+      {
+        "hash": "8b31c252889f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b223b28-a1b4\"",
+          "last-modified": "Wed, 16 Dec 2026 07:18:00 GMT"
+        }
+      },
+      {
+        "hash": "8b31c252889f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b223b28-a1b4\"",
+          "last-modified": "Wed, 16 Dec 2026 07:18:00 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
