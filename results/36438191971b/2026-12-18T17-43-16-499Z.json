@@ -1,0 +1,331 @@
+{
+  "url": "https://www.lyonspsychologicalservices.com/",
+  "name": "lyonspsychologicalservices.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797615796499,
+  "date": "2026-12-18T17:43:16.499Z",
+  "runId": "2026-12-18T17-42-22-544Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 162756,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 57,
+    "max": 76,
+    "spread": 19,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.lyonspsychologicalservices.com/",
+    "finalUrl": "https://lyonspsychologicalservices.com/",
+    "redirect": {
+      "from": "https://www.lyonspsychologicalservices.com/",
+      "to": "https://lyonspsychologicalservices.com/",
+      "chain": [
+        {
+          "url": "https://www.lyonspsychologicalservices.com/",
+          "status": 301
+        },
+        {
+          "url": "https://lyonspsychologicalservices.com/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 57,
+      "accessibility": 90,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 4535,
+      "lcp": 23176,
+      "si": 10214,
+      "tbt": 41,
+      "tti": 23973,
+      "cls": 0.003,
+      "ttfb": 1776,
+      "maxPotentialFid": 132,
+      "serverResponseTime": 759,
+      "networkRtt": 20.7,
+      "networkServerLatency": 940.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 1775.6,
+      "resourceLoadDelay": 176,
+      "resourceLoadDuration": 2098.4,
+      "elementRenderDelay": 108.2
+    },
+    "weight": {
+      "total": 5426928,
+      "requests": 54,
+      "mainDocument": 50577,
+      "byType": {
+        "total": {
+          "bytes": 5424963,
+          "requests": 52
+        },
+        "image": {
+          "bytes": 4984588,
+          "requests": 29
+        },
+        "font": {
+          "bytes": 309704,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 55034,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 50577,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 20684,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 4376,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 365933,
+          "requests": 14
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 4,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 365531,
+      "mainThreadMs": 13,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 233078,
+          "mainThreadMs": 1.8,
+          "byType": {
+            "stylesheet": 17337,
+            "font": 215741
+          },
+          "typedBytes": 233078
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 97310,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 3347,
+            "font": 93963
+          },
+          "typedBytes": 97310
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 21531,
+          "mainThreadMs": 2.5,
+          "byType": {
+            "script": 21531
+          },
+          "typedBytes": 21531
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 7.9,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        },
+        {
+          "entity": "startbootstrap.com",
+          "bytes": 3138,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "script": 3138
+          },
+          "typedBytes": 3138
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1166.7,
+      "byGroup": {
+        "other": 425.2,
+        "scriptEvaluation": 357,
+        "styleLayout": 222.6,
+        "paintCompositeRender": 80.2,
+        "parseHTML": 57.8,
+        "garbageCollection": 12.7,
+        "scriptParseCompile": 11.3
+      },
+      "bootupMs": 306.1,
+      "longTasks": 1,
+      "longestTaskMs": 132
+    },
+    "dom": {
+      "elements": 497,
+      "depth": 14,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 51952,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 7128,
+      "renderBlockingMs": 784,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 3394927.6098518507,
+      "poorlyCachedCount": 32
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 23,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "skip-link",
+          "title": "Skip links are not focusable.",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1690.9,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 36
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3000.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-18T17:43:17.707Z",
+      "runtimeMs": 13162.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6bffbe76c5a3ddd-SEA",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b85cc57922e3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 15 Dec 2026 06:16:45 GMT"
+        }
+      },
+      {
+        "hash": "34528683d8db",
+        "nonce": "f2c7a832f89b",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
