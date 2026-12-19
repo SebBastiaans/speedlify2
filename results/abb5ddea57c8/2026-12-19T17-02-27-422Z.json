@@ -1,0 +1,379 @@
+{
+  "url": "https://www.microsoft.com/",
+  "name": "Microsoft",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1797699747422,
+  "date": "2026-12-19T17:02:27.422Z",
+  "runId": "2026-12-19T16-59-23-805Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 149895,
+  "error": null,
+  "variance": {
+    "min": 8,
+    "max": 29,
+    "spread": 21,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.microsoft.com/",
+    "finalUrl": "https://www.microsoft.com/en-us",
+    "redirect": {
+      "from": "https://www.microsoft.com/",
+      "to": "https://www.microsoft.com/en-us",
+      "chain": [
+        {
+          "url": "https://www.microsoft.com/",
+          "status": 302
+        },
+        {
+          "url": "https://www.microsoft.com/en-us",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 29,
+      "accessibility": 100,
+      "best-practices": 65,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 3289,
+      "lcp": 32847,
+      "si": 18331,
+      "tbt": 7127,
+      "tti": 44786,
+      "cls": 0.049,
+      "ttfb": 643,
+      "maxPotentialFid": 1328,
+      "serverResponseTime": 151,
+      "networkRtt": 17.7,
+      "networkServerLatency": 210.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 235.7,
+      "resourceLoadDelay": 438,
+      "resourceLoadDuration": 11.7,
+      "elementRenderDelay": 3770
+    },
+    "weight": {
+      "total": 9206719,
+      "requests": 361,
+      "mainDocument": 37885,
+      "byType": {
+        "total": {
+          "bytes": 9009151,
+          "requests": 360
+        },
+        "image": {
+          "bytes": 4451429,
+          "requests": 47
+        },
+        "script": {
+          "bytes": 3057726,
+          "requests": 216
+        },
+        "font": {
+          "bytes": 1097622,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 283220,
+          "requests": 14
+        },
+        "other": {
+          "bytes": 72772,
+          "requests": 72
+        },
+        "document": {
+          "bytes": 46382,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 9009151,
+          "requests": 360
+        }
+      },
+      "scripts": 216,
+      "stylesheets": 14,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 14,
+      "bytes": 588709,
+      "mainThreadMs": 555,
+      "top": [
+        {
+          "entity": "Clicktale",
+          "bytes": 235765,
+          "mainThreadMs": 307.5,
+          "byType": {
+            "script": 235242,
+            "other": 523
+          },
+          "typedBytes": 235765
+        },
+        {
+          "entity": "s-microsoft.com",
+          "bytes": 150666,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 150666
+          },
+          "typedBytes": 150666
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 89999,
+          "mainThreadMs": 17.7,
+          "byType": {
+            "script": 89999
+          },
+          "typedBytes": 89999
+        },
+        {
+          "entity": "DemandBase",
+          "bytes": 47278,
+          "mainThreadMs": 25.9,
+          "byType": {
+            "script": 46836,
+            "other": 442
+          },
+          "typedBytes": 47278
+        },
+        {
+          "entity": "Clarity",
+          "bytes": 33496,
+          "mainThreadMs": 195.9,
+          "byType": {
+            "script": 31533,
+            "other": 1245,
+            "image": 718
+          },
+          "typedBytes": 33496
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 33496.5,
+      "byGroup": {
+        "scriptEvaluation": 19662.9,
+        "styleLayout": 9560.1,
+        "other": 2848.5,
+        "scriptParseCompile": 644,
+        "parseHTML": 288.7,
+        "paintCompositeRender": 262.7,
+        "garbageCollection": 229.6
+      },
+      "bootupMs": 16829.2,
+      "longTasks": 20,
+      "longestTaskMs": 1328
+    },
+    "dom": {
+      "elements": 4406,
+      "depth": 22,
+      "maxChildren": 55
+    },
+    "waste": {
+      "unusedJsBytes": 703636,
+      "unusedCssBytes": 248541,
+      "legacyJsBytes": 49980,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 648432,
+      "unminifiedCssBytes": 7124,
+      "renderBlockingMs": 3680,
+      "renderBlockingCount": 13,
+      "poorlyCachedBytes": 5405708.3068357,
+      "poorlyCachedCount": 263
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 36,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 6,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 40
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 11
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 4
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 816.1,
+      "consoleErrors": 11,
+      "baselineLimitedFeatures": 60
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2464.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T17:02:28.699Z",
+      "runtimeMs": 34706.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.3"
+      }
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 3,
+    "passes": 1669,
+    "incomplete": 17,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[data-bi-cn=\"Shop now\"][data-bi-ecn=\"Shop now\"][data-bi-sn=\"3\"]",
+            "snippet": "<a target=\"_self\" href=\"https://www.microsof...\" aria-label=\"Shop Surface Laptop,...\" title=\"Shop Surface Laptop,...\" data-bi-bhvr=\"0\" data-bi-tags=\"{}\" data-bi-cn=\"Shop now\" data-bi-ecn=\"Shop now\" d…"
+          },
+          {
+            "selector": "a[data-bi-view=\"Give the whole package\"]",
+            "snippet": "<a target=\"_self\" href=\"https://www.microsof...\" aria-label=\"Shop XBOX Series X –...\" title=\"Shop XBOX Series X –...\" data-bi-bhvr=\"0\" data-bi-tags=\"{}\" data-bi-cn=\"Shop now\" data-bi-ecn=\"Shop now\" d…"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#base-ui-shell-oc2524 > .msstore-chatonpage[data-action-type=\"hybridInputAndPills\"] > .msstore-chatonpage__heading-container > h2",
+            "snippet": "<h2 style=\"color: #fefefe\"> </h2>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d0c90ad096dc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "a66269751267",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ab6cab4098af",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

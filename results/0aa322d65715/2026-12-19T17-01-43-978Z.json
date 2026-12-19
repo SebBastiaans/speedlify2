@@ -1,0 +1,431 @@
+{
+  "url": "https://openbulkurl.com/",
+  "name": "openbulkurl.com",
+  "group": "11ty-emeritus",
+  "groupName": "11ty Emeritus",
+  "timestamp": 1797699703978,
+  "date": "2026-12-19T17:01:43.978Z",
+  "runId": "2026-12-19T16-59-23-805Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 40441,
+  "error": null,
+  "variance": {
+    "min": 76,
+    "max": 79,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://openbulkurl.com/",
+    "finalUrl": "https://openbulkurl.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 79,
+      "accessibility": 95,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2177,
+      "lcp": 2177,
+      "si": 2970,
+      "tbt": 660,
+      "tti": 9116,
+      "cls": 0.005,
+      "ttfb": 510,
+      "maxPotentialFid": 248,
+      "serverResponseTime": 101,
+      "networkRtt": 0.1,
+      "networkServerLatency": 146.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 103.2,
+      "elementRenderDelay": 167.2
+    },
+    "weight": {
+      "total": 1407249,
+      "requests": 78,
+      "mainDocument": 18965,
+      "byType": {
+        "total": {
+          "bytes": 1407249,
+          "requests": 78
+        },
+        "script": {
+          "bytes": 840080,
+          "requests": 18
+        },
+        "font": {
+          "bytes": 360941,
+          "requests": 18
+        },
+        "document": {
+          "bytes": 155857,
+          "requests": 10
+        },
+        "stylesheet": {
+          "bytes": 33428,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 14732,
+          "requests": 20
+        },
+        "image": {
+          "bytes": 2211,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1362518,
+          "requests": 71
+        }
+      },
+      "scripts": 18,
+      "stylesheets": 8,
+      "fonts": 18
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 1200368,
+      "mainThreadMs": 333,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 377705,
+          "mainThreadMs": 3,
+          "byType": {
+            "stylesheet": 16764,
+            "font": 360941
+          },
+          "typedBytes": 377705
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 359909,
+          "mainThreadMs": 188.9,
+          "byType": {
+            "script": 359849,
+            "other": 60
+          },
+          "typedBytes": 359909
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 320780,
+          "mainThreadMs": 101.9,
+          "byType": {
+            "script": 320780
+          },
+          "typedBytes": 320780
+        },
+        {
+          "entity": "Google FundingChoices",
+          "bytes": 98842,
+          "mainThreadMs": 19.1,
+          "byType": {
+            "script": 98373,
+            "other": 469
+          },
+          "typedBytes": 98842
+        },
+        {
+          "entity": "adtrafficquality.google",
+          "bytes": 22231,
+          "mainThreadMs": 6.9,
+          "byType": {
+            "script": 8037,
+            "other": 14177,
+            "image": 17
+          },
+          "typedBytes": 22231
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3604,
+      "byGroup": {
+        "scriptEvaluation": 2104.2,
+        "other": 627.3,
+        "styleLayout": 477.8,
+        "scriptParseCompile": 148.4,
+        "paintCompositeRender": 111,
+        "parseHTML": 70.8,
+        "garbageCollection": 64.6
+      },
+      "bootupMs": 2031.5,
+      "longTasks": 12,
+      "longestTaskMs": 248
+    },
+    "dom": {
+      "elements": 911,
+      "depth": 19,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 367087,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 105974.90579240376,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 36,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "select-name",
+          "title": "Select elements do not have associated label elements.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        },
+        {
+          "id": "td-has-header",
+          "title": "`<td>` elements in a large `<table>` do not have table headers.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 65
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2536.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T17:02:00.983Z",
+      "runtimeMs": 10416.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.13.3",
+      "source": "meta",
+      "raw": "Astro v5.13.3"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.13.3"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6c7f9761f961100-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 39,
+    "passes": 1316,
+    "incomplete": 8,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 35,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-xl",
+            "snippet": "<h1 class=\"text-xl font-bold tracking-tight max-xl:line-clamp-1 xl:text-2xl\">Bulk URL Opener: Open Multiple URLs at Once</h1>"
+          },
+          {
+            "selector": ".leading-snug",
+            "snippet": "<p class=\"text-muted-foreground text-[13px] leading-snug max-xl:line-clamp-2 xl:text-sm\">Paste a list and open multiple links or URLs at once. Free, no signup, no extension required.</p>"
+          },
+          {
+            "selector": "label[for=\"obu-urls\"]",
+            "snippet": "<label data-slot=\"label\" class=\"flex items-center gap-2 text-sm leading-none font-medium select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled…"
+          },
+          {
+            "selector": "#obu-urls",
+            "snippet": "<textarea data-slot=\"textarea\" class=\"border-input placeho...\" id=\"obu-urls\" data-obu=\"urls\" placeholder=\"https://example.com ...\">"
+          },
+          {
+            "selector": ".mt-14",
+            "snippet": "<section class=\"text-muted-foreground mx-auto mt-14 max-w-3xl space-y-3 px-4 text-sm leading-relaxed\">"
+          }
+        ]
+      },
+      {
+        "id": "empty-table-header",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Table header text should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-table-header?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "th:nth-child(1)",
+            "snippet": "<th class=\"text-foreground p-3 font-semibold\"></th>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".order-2",
+            "snippet": "<a class=\"order-2 flex shrink-0 items-center space-x-2 lg:order-none lg:mr-4\" href=\"/\" aria-label=\"Go to homepage\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Select element must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "select",
+            "snippet": "<select data-slot=\"native-select\" data-size=\"default\" class=\"border-input placeho...\" data-language-select=\"true\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d79bcd72c0f1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "d79bcd72c0f1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "d79bcd72c0f1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "d79bcd72c0f1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
