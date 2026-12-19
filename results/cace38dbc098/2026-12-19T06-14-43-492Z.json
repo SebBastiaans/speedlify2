@@ -1,0 +1,354 @@
+{
+  "url": "https://jonwebb.dev/",
+  "name": "jonwebb.dev",
+  "group": "11ty-emeritus",
+  "groupName": "11ty Emeritus",
+  "timestamp": 1797660883492,
+  "date": "2026-12-19T06:14:43.492Z",
+  "runId": "2026-12-19T06-14-07-065Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24082,
+  "error": null,
+  "variance": {
+    "min": 70,
+    "max": 93,
+    "spread": 23,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://jonwebb.dev/",
+    "finalUrl": "https://jonwebb.dev/Home",
+    "redirect": {
+      "from": "https://jonwebb.dev/",
+      "to": "https://jonwebb.dev/Home",
+      "chain": [
+        {
+          "url": "https://jonwebb.dev/",
+          "status": 200
+        },
+        {
+          "url": "https://jonwebb.dev/Home",
+          "status": null
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 93,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 876,
+      "lcp": 3197,
+      "si": 1468,
+      "tbt": 0,
+      "tti": 3199,
+      "cls": 0,
+      "ttfb": 711,
+      "maxPotentialFid": 47,
+      "serverResponseTime": 111,
+      "networkRtt": 0,
+      "networkServerLatency": 111
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 112.5,
+      "elementRenderDelay": 137.6
+    },
+    "weight": {
+      "total": 288346,
+      "requests": 9,
+      "mainDocument": 1389,
+      "byType": {
+        "total": {
+          "bytes": 272220,
+          "requests": 7
+        },
+        "script": {
+          "bytes": 238256,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 30180,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1872,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 1389,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 523,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 270831,
+          "requests": 6
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 286957,
+      "mainThreadMs": 33.6,
+      "top": [
+        {
+          "entity": "obsidian.md",
+          "bytes": 286957,
+          "mainThreadMs": 33.6,
+          "byType": {
+            "script": 238256,
+            "stylesheet": 30180,
+            "other": 17998,
+            "image": 523
+          },
+          "typedBytes": 286957
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 396.7,
+      "byGroup": {
+        "other": 142,
+        "scriptEvaluation": 130.3,
+        "styleLayout": 57.6,
+        "scriptParseCompile": 40,
+        "paintCompositeRender": 9.5,
+        "garbageCollection": 9.2,
+        "parseHTML": 8.2
+      },
+      "bootupMs": 168.5,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 131,
+      "depth": 15,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 86772,
+      "unusedCssBytes": 18399,
+      "legacyJsBytes": 8063,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 25,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 28
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2899.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T06:15:00.826Z",
+      "runtimeMs": 6451.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "obsidian-publish",
+      "name": "Obsidian Publish",
+      "icon": "Obsidian",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "obsidian-publish"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6c445583f6c0fdd-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 10,
+    "passes": 145,
+    "incomplete": 2,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 8,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "input",
+            "snippet": "<input class=\"search-bar\" tabindex=\"0\" type=\"text\" placeholder=\"Search page or heading...\">"
+          },
+          {
+            "selector": ".site-header-text",
+            "snippet": "<a class=\"site-header-text\" href=\"https://jonwebb.dev/Home\">jonwebb.dev</a>"
+          },
+          {
+            "selector": ".mod-header",
+            "snippet": "<div class=\"mod-header mod-ui\"><h1 class=\"page-header\">Home</h1></div>"
+          },
+          {
+            "selector": ".el-p",
+            "snippet": "<div class=\"el-p\"><p dir=\"auto\">Welcome to my webzone!</p></div>"
+          },
+          {
+            "selector": ".el-ul",
+            "snippet": "<div class=\"el-ul\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".callout-title-inner",
+            "snippet": "<div class=\"callout-title-inner\">Disclaimer</div>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li[data-line=\"2\"] > .external-link[rel=\"noopener nofollow\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://gist.githubu...\" class=\"external-link\" rel=\"noopener nofollow\" aria-label=\"https://gist.githubu...\" data-tooltip-positio...=\"top\" target=\"_blank\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "017cd094eab7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "017cd094eab7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "017cd094eab7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "017cd094eab7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
