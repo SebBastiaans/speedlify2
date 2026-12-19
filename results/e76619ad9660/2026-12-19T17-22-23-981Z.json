@@ -1,0 +1,308 @@
+{
+  "url": "https://www.servicenow.com/",
+  "name": "ServiceNow",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1797700943981,
+  "date": "2026-12-19T17:22:23.981Z",
+  "runId": "2026-12-19T16-59-24-155Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 99246,
+  "error": null,
+  "partialErrors": [
+    "CHROME_INTERSTITIAL_ERROR: Chrome prevented page load with an interstitial. Make sure you are testing the correct URL and that the server is properly responding to all requests.",
+    "CHROME_INTERSTITIAL_ERROR: Chrome prevented page load with an interstitial. Make sure you are testing the correct URL and that the server is properly responding to all requests."
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://www.servicenow.com/",
+    "finalUrl": "https://www.servicenow.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 47,
+      "accessibility": 95,
+      "best-practices": 54,
+      "seo": 83,
+      "agentic-browsing": 37
+    },
+    "timings": {
+      "fcp": 2912,
+      "lcp": 2912,
+      "si": 7991,
+      "tbt": 2320,
+      "tti": 25028,
+      "cls": 0.158,
+      "ttfb": 650,
+      "maxPotentialFid": 527,
+      "serverResponseTime": 51,
+      "networkRtt": 22.8,
+      "networkServerLatency": 336.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 78.7,
+      "elementRenderDelay": 1295.1
+    },
+    "weight": {
+      "total": 3762977,
+      "requests": 218,
+      "mainDocument": 94901,
+      "byType": {
+        "total": {
+          "bytes": 3762978,
+          "requests": 207
+        },
+        "script": {
+          "bytes": 2452056,
+          "requests": 84
+        },
+        "image": {
+          "bytes": 413527,
+          "requests": 42
+        },
+        "other": {
+          "bytes": 372810,
+          "requests": 56
+        },
+        "font": {
+          "bytes": 367948,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 98752,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 57885,
+          "requests": 9
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1348818,
+          "requests": 117
+        }
+      },
+      "scripts": 86,
+      "stylesheets": 9,
+      "fonts": 10
+    },
+    "thirdParty": {
+      "count": 21,
+      "bytes": 1342999,
+      "mainThreadMs": 988,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 257157,
+          "mainThreadMs": 87.5,
+          "byType": {
+            "script": 257157
+          },
+          "typedBytes": 257157
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 232568,
+          "mainThreadMs": 154.3,
+          "byType": {
+            "script": 232568
+          },
+          "typedBytes": 232568
+        },
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 218529,
+          "mainThreadMs": 147.1,
+          "byType": {
+            "script": 217538,
+            "other": 991
+          },
+          "typedBytes": 218529
+        },
+        {
+          "entity": "ContentSquare",
+          "bytes": 187988,
+          "mainThreadMs": 92,
+          "byType": {
+            "script": 187644,
+            "other": 344
+          },
+          "typedBytes": 187988
+        },
+        {
+          "entity": "DemandBase",
+          "bytes": 85158,
+          "mainThreadMs": 44.7,
+          "byType": {
+            "script": 82630,
+            "stylesheet": 2084,
+            "other": 444
+          },
+          "typedBytes": 85158
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 17662.5,
+      "byGroup": {
+        "scriptEvaluation": 9594.2,
+        "other": 5536.6,
+        "styleLayout": 904.5,
+        "scriptParseCompile": 709.8,
+        "paintCompositeRender": 366.7,
+        "garbageCollection": 338.5,
+        "parseHTML": 212.3
+      },
+      "bootupMs": 9590,
+      "longTasks": 20,
+      "longestTaskMs": 527
+    },
+    "dom": {
+      "elements": 3855,
+      "depth": 30,
+      "maxChildren": 83
+    },
+    "waste": {
+      "unusedJsBytes": 849757,
+      "unusedCssBytes": 31698,
+      "legacyJsBytes": 85105,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 304,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 995918.8926805553,
+      "poorlyCachedCount": 120
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 4
+        },
+        {
+          "id": "tabindex",
+          "title": "Some elements have a `[tabindex]` value greater than 0",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 24
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 26
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 26,
+      "baselineLimitedFeatures": 60
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2530,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T17:22:25.271Z",
+      "runtimeMs": 69557.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "net::ERR_HTTP2_PROTOCOL_ERROR at https://www.servicenow.com/"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "5dd0bc7a2716",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
