@@ -1,0 +1,444 @@
+{
+  "url": "https://bolt.new/",
+  "name": "bolt.new",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1797699973384,
+  "date": "2026-12-19T17:06:13.384Z",
+  "runId": "2026-12-19T16-59-23-498Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 239781,
+  "error": null,
+  "variance": {
+    "min": 36,
+    "max": 38,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://bolt.new/",
+    "finalUrl": "https://bolt.new/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 37,
+      "accessibility": 91,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 2491,
+      "lcp": 15694,
+      "si": 7175,
+      "tbt": 1855,
+      "tti": 32468,
+      "cls": 0,
+      "ttfb": 691,
+      "maxPotentialFid": 601,
+      "serverResponseTime": 336,
+      "networkRtt": 5.5,
+      "networkServerLatency": 207.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 337.8,
+      "resourceLoadDelay": 9.4,
+      "resourceLoadDuration": 551.5,
+      "elementRenderDelay": 129
+    },
+    "weight": {
+      "total": 5317444,
+      "requests": 568,
+      "mainDocument": 32430,
+      "byType": {
+        "total": {
+          "bytes": 5317445,
+          "requests": 525
+        },
+        "script": {
+          "bytes": 4633904,
+          "requests": 435
+        },
+        "image": {
+          "bytes": 356473,
+          "requests": 34
+        },
+        "stylesheet": {
+          "bytes": 202566,
+          "requests": 16
+        },
+        "font": {
+          "bytes": 74607,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 32430,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 17465,
+          "requests": 37
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1703152,
+          "requests": 81
+        }
+      },
+      "scripts": 436,
+      "stylesheets": 16,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 23,
+      "bytes": 1722121,
+      "mainThreadMs": 343.7,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 589790,
+          "mainThreadMs": 132.3,
+          "byType": {
+            "script": 589790
+          },
+          "typedBytes": 589790
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 231393,
+          "mainThreadMs": 62.5,
+          "byType": {
+            "script": 231376,
+            "image": 17
+          },
+          "typedBytes": 231393
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 162901,
+          "mainThreadMs": 34.9,
+          "byType": {
+            "script": 161316,
+            "other": 1585
+          },
+          "typedBytes": 162901
+        },
+        {
+          "entity": "staticblitz.com",
+          "bytes": 150459,
+          "mainThreadMs": 14.9,
+          "byType": {
+            "script": 148115,
+            "other": 2344
+          },
+          "typedBytes": 150459
+        },
+        {
+          "entity": "cello.so",
+          "bytes": 134933,
+          "mainThreadMs": 10.4,
+          "byType": {
+            "script": 134933
+          },
+          "typedBytes": 134933
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 8776.3,
+      "byGroup": {
+        "scriptEvaluation": 4761.3,
+        "other": 2319.9,
+        "styleLayout": 880.2,
+        "scriptParseCompile": 290,
+        "parseHTML": 239.1,
+        "paintCompositeRender": 165.8,
+        "garbageCollection": 120.1
+      },
+      "bootupMs": 4610.5,
+      "longTasks": 20,
+      "longestTaskMs": 601
+    },
+    "dom": {
+      "elements": 792,
+      "depth": 28,
+      "maxChildren": 22
+    },
+    "waste": {
+      "unusedJsBytes": 1684896,
+      "unusedCssBytes": 156908,
+      "legacyJsBytes": 64207,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 36457,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2288,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 506058.2958333333,
+      "poorlyCachedCount": 21
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 27,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 17
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 390
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 88
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3450,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T17:06:32.995Z",
+      "runtimeMs": 17365.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 595.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 17796.7,
+    "elementRenderDelay": 136.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "reactrouter",
+      "name": "React Router",
+      "icon": "Reactrouter",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "reactrouter",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6c80202dc125107-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 24,
+    "passes": 752,
+    "incomplete": 28,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 18,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".dark.w-full.flex-col",
+            "snippet": "<div class=\"relative flex w-full flex-col items-center dark\">"
+          },
+          {
+            "selector": ".z-20 > .px-\\[var\\(--chat-padding\\)\\].z-prompt.max-w-2xl > div:nth-child(1) > .relative:nth-child(5) > .overflow-clip.rounded-3xl.shadow-\\[0_0_40px_-12px_rgba\\(0\\,0\\,0\\,0\\.35\\)\\] > div:nth-child(3) > div > div > ._ComposerLayer_1skmt_1 > ._EditorContent_1skmt_10",
+            "snippet": "<div class=\"_EditorContent_1skmt_10\">"
+          },
+          {
+            "selector": ".sm\\:flex-none",
+            "snippet": "<p class=\"flex-1 sm:flex-none text-center text-bolt-ds-textSecondary\">or start from</p>"
+          },
+          {
+            "selector": ".pb-3 > .sr-only",
+            "snippet": "<span class=\"sr-only\">Trusted by Google, Microsoft, Salesforce, AWS, Meta, HubSpot, Accenture, TikTok, Shopify, Chegg, Cloudflare, Netlify, FactSet, ByteDance, PwC, Mozilla, Intel, Xano, Stripe</span>"
+          },
+          {
+            "selector": ".mb-12",
+            "snippet": "<div class=\"text-center mb-12 sm:mb-16 lg:mb-20\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".site-footer-col:nth-child(1) > .site-footer-label",
+            "snippet": "<p class=\"site-footer-label\">Solutions</p>"
+          },
+          {
+            "selector": ".site-footer-col:nth-child(2) > .site-footer-label",
+            "snippet": "<p class=\"site-footer-label\">Resources</p>"
+          },
+          {
+            "selector": ".site-footer-col:nth-child(3) > .site-footer-label",
+            "snippet": "<p class=\"site-footer-label\">More</p>"
+          },
+          {
+            "selector": ".site-footer-col--connect > .site-footer-label",
+            "snippet": "<p class=\"site-footer-label\">Connect</p>"
+          }
+        ]
+      },
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA hidden element must not be focusable or contain focusable elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".fixed",
+            "snippet": "<div data-testid=\"mobile-preview-overlay\" data-open=\"false\" aria-hidden=\"true\" class=\"fixed flex flex-col bg-bolt-ds-bgSecondary left-0 top-0 size-px overflow-hidden opacity-0 pointer-events-none -z-…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" data-theme=\"dark\" data-theme-option=\"dark\" style=\"--computed-prompt-surface-height: 137px; --computed-prompt-box-height: 137px;\" data-hydrated=\"true\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "35e57a8af553",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f0a676b7b5bb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "3b3ade3e7d60",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "e925a048dc19",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "aeb23372f8dc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
