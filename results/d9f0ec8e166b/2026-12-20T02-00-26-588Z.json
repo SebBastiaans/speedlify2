@@ -1,0 +1,412 @@
+{
+  "url": "https://workforce.careerminds.com/",
+  "name": "progressionapp.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797732026588,
+  "date": "2026-12-20T02:00:26.588Z",
+  "runId": "2026-12-20T01-54-33-639Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 36706,
+  "error": null,
+  "variance": {
+    "min": 60,
+    "max": 63,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://workforce.careerminds.com/",
+    "finalUrl": "https://workforce.careerminds.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 60,
+      "accessibility": 90,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 4133,
+      "lcp": 18233,
+      "si": 5065,
+      "tbt": 219,
+      "tti": 18233,
+      "cls": 0.001,
+      "ttfb": 1272,
+      "maxPotentialFid": 173,
+      "serverResponseTime": 679,
+      "networkRtt": 161,
+      "networkServerLatency": 672.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 709.6,
+      "elementRenderDelay": 1404
+    },
+    "weight": {
+      "total": 3157083,
+      "requests": 306,
+      "mainDocument": 91590,
+      "byType": {
+        "total": {
+          "bytes": 3157083,
+          "requests": 306
+        },
+        "script": {
+          "bytes": 2448125,
+          "requests": 252
+        },
+        "font": {
+          "bytes": 309997,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 287114,
+          "requests": 41
+        },
+        "document": {
+          "bytes": 91590,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 16359,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 3898,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3065493,
+          "requests": 305
+        }
+      },
+      "scripts": 252,
+      "stylesheets": 41,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 3065493,
+      "mainThreadMs": 174.2,
+      "top": [
+        {
+          "entity": "talentinc.com",
+          "bytes": 2930946,
+          "mainThreadMs": 137.7,
+          "byType": {
+            "script": 2316703,
+            "stylesheet": 287114,
+            "font": 309997,
+            "image": 13656,
+            "other": 3476
+          },
+          "typedBytes": 2930946
+        },
+        {
+          "entity": "consentmanager.net",
+          "bytes": 134125,
+          "mainThreadMs": 36.5,
+          "byType": {
+            "script": 131422,
+            "image": 2703
+          },
+          "typedBytes": 134125
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 422,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 422
+          },
+          "typedBytes": 422
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2519.4,
+      "byGroup": {
+        "other": 1010.8,
+        "scriptEvaluation": 894.4,
+        "styleLayout": 357.6,
+        "scriptParseCompile": 112.2,
+        "parseHTML": 99.2,
+        "garbageCollection": 30.3,
+        "paintCompositeRender": 15
+      },
+      "bootupMs": 911.8,
+      "longTasks": 9,
+      "longestTaskMs": 173
+    },
+    "dom": {
+      "elements": 159,
+      "depth": 13,
+      "maxChildren": 11
+    },
+    "waste": {
+      "unusedJsBytes": 1220357,
+      "unusedCssBytes": 220893,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 3571,
+      "renderBlockingCount": 43,
+      "poorlyCachedBytes": 125036.4,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 29,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "autocomplete-valid",
+          "title": "`autocomplete` attributes are not used correctly",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 33
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3568.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T02:00:27.761Z",
+      "runtimeMs": 11820.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "via": "1.1 a1f8044693d3f7f5c5e4c6cb7ec5cb9c.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "gryUdPqMZQUhsf4Sp1wniPgveDhmrrKD21XlW9of-W_CmvMDWhNbZQ=="
+    },
+    "violations": 18,
+    "passes": 308,
+    "incomplete": 0,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 9,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"www.careerminds.com\"]",
+            "snippet": "<a href=\"https://www.careerminds.com\"><img class=\"cm-logo cm-login__logo\" alt=\"Careerminds\" src=\"https://cdn.progression.talentinc.com/packs/assets/logo-full-black-BxuLWQkq.png\"></a>"
+          },
+          {
+            "selector": "#login_title",
+            "snippet": "<h1 class=\"cm-login__title\" id=\"login_title\"> Welcome back </h1>"
+          },
+          {
+            "selector": ".cm-login__lede",
+            "snippet": "<p class=\"cm-login__lede\"> Sign in to your workspace to pick up where you left off. </p>"
+          },
+          {
+            "selector": ".form-group",
+            "snippet": "<div class=\"form-group email required user_email cm-login__emailField\">"
+          },
+          {
+            "selector": "#login_email_help",
+            "snippet": "<p class=\"cm-login__helper\" id=\"login_email_help\"> If your organisation uses single sign-on, we’ll take you to your company’s sign-in. </p>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cm-login__divider > span",
+            "snippet": "<span>or continue with</span>"
+          },
+          {
+            "selector": ".cm-login__socialNote",
+            "snippet": "<p class=\"cm-login__socialNote\">Personal or workplace accounts without company SSO</p>"
+          },
+          {
+            "selector": "a[lang=\"fr\"]",
+            "snippet": "<a class=\"cm-login__language\" lang=\"fr\" data-turbo=\"false\" href=\"/fr/\">Français</a>"
+          },
+          {
+            "selector": "a[lang=\"de\"]",
+            "snippet": "<a class=\"cm-login__language\" lang=\"de\" data-turbo=\"false\" href=\"/de/\">Deutsch</a>"
+          },
+          {
+            "selector": "a[lang=\"it\"]",
+            "snippet": "<a class=\"cm-login__language\" lang=\"it\" data-turbo=\"false\" href=\"/it/\">Italiano</a>"
+          }
+        ]
+      },
+      {
+        "id": "autocomplete-valid",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "autocomplete attribute must be used correctly",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/autocomplete-valid?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#user_email",
+            "snippet": "<input class=\"form-control string ...\" autocomplete=\"username email\" autocapitalize=\"none\" spellcheck=\"false\" value=\"\" aria-describedby=\"login_email_help\" autofocus=\"autofocus\" required=\"required\" ar…"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html style=\"--ql-visit_url: \"Visit URL:\"; --ql-enter_link: \"Enter link:\"; --ql-save: \"Save\"; --ql-edit: \"Edit\"; --ql-remove: \"Remove\";\">"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#cmpwrapper .cmplink",
+            "snippet": "<a class=\"cmplink cmplinkvendors\" href=\"#\" draggable=\"false\" tabindex=\"0\" data-cmp-vendor=\"\">7 third parties</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6572a5e5000f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6572a5e5000fb3587777eb11396a127b\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "cca6fcb78cdf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"cca6fcb78cdfb114b47450de9f6992b2\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "809fc1a238cd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"809fc1a238cd104934b9a9f5dc6a9070\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "f09589c200c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"f09589c200c37e33ccaf980d453652eb\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
