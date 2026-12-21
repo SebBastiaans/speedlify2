@@ -1,0 +1,549 @@
+{
+  "url": "https://tottattoo.com/",
+  "name": "tottattoo.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797831603600,
+  "date": "2026-12-21T05:40:03.600Z",
+  "runId": "2026-12-21T05-31-35-817Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 34388,
+  "error": null,
+  "variance": {
+    "min": 73,
+    "max": 97,
+    "spread": 24,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tottattoo.com/",
+    "finalUrl": "https://tottattoo.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 76,
+      "accessibility": 73,
+      "best-practices": 69,
+      "seo": 91,
+      "agentic-browsing": 4
+    },
+    "timings": {
+      "fcp": 1556,
+      "lcp": 1821,
+      "si": 1556,
+      "tbt": 0,
+      "tti": 1821,
+      "cls": 0.66,
+      "ttfb": 621,
+      "maxPotentialFid": 42,
+      "serverResponseTime": 42,
+      "networkRtt": 0.1,
+      "networkServerLatency": 345
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 43.4,
+      "resourceLoadDelay": 7.8,
+      "resourceLoadDuration": 59.6,
+      "elementRenderDelay": 46.5
+    },
+    "weight": {
+      "total": 1068312,
+      "requests": 34,
+      "mainDocument": 14314,
+      "byType": {
+        "total": {
+          "bytes": 1068094,
+          "requests": 33
+        },
+        "image": {
+          "bytes": 578493,
+          "requests": 18
+        },
+        "script": {
+          "bytes": 364927,
+          "requests": 10
+        },
+        "stylesheet": {
+          "bytes": 103873,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 20052,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 749,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 476300,
+          "requests": 18
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 127452,
+      "mainThreadMs": 25.4,
+      "top": [
+        {
+          "entity": "51.la",
+          "bytes": 112700,
+          "mainThreadMs": 7.2,
+          "byType": {
+            "script": 112615,
+            "other": 85
+          },
+          "typedBytes": 112700
+        },
+        {
+          "entity": "Baidu Analytics",
+          "bytes": 11868,
+          "mainThreadMs": 8.8,
+          "byType": {
+            "script": 11569,
+            "image": 299
+          },
+          "typedBytes": 11868
+        },
+        {
+          "entity": "eu.cc",
+          "bytes": 2210,
+          "mainThreadMs": 8.8,
+          "byType": {
+            "script": 2210
+          },
+          "typedBytes": 2210
+        },
+        {
+          "entity": "bdstatic.com",
+          "bytes": 558,
+          "mainThreadMs": 0.6,
+          "byType": {
+            "script": 558
+          },
+          "typedBytes": 558
+        },
+        {
+          "entity": "baidu.com",
+          "bytes": 116,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 116
+          },
+          "typedBytes": 116
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 636.7,
+      "byGroup": {
+        "other": 216.9,
+        "styleLayout": 209.7,
+        "scriptEvaluation": 121.5,
+        "paintCompositeRender": 52.7,
+        "parseHTML": 17.3,
+        "scriptParseCompile": 14.1,
+        "garbageCollection": 4.5
+      },
+      "bootupMs": 24.2,
+      "longTasks": 1,
+      "longestTaskMs": 93
+    },
+    "dom": {
+      "elements": 432,
+      "depth": 10,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 56262,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2452,
+      "renderBlockingMs": 771,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 593741.8149441341,
+      "poorlyCachedCount": 19
+    },
+    "accessibility": {
+      "failingCount": 6,
+      "applicableCount": 25,
+      "failingNodes": 38,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 28
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "doctype",
+          "title": "Page lacks the HTML doctype, thus triggering quirks-mode",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 17
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2980.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T05:40:24.348Z",
+      "runtimeMs": 8521.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx"
+    },
+    "violations": 567,
+    "passes": 3325,
+    "incomplete": 334,
+    "violationRules": 9,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 277,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#warpperId >>> .d-main",
+            "snippet": "<div data-v-e8a98f69=\"\" data-v-15b9fe07=\"\" class=\"d-main\">"
+          },
+          {
+            "selector": "#warpperId >>> .marquee-box",
+            "snippet": "<div data-v-752d2a5e=\"\" data-v-15b9fe07=\"\" class=\"marquee-box\">"
+          },
+          {
+            "selector": "#warpperId >>> .top-nav",
+            "snippet": "<div data-v-c73c9ff8=\"\" data-v-15b9fe07=\"\" class=\"top-nav l6\">"
+          },
+          {
+            "selector": "#warpperId >>> .top-txt",
+            "snippet": "<div data-v-13f691bc=\"\" data-v-15b9fe07=\"\" class=\"top-txt\">"
+          },
+          {
+            "selector": "#warpperId >>> .index > .panel-card[data-v-e1a4d7a3=\"\"] > .flex-middle.flex[data-v-e1a4d7a3=\"\"]",
+            "snippet": "<div data-v-e1a4d7a3=\"\" class=\"flex flex-middle\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 206,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#warpperId >>> .a1 > img[data-v-e8a98f69=\"\"]",
+            "snippet": "<img data-v-e8a98f69=\"\" src=\"https://jdfgf7wm.xn--9my191g.com/o7Sm/t1/g05/logo-LPQCvuoc.png\">"
+          },
+          {
+            "selector": "#warpperId >>> .van-swipe-item[data-v-e8a98f69=\"\"]:nth-child(1) > .st-item.cur[data-v-e8a98f69=\"\"] > .img-item.s-loading-show[data-v-e8a98f69=\"\"]",
+            "snippet": "<img data-v-e8a98f69=\"\" class=\"img-item s-loading-show\" src=\"blob:https://www.ciqutoq.co:2087/e0765423-ac70-45f1-b2a1-af2698092351\" style=\"opacity: 0;\">"
+          },
+          {
+            "selector": "#warpperId >>> .van-swipe-item[data-v-e8a98f69=\"\"]:nth-child(2) > .st-item.cur[data-v-e8a98f69=\"\"] > .img-item.s-loading-show[data-v-e8a98f69=\"\"]",
+            "snippet": "<img data-v-e8a98f69=\"\" class=\"img-item s-loading-show\" src=\"blob:https://www.ciqutoq.co:2087/2c7daa06-b60c-4c6b-998b-46e4e3a4c290\" style=\"opacity: 0;\">"
+          },
+          {
+            "selector": "#warpperId >>> .img-item.s-loading[data-v-e8a98f69=\"\"]",
+            "snippet": "<img data-v-e8a98f69=\"\" class=\"img-item s-loading\" src=\"data:image/jpeg;base...\">"
+          },
+          {
+            "selector": "#warpperId >>> .item[data-v-c73c9ff8=\"\"]:nth-child(1) > .cur[data-v-c73c9ff8=\"\"] > .cover[data-v-c73c9ff8=\"\"] > .s-loading-show[data-v-c73c9ff8=\"\"]",
+            "snippet": "<img data-v-c73c9ff8=\"\" src=\"blob:https://www.ciqutoq.co:2087/16479a21-3516-4df1-94b0-3a1f0d4c6fb9\" class=\"s-loading-show\" style=\"opacity: 0;\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 71,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#warpperId >>> .tips",
+            "snippet": "<span data-v-e39c011d=\"\" class=\"tips\">都在搜...</span>"
+          },
+          {
+            "selector": "#warpperId >>> .item[data-v-13f691bc=\"\"]:nth-child(3) > .cur[data-v-13f691bc=\"\"] > span",
+            "snippet": "<span data-v-13f691bc=\"\" class=\"spv2\" style=\"color: rgb(252, 7, 7);\">黄󰂍短剧.</span>"
+          },
+          {
+            "selector": "#warpperId >>> .item[data-v-13f691bc=\"\"]:nth-child(5) > .cur[data-v-13f691bc=\"\"] > span",
+            "snippet": "<span data-v-13f691bc=\"\" class=\"spv2\" style=\"color: rgb(250, 8, 8);\">󰂹󰂍󰄄󰀣短剧</span>"
+          },
+          {
+            "selector": "#warpperId >>> .item[data-v-13f691bc=\"\"]:nth-child(6) > .cur[data-v-13f691bc=\"\"] > span",
+            "snippet": "<span data-v-13f691bc=\"\" class=\"spv2\" style=\"color: rgb(248, 8, 8);\">AI短剧</span>"
+          },
+          {
+            "selector": "#warpperId >>> .item[data-v-13f691bc=\"\"]:nth-child(7) > .cur[data-v-13f691bc=\"\"] > span",
+            "snippet": "<span data-v-13f691bc=\"\" class=\"spv2\" style=\"color: rgb(255, 9, 9);\">91短剧</span>"
+          }
+        ]
+      },
+      {
+        "id": "label",
+        "impact": "critical",
+        "nodes": 4,
+        "help": "Form elements must have labels",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#warpperId >>> div[data-v-78d98aa4=\"\"]:nth-child(3) > .animation-split[data-v-78d98aa4=\"\"][data-v-33cf443f=\"\"] > .item.cur[data-v-33cf443f=\"\"] > textarea:nth-child(1)",
+            "snippet": "<textarea data-v-33cf443f=\"\" style=\"background-image: url(&quot;blob:https://www.ciqutoq.co:2087/54b95f46-eaba-43d9-abf1-66b3109c2d13&quot;); background-position: 0rem 0rem;\"></textarea>"
+          },
+          {
+            "selector": "#warpperId >>> div[data-v-78d98aa4=\"\"]:nth-child(3) > .animation-split[data-v-78d98aa4=\"\"][data-v-33cf443f=\"\"] > .item.cur[data-v-33cf443f=\"\"] > textarea:nth-child(2)",
+            "snippet": "<textarea data-v-33cf443f=\"\" style=\"background-image: url(&quot;blob:https://www.ciqutoq.co:2087/54b95f46-eaba-43d9-abf1-66b3109c2d13&quot;); background-position: -0.8rem 0rem;\"></textarea>"
+          },
+          {
+            "selector": "#warpperId >>> div[data-v-78d98aa4=\"\"]:nth-child(3) > .animation-split[data-v-78d98aa4=\"\"][data-v-33cf443f=\"\"] > .item.cur[data-v-33cf443f=\"\"] > textarea:nth-child(3)",
+            "snippet": "<textarea data-v-33cf443f=\"\" style=\"background-image: url(&quot;blob:https://www.ciqutoq.co:2087/54b95f46-eaba-43d9-abf1-66b3109c2d13&quot;); background-position: 0rem -0.8rem;\"></textarea>"
+          },
+          {
+            "selector": "#warpperId >>> div[data-v-78d98aa4=\"\"]:nth-child(3) > .animation-split[data-v-78d98aa4=\"\"][data-v-33cf443f=\"\"] > .item.cur[data-v-33cf443f=\"\"] > textarea:nth-child(4)",
+            "snippet": "<textarea data-v-33cf443f=\"\" style=\"background-image: url(&quot;blob:https://www.ciqutoq.co:2087/54b95f46-eaba-43d9-abf1-66b3109c2d13&quot;); background-position: -0.8rem -0.8rem;\"></textarea>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#bannerDots > .active[data-index=\"0\"]",
+            "snippet": "<button class=\"active\" data-index=\"0\"></button>"
+          },
+          {
+            "selector": "button[data-index=\"1\"]",
+            "snippet": "<button data-index=\"1\"></button>"
+          },
+          {
+            "selector": "button[data-index=\"2\"]",
+            "snippet": "<button data-index=\"2\"></button>"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]:nth-child(3)",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0\">"
+          },
+          {
+            "selector": "meta[name=\"viewport\"]:nth-child(5)",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#warpperId >>> .footer",
+            "snippet": "<div data-v-e8a98f69=\"\" class=\"footer\">"
+          },
+          {
+            "selector": "#warpperId >>> .wrap[data-v-6f0d7820=\"\"]",
+            "snippet": "<div data-v-6f0d7820=\"\" class=\"wrap\">"
+          }
+        ]
+      },
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#warpperId",
+            "snippet": "<iframe width=\"100%\" height=\"100%\" id=\"warpperId\" src=\"https://www.ciqutoq.co:2087/6045.html\"> </iframe>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-bottom > a[href$=\"#banner\"]",
+            "snippet": "<a href=\"#banner\">回到顶部</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "ba73de41d2d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ba73de41d2d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ba73de41d2d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ba73de41d2d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
