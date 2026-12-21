@@ -1,0 +1,300 @@
+{
+  "url": "https://www.stephaniewyatt.tel/",
+  "name": "www.stephaniewyatt.tel",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797831636367,
+  "date": "2026-12-21T05:40:36.367Z",
+  "runId": "2026-12-21T05-31-38-776Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 26090,
+  "error": null,
+  "variance": {
+    "min": 83,
+    "max": 99,
+    "spread": 16,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.stephaniewyatt.tel/",
+    "finalUrl": "https://stephaniewyatt.tel/",
+    "redirect": {
+      "from": "https://www.stephaniewyatt.tel/",
+      "to": "https://stephaniewyatt.tel/",
+      "chain": [
+        {
+          "url": "https://www.stephaniewyatt.tel/",
+          "status": 301
+        },
+        {
+          "url": "https://stephaniewyatt.tel/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 97,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 98
+    },
+    "timings": {
+      "fcp": 1761,
+      "lcp": 1761,
+      "si": 1761,
+      "tbt": 0,
+      "tti": 1761,
+      "cls": 0.073,
+      "ttfb": 633,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 220,
+      "networkRtt": 0.1,
+      "networkServerLatency": 210.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 434.6,
+      "elementRenderDelay": 46.6
+    },
+    "weight": {
+      "total": 363057,
+      "requests": 11,
+      "mainDocument": 3967,
+      "byType": {
+        "total": {
+          "bytes": 360773,
+          "requests": 10
+        },
+        "image": {
+          "bytes": 254823,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 77744,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 15976,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 7082,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 3967,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1181,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 95173,
+          "requests": 3
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 95173,
+      "mainThreadMs": 5.9,
+      "top": [
+        {
+          "entity": "Bootstrap CDN",
+          "bytes": 84826,
+          "mainThreadMs": 1.2,
+          "byType": {
+            "stylesheet": 7082,
+            "font": 77744
+          },
+          "typedBytes": 84826
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 4.7,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 270.8,
+      "byGroup": {
+        "other": 132.9,
+        "scriptEvaluation": 65.8,
+        "styleLayout": 50,
+        "parseHTML": 11.4,
+        "paintCompositeRender": 6.7,
+        "scriptParseCompile": 4
+      },
+      "bootupMs": 37.6,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 27,
+      "depth": 6,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 179107.15954513886,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 14,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 960.9,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 11
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2911.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T05:40:48.913Z",
+      "runtimeMs": 6701.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "4.7.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6d48e095c705b44-LAX",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "Page/Frame is not ready"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "87975fde7917",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 15 Dec 2026 17:55:25 GMT"
+        }
+      },
+      {
+        "hash": "87975fde7917",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 15 Dec 2026 17:55:25 GMT"
+        }
+      },
+      {
+        "hash": "87975fde7917",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 15 Dec 2026 17:55:25 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

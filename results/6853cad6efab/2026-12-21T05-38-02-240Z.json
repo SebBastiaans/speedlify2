@@ -1,0 +1,383 @@
+{
+  "url": "https://prakriti.care/",
+  "name": "www.prakriti.care",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797831482240,
+  "date": "2026-12-21T05:38:02.240Z",
+  "runId": "2026-12-21T05-31-38-776Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43205,
+  "error": null,
+  "variance": {
+    "min": 60,
+    "max": 76,
+    "spread": 16,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://prakriti.care/",
+    "finalUrl": "https://prakriti.care/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 72,
+      "accessibility": 97,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 99
+    },
+    "timings": {
+      "fcp": 1107,
+      "lcp": 4067,
+      "si": 3584,
+      "tbt": 512,
+      "tti": 10598,
+      "cls": 0.069,
+      "ttfb": 626,
+      "maxPotentialFid": 236,
+      "serverResponseTime": 116,
+      "networkRtt": 21.3,
+      "networkServerLatency": 378.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 181.3,
+      "resourceLoadDelay": 43.2,
+      "resourceLoadDuration": 172,
+      "elementRenderDelay": 193.2
+    },
+    "weight": {
+      "total": 2988755,
+      "requests": 354,
+      "mainDocument": 57647,
+      "byType": {
+        "total": {
+          "bytes": 2988229,
+          "requests": 350
+        },
+        "other": {
+          "bytes": 1456586,
+          "requests": 244
+        },
+        "script": {
+          "bytes": 977409,
+          "requests": 60
+        },
+        "image": {
+          "bytes": 349408,
+          "requests": 11
+        },
+        "document": {
+          "bytes": 89571,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 66709,
+          "requests": 30
+        },
+        "font": {
+          "bytes": 48546,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 790906,
+          "requests": 54
+        }
+      },
+      "scripts": 60,
+      "stylesheets": 30,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 790876,
+      "mainThreadMs": 209.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 501653,
+          "mainThreadMs": 127.5,
+          "byType": {
+            "script": 501653
+          },
+          "typedBytes": 501653
+        },
+        {
+          "entity": "Shopify",
+          "bytes": 230920,
+          "mainThreadMs": 68.9,
+          "byType": {
+            "script": 196208,
+            "stylesheet": 11740,
+            "other": 19601,
+            "image": 3371
+          },
+          "typedBytes": 230920
+        },
+        {
+          "entity": "bogos.io",
+          "bytes": 41869,
+          "mainThreadMs": 9.9,
+          "byType": {
+            "script": 41869
+          },
+          "typedBytes": 41869
+        },
+        {
+          "entity": "powl.io",
+          "bytes": 7155,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "other": 7155
+          },
+          "typedBytes": 7155
+        },
+        {
+          "entity": "sibautomation.com",
+          "bytes": 4775,
+          "mainThreadMs": 1.9,
+          "byType": {
+            "script": 4775
+          },
+          "typedBytes": 4775
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4731.5,
+      "byGroup": {
+        "scriptEvaluation": 2101.7,
+        "other": 1638.4,
+        "styleLayout": 467.9,
+        "scriptParseCompile": 293.9,
+        "parseHTML": 127.7,
+        "paintCompositeRender": 78.3,
+        "garbageCollection": 23.5
+      },
+      "bootupMs": 1759.8,
+      "longTasks": 12,
+      "longestTaskMs": 236
+    },
+    "dom": {
+      "elements": 646,
+      "depth": 18,
+      "maxChildren": 33
+    },
+    "waste": {
+      "unusedJsBytes": 405436,
+      "unusedCssBytes": 10783,
+      "legacyJsBytes": 8341,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 7206.775000000001,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 30,
+      "failingNodes": 14,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 14
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 55
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2906.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T05:38:03.461Z",
+      "runtimeMs": 13656.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6d48ac34cadde86-LAX",
+      "server": "cloudflare"
+    },
+    "violations": 17,
+    "passes": 677,
+    "incomplete": 22,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 14,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".rich-text__text > p",
+            "snippet": "<p>Bringing you products with the highest quality and the most natural ingredients.</p>"
+          },
+          {
+            "selector": ".newsletter__wrapper > .h1.inline-richtext",
+            "snippet": "<h2 class=\"inline-richtext h1 scroll-trigger animate--slide-in scroll-trigger--offscreen\" data-cascade=\"\" style=\"--animation-order: 1;\"> Subscribe to our emails </h2>"
+          },
+          {
+            "selector": ".title",
+            "snippet": "<h2 class=\"title inline-richtext h1 scroll-trigger animate--slide-in scroll-trigger--offscreen\"> Best-sellers </h2>"
+          },
+          {
+            "selector": "#ImageWithText--template--17590354378946__image_with_text_DYDtwA > .image-with-text__heading.h2.inline-richtext",
+            "snippet": "<h2 class=\"image-with-text__heading inline-richtext h2\"> Our shop </h2>"
+          },
+          {
+            "selector": "#ImageWithText--template--17590354378946__image_with_text_DYDtwA > .image-with-text__text.body.rte > h3",
+            "snippet": "<h3>We are dedicated to bringing you the essence of Ayurveda through our thoughtfully handcrafted wellness products.</h3>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#shopify-section-sections--17590354870466__announcement_bar_7hHnY6 > .utility-bar.utility-bar--bottom-border.color-background-1 > .utility-bar__grid.page-width > slideshow-component",
+            "snippet": "<slideshow-component class=\"announcement-bar\" role=\"region\" aria-roledescription=\"Carousel\" aria-label=\"Announcement bar\">"
+          },
+          {
+            "selector": "#Slide-sections--17590354870466__announcement_bar_7hHnY6-1 > .announcement-bar__announcement[aria-label=\"Announcement\"][role=\"region\"]",
+            "snippet": "<div class=\"announcement-bar__announcement\" role=\"region\" aria-label=\"Announcement\"><p class=\"announcement-bar__message h5\"> <span>BUY 1 ltr DESI COW GHEE and get 450gm CHYWANPRASH Free</span></p></d…"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".banner__heading",
+            "snippet": "<h2 class=\"banner__heading inline-richtext h1\"> </h2>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c0f769074b73",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "4d5e8f9e7964",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "etag": "\"sfr:computation:v2:8d25d035a0e0720a843bc550de78f517972fa68357a34eb041deb865c82a0f1a:7fe1053a41408f7793b0c01528e4194f\""
+        }
+      },
+      {
+        "hash": "ddf540ee2245",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "etag": "\"sfr:computation:v2:8d25d035a0e0720a843bc550de78f517972fa68357a34eb041deb865c82a0f1a:7fe1053a41408f7793b0c01528e4194f\""
+        }
+      },
+      {
+        "hash": "0c2346b1c04b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "etag": "\"sfr:computation:v2:8d25d035a0e0720a843bc550de78f517972fa68357a34eb041deb865c82a0f1a:7fe1053a41408f7793b0c01528e4194f\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
