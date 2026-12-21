@@ -1,0 +1,435 @@
+{
+  "url": "https://tilda.cc/",
+  "name": "Tilda",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1797893719477,
+  "date": "2026-12-21T22:55:19.477Z",
+  "runId": "2026-12-21T22-36-49-932Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 57045,
+  "error": null,
+  "variance": {
+    "min": 72,
+    "max": 72,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tilda.cc/",
+    "finalUrl": "https://tilda.cc/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 72,
+      "accessibility": 90,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 21
+    },
+    "timings": {
+      "fcp": 2201,
+      "lcp": 3804,
+      "si": 2201,
+      "tbt": 0,
+      "tti": 3804,
+      "cls": 0.286,
+      "ttfb": 642,
+      "maxPotentialFid": 47,
+      "serverResponseTime": 42,
+      "networkRtt": 0.1,
+      "networkServerLatency": 164.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 43.8,
+      "resourceLoadDelay": 42.1,
+      "resourceLoadDuration": 23.9,
+      "elementRenderDelay": 76.9
+    },
+    "weight": {
+      "total": 670892,
+      "requests": 78,
+      "mainDocument": 113626,
+      "byType": {
+        "total": {
+          "bytes": 670892,
+          "requests": 76
+        },
+        "font": {
+          "bytes": 209279,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 189635,
+          "requests": 48
+        },
+        "script": {
+          "bytes": 149033,
+          "requests": 16
+        },
+        "document": {
+          "bytes": 113626,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 7901,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 1418,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 557266,
+          "requests": 75
+        }
+      },
+      "scripts": 16,
+      "stylesheets": 4,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 557266,
+      "mainThreadMs": 32.2,
+      "top": [
+        {
+          "entity": "tildacdn.net",
+          "bytes": 470169,
+          "mainThreadMs": 31.7,
+          "byType": {
+            "script": 147902,
+            "stylesheet": 7901,
+            "font": 123691,
+            "image": 189635,
+            "other": 1040
+          },
+          "typedBytes": 470169
+        },
+        {
+          "entity": "Tilda",
+          "bytes": 85777,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 189,
+            "font": 85588
+          },
+          "typedBytes": 85777
+        },
+        {
+          "entity": "tildaapi.com",
+          "bytes": 1131,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "script": 1131
+          },
+          "typedBytes": 1131
+        },
+        {
+          "entity": "tildaapi.net",
+          "bytes": 189,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 189
+          },
+          "typedBytes": 189
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1517.6,
+      "byGroup": {
+        "other": 551.1,
+        "styleLayout": 476.1,
+        "scriptEvaluation": 260.5,
+        "paintCompositeRender": 92.3,
+        "parseHTML": 81.8,
+        "scriptParseCompile": 45,
+        "garbageCollection": 10.8
+      },
+      "bootupMs": 216,
+      "longTasks": 2,
+      "longestTaskMs": 70
+    },
+    "dom": {
+      "elements": 1541,
+      "depth": 19,
+      "maxChildren": 21
+    },
+    "waste": {
+      "unusedJsBytes": 64735,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 761,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 469242.1,
+      "poorlyCachedCount": 69
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 28,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 35
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3926,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T22:55:31.997Z",
+      "runtimeMs": 8016.9
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.6,
+    "resourceLoadDelay": 239.1,
+    "resourceLoadDuration": 739.5,
+    "elementRenderDelay": 31.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 13,
+    "passes": 2098,
+    "incomplete": 26,
+    "violationRules": 8,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 4,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".t972__title",
+            "snippet": "<div class=\"t972__title t-name t-name_xs t972__translate\" field=\"title\" data-translate=\"title\">Manage cookies</div>"
+          },
+          {
+            "selector": ".t972__text",
+            "snippet": "<div class=\"t972__text t-descr t-descr_xxs t972__translate\" field=\"text\" data-translate=\"mainText\">"
+          },
+          {
+            "selector": "#tildacopy",
+            "snippet": "<div class=\"t-tildalabel \" id=\"tildacopy\" data-tilda-sign=\"90#11048940\" style=\"display: block !important; visibility: visible !important; position: relative !important; width: 100% !important; pointe…"
+          },
+          {
+            "selector": ".t-widget-translate",
+            "snippet": "<div class=\"t-widget-translate notranslate conveythis-no-translate\" translate=\"no\" role=\"group\" data-wg-notranslate=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".t972__text > a[rel=\"noreferrer noopener\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://tilda.cc/cookie-policy/\" target=\"_blank\" rel=\"noreferrer noopener\">Cookie Policy</a>"
+          },
+          {
+            "selector": ".t-tildalabel__txtleft",
+            "snippet": "<div class=\"t-tildalabel__txtleft\">Made on </div>"
+          },
+          {
+            "selector": ".t-tildalabel__txtright",
+            "snippet": "<div class=\"t-tildalabel__txtright\">Tilda</div>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".t972__widget-button",
+            "snippet": "<button class=\"t972__widget-button t972__widget-button_active\" type=\"button\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-banner-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Banner landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-banner-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".vb-ujnhk__bar",
+            "snippet": "<header class=\"vb-ujnhk__bar\" role=\"banner\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-banner",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one banner landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#t-header",
+            "snippet": "<header id=\"t-header\" class=\"t-records t-records_...\" data-hook=\"blocks-collection-co...\" data-tilda-project-i...=\"90\" data-tilda-page-id=\"2335\" data-tilda-formskey=\"8cb5e5ddfe6c149f9808...\" data-til…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#t-header",
+            "snippet": "<header id=\"t-header\" class=\"t-records t-records_...\" data-hook=\"blocks-collection-co...\" data-tilda-project-i...=\"90\" data-tilda-page-id=\"2335\" data-tilda-formskey=\"8cb5e5ddfe6c149f9808...\" data-til…"
+          }
+        ]
+      },
+      {
+        "id": "summary-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Summary elements must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/summary-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "summary",
+            "snippet": "<summary class=\"t-widget-translate__current-lang-wrapper\" aria-haspopup=\"true\" aria-expanded=\"false\" role=\"button\"> <div class=\"t-widget-translate__current-lang\"> <span class=\"t-widget-translate__cur…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "2a387047babe",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2a387047babe",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2a387047babe",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2a387047babe",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2a387047babe",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

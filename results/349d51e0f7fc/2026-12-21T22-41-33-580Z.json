@@ -1,0 +1,555 @@
+{
+  "url": "https://saassurf.com/",
+  "name": "www.saassurf.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797892893580,
+  "date": "2026-12-21T22:41:33.580Z",
+  "runId": "2026-12-21T22-36-49-932Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 193786,
+  "error": null,
+  "variance": {
+    "min": 41,
+    "max": 56,
+    "spread": 15,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://saassurf.com/",
+    "finalUrl": "https://saassurf.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 47,
+      "accessibility": 77,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 2
+    },
+    "timings": {
+      "fcp": 1894,
+      "lcp": 4342,
+      "si": 2732,
+      "tbt": 499,
+      "tti": 5736,
+      "cls": 0.935,
+      "ttfb": 659,
+      "maxPotentialFid": 251,
+      "serverResponseTime": 35,
+      "networkRtt": 27.3,
+      "networkServerLatency": 335.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 36.1,
+      "elementRenderDelay": 523.6
+    },
+    "weight": {
+      "total": 857977,
+      "requests": 64,
+      "mainDocument": 58127,
+      "byType": {
+        "total": {
+          "bytes": 856721,
+          "requests": 62
+        },
+        "script": {
+          "bytes": 347744,
+          "requests": 8
+        },
+        "font": {
+          "bytes": 272554,
+          "requests": 9
+        },
+        "document": {
+          "bytes": 113726,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 54511,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 50288,
+          "requests": 26
+        },
+        "other": {
+          "bytes": 17898,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 732640,
+          "requests": 54
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 6,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 651731,
+      "mainThreadMs": 325.2,
+      "top": [
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 237050,
+          "mainThreadMs": 118.9,
+          "byType": {
+            "script": 236950,
+            "other": 60,
+            "image": 40
+          },
+          "typedBytes": 237050
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 181346,
+          "mainThreadMs": 1.5,
+          "byType": {
+            "stylesheet": 11372,
+            "font": 169974
+          },
+          "typedBytes": 181346
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 107486,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "stylesheet": 4906,
+            "font": 102580
+          },
+          "typedBytes": 107486
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 39994,
+          "mainThreadMs": 152.2,
+          "byType": {
+            "script": 39994
+          },
+          "typedBytes": 39994
+        },
+        {
+          "entity": "jQuery CDN",
+          "bytes": 30988,
+          "mainThreadMs": 47.5,
+          "byType": {
+            "script": 30988
+          },
+          "typedBytes": 30988
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7924.4,
+      "byGroup": {
+        "other": 3417.8,
+        "scriptEvaluation": 2351,
+        "styleLayout": 1471.3,
+        "paintCompositeRender": 513.2,
+        "parseHTML": 63.6,
+        "garbageCollection": 59.9,
+        "scriptParseCompile": 47.4
+      },
+      "bootupMs": 2363.2,
+      "longTasks": 7,
+      "longestTaskMs": 251
+    },
+    "dom": {
+      "elements": 1724,
+      "depth": 18,
+      "maxChildren": 50
+    },
+    "waste": {
+      "unusedJsBytes": 116427,
+      "unusedCssBytes": 45661,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 785,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 43097.26055865921,
+      "poorlyCachedCount": 19
+    },
+    "accessibility": {
+      "failingCount": 7,
+      "applicableCount": 29,
+      "failingNodes": 141,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 111
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 9
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 9
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 3
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "accesskeys",
+          "title": "`[accesskey]` values are not unique",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 25
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4043.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T22:43:34.444Z",
+      "runtimeMs": 30868.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "5.15.4"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MADCDE4QVXK5DFQD2T4NE7JC"
+    },
+    "violations": 158,
+    "passes": 1333,
+    "incomplete": 102,
+    "violationRules": 8,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 111,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".small-label.tag-seo",
+            "snippet": "<span class=\"small-label tag-seo\">139</span>"
+          },
+          {
+            "selector": ".small-label.tag-design",
+            "snippet": "<span class=\"small-label tag-design\">40</span>"
+          },
+          {
+            "selector": ".uk-position-absolute.uk-margin-small-left.tag-seo",
+            "snippet": "<span class=\"my-label tag-seo uk-position-absolute uk-margin-small-left\">Newly Added</span>"
+          },
+          {
+            "selector": ".perspective-wrap > .bonus-wrap.bonus-wrap-visibility.uk-grid-margin:nth-child(5) > .bonus.animate-this.uk-card-hover > .uk-section-gray.uk-flex-wrap.uk-padding-small > .tag-design.uk-margin-small-top[href$=\"design\"]",
+            "snippet": "<a class=\"my-label uk-margin-small-right uk-margin-small-top tag-design\" href=\"/design\">design</a>"
+          },
+          {
+            "selector": ".uk-section-small:nth-child(2) > .uk-container > .uk-margin-medium-bottom.uk-width-1-1 > .uk-flex-bottom.uk-flex-between.uk-margin-bottom > .uk-button.uk-button-text.uk-button-text-primary",
+            "snippet": "<a class=\"uk-button uk-button-text uk-button-text-primary\" href=\"/tools\">See All Tools <i class=\"uk-margin-small-left fas fa-arrow-right\"></i></a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 25,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h1",
+            "snippet": "<h1 class=\"uk-heading-small\" data-pagefind-body=\"\">New, interesting, and useful tools for<br><span id=\"fade\" style=\"opacity: 1;\"><span class=\"teal-text\">creatives</span></span></h1>"
+          },
+          {
+            "selector": ".uk-position-z-index.relative > .uk-margin-small-bottom.uk-h5",
+            "snippet": "<p class=\"uk-h5 uk-margin-small-bottom\">"
+          },
+          {
+            "selector": ".uk-position-z-index.relative > form > .uk-border-rounded.uk-flex-row.uk-flex > .uk-input.emailCaptureInput[type=\"email\"]",
+            "snippet": "<input class=\"uk-input emailCaptureInput\" type=\"email\" autocapitalize=\"off\" autocorrect=\"off\" name=\"MERGE0\" id=\"MERGE0\" size=\"25\" value=\"\" placeholder=\"breakfast@tiffanys.com\">"
+          },
+          {
+            "selector": ".uk-grid-collapse",
+            "snippet": "<div class=\"uk-child-width-1-1 uk-child-width-1-2@m uk-grid-collapse uk-grid-match uk-grid uk-grid-stack\" uk-grid=\"\">"
+          },
+          {
+            "selector": ".perspective-wrap > .bonus-wrap.bonus-wrap-visibility.uk-first-column:nth-child(1)",
+            "snippet": "<div class=\"bonus-wrap bonus-wrap-visibility uk-first-column\" style=\"transform: translateY(0px);\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 9,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".uk-navbar-toggle",
+            "snippet": "<a class=\"uk-navbar-toggle uk-hidden@m uk-icon uk-navbar-toggle-icon\" uk-navbar-toggle-icon=\"\" href=\"#modal-mobile-nav\" uk-toggle=\"\" aria-expanded=\"true\">"
+          },
+          {
+            "selector": "a[data-splitbee-event-type=\"NachoNacho Ad Click\"][data-splitbee-event=\"Outbound Click\"][rel=\"nofollow\"]",
+            "snippet": "<a href=\"http://nachonacho.com/?gr_pk=NmNv\" target=\"_blank\" rel=\"nofollow\" data-splitbee-event=\"Outbound Click\" data-splitbee-event-type=\"NachoNacho Ad Click\">"
+          },
+          {
+            "selector": "a[data-splitbee-event-type=\"Adalo Click\"][data-splitbee-event=\"Outbound Click\"][rel=\"nofollow\"]",
+            "snippet": "<a href=\"https://www.adalo.com/?via=saas-surf\" target=\"_blank\" rel=\"nofollow\" data-splitbee-event=\"Outbound Click\" data-splitbee-event-type=\"Adalo Click\">"
+          },
+          {
+            "selector": ".uk-slidenav-previous",
+            "snippet": "<a class=\"primary-text width-12 uk-icon uk-slidenav-previous uk-slidenav uk-invisible\" href=\"#\" uk-slidenav-previous=\"\" uk-slider-item=\"previous\">"
+          },
+          {
+            "selector": ".uk-slidenav-next",
+            "snippet": "<a class=\"primary-text width-12 uk-icon uk-slidenav-next uk-slidenav\" href=\"#\" uk-slidenav-next=\"\" uk-slider-item=\"next\">"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p:nth-child(2) > a[href$=\"tools\"]",
+            "snippet": "<a href=\"/tools\">best SaaS resources &amp; products</a>"
+          },
+          {
+            "selector": "p:nth-child(2) > a[href$=\"freebies\"]",
+            "snippet": "<a href=\"/freebies\">free design resources</a>"
+          },
+          {
+            "selector": "p:nth-child(2) > a[href$=\"lifetime\"]",
+            "snippet": "<a href=\"/lifetime\">lifetime deals</a>"
+          },
+          {
+            "selector": "a[data-splitbee-event-type=\"Pallet Click - Index Content\"]",
+            "snippet": "<a target=\"_blank\" href=\"https://saassurf.pallet.com/jobs\" data-splitbee-event=\"Job Board Click\" data-splitbee-event-type=\"Pallet Click - Index Content\">jobs</a>"
+          },
+          {
+            "selector": "p:nth-child(5) > a[href$=\"freebies\"]",
+            "snippet": "<a href=\"/freebies\">Freebies by SaaS Surf</a>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".uk-active > div > .uk-card-body.uk-card-small.\\?\\> > .uk-width-1-1 > h4",
+            "snippet": "<h4 class=\"uk-margin-remove-bottom\"><a class=\"uk-link-reset\" href=\"/blog/eleventy-vs-wordpress-why-eleventy-is-better-for-most-websites/\">Why 11ty Beats WordPress for Most Websites</a></h4>"
+          },
+          {
+            "selector": ".uk-width-1-4\\@m.uk-first-column.uk-width-1-1:nth-child(1) > .css-sticky-tablet > div > h4",
+            "snippet": "<h4>Table of Contents</h4>"
+          },
+          {
+            "selector": ".uk-margin-medium-bottom > div > h4",
+            "snippet": "<h4>March Featured Tools</h4>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".popunder-close",
+            "snippet": "<button class=\"popunder-close uk-icon uk-close\" type=\"button\" uk-close=\"\">"
+          },
+          {
+            "selector": ".to-top",
+            "snippet": "<button class=\"to-top elevator-button\"><i class=\"fas fa-chevron-up\"></i></button>"
+          }
+        ]
+      },
+      {
+        "id": "accesskeys",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "accesskey attribute value should be unique",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/accesskeys?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".uk-section-small:nth-child(2) > .uk-container > .uk-margin-medium-bottom.uk-width-1-1 > .uk-margin-medium-top > .uk-grid-medium.uk-grid-stack[uk-grid=\"\"] > .uk-width-3-4\\@m.uk-first-column.uk-width-1-1 > .uk-margin-medium-top.uk-text-center > .load-more.secondary-btn[accesskey=\"m\"]",
+            "snippet": "<button class=\"load-more secondary-btn\" accesskey=\"m\">Show More</button>"
+          }
+        ]
+      },
+      {
+        "id": "avoid-inline-spacing",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Inline text spacing must be adjustable with custom stylesheets",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/avoid-inline-spacing?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".goog-rtopics",
+            "snippet": "<div class=\"goog-rtopics\" aria-label=\"These are topics rel...\" tabindex=\"0\" style=\"color-scheme: initia...\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a295ce45f81f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"4ec53e3cd7e045ec02fd3e83b1e489b2-ssl\""
+        }
+      },
+      {
+        "hash": "a295ce45f81f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"4ec53e3cd7e045ec02fd3e83b1e489b2-ssl\""
+        }
+      },
+      {
+        "hash": "a295ce45f81f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535993",
+          "etag": "W/\"4ec53e3cd7e045ec02fd3e83b1e489b2-ssl\""
+        }
+      },
+      {
+        "hash": "a295ce45f81f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "33",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535963",
+          "etag": "W/\"4ec53e3cd7e045ec02fd3e83b1e489b2-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
