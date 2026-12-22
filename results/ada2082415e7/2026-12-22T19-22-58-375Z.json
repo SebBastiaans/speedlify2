@@ -1,0 +1,432 @@
+{
+  "url": "https://fossgaming.codeberg.page/",
+  "name": "fossgaming.codeberg.page",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797967378375,
+  "date": "2026-12-22T19:22:58.375Z",
+  "runId": "2026-12-22T19-16-09-064Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 39662,
+  "error": null,
+  "variance": {
+    "min": 71,
+    "max": 96,
+    "spread": 25,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://fossgaming.codeberg.page/",
+    "finalUrl": "https://fossgaming.codeberg.page/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 96,
+      "accessibility": 87,
+      "best-practices": 88,
+      "seo": 91,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2245,
+      "lcp": 2245,
+      "si": 2245,
+      "tbt": 0,
+      "tti": 2245,
+      "cls": 0.02,
+      "ttfb": 722,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 118,
+      "networkRtt": 0.9,
+      "networkServerLatency": 121.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 119.8,
+      "elementRenderDelay": 412.8
+    },
+    "weight": {
+      "total": 1991328,
+      "requests": 52,
+      "mainDocument": 80083,
+      "byType": {
+        "total": {
+          "bytes": 1988763,
+          "requests": 45
+        },
+        "script": {
+          "bytes": 1076577,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 340197,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 225641,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 141783,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 105717,
+          "requests": 8
+        },
+        "image": {
+          "bytes": 97188,
+          "requests": 15
+        },
+        "other": {
+          "bytes": 1660,
+          "requests": 5
+        },
+        "third-party": {
+          "bytes": 1803911,
+          "requests": 27
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 8,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 1994236,
+      "mainThreadMs": 2,
+      "top": [
+        {
+          "entity": "masto.host",
+          "bytes": 1029052,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 1029052
+          },
+          "typedBytes": 1029052
+        },
+        {
+          "entity": "fosstodon.org",
+          "bytes": 620147,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 620147
+          },
+          "typedBytes": 620147
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 296993,
+          "mainThreadMs": 1.9,
+          "byType": {
+            "stylesheet": 18798,
+            "font": 278195
+          },
+          "typedBytes": 296993
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 28014,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 712,
+            "font": 27302
+          },
+          "typedBytes": 28014
+        },
+        {
+          "entity": "c.im",
+          "bytes": 20030,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 20030
+          },
+          "typedBytes": 20030
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 907.8,
+      "byGroup": {
+        "other": 435.3,
+        "styleLayout": 294.6,
+        "paintCompositeRender": 99.6,
+        "parseHTML": 47.7,
+        "scriptEvaluation": 28.6,
+        "scriptParseCompile": 2
+      },
+      "bootupMs": 28.9,
+      "longTasks": 1,
+      "longestTaskMs": 61
+    },
+    "dom": {
+      "elements": 1054,
+      "depth": 12,
+      "maxChildren": 50
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 17881,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3055,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 106965,
+      "poorlyCachedCount": 18
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 23,
+      "failingNodes": 38,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 20
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 16
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 44
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2533,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T19:23:23.531Z",
+      "runtimeMs": 9112.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "6.7.2"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "git-pages",
+      "detailIcon": "Forgejo",
+      "source": "server"
+    },
+    "headers": {
+      "server": "git-pages (git-pages), pages-server",
+      "via": "1.1 Caddy"
+    },
+    "violations": 25,
+    "passes": 1820,
+    "incomplete": 8,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 20,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".selected",
+            "snippet": "<a href=\"/\" class=\"selected\" aria-current=\"page\">Latest</a>"
+          },
+          {
+            "selector": ".social-media.mastodon.news-entry:nth-child(3) > .blog-entry-header > .right-section > .update-content > p:nth-child(1) > a[target=\"_blank\"][rel=\"nofollow noopener\"][translate=\"no\"] > .invisible:nth-child(1)",
+            "snippet": "<span class=\"invisible\">https://</span>"
+          },
+          {
+            "selector": ".social-media.mastodon.news-entry:nth-child(3) > .blog-entry-header > .right-section > .update-content > p:nth-child(1) > a[target=\"_blank\"][rel=\"nofollow noopener\"][translate=\"no\"] > .ellipsis",
+            "snippet": "<span class=\"ellipsis\">itch.io/s/245126/winter-sale-2</span>"
+          },
+          {
+            "selector": ".social-media.mastodon.news-entry:nth-child(3) > .blog-entry-header > .right-section > .update-content > p:nth-child(1) > a[target=\"_blank\"][rel=\"nofollow noopener\"][translate=\"no\"] > .invisible:nth-child(3)",
+            "snippet": "<span class=\"invisible\">026</span>"
+          },
+          {
+            "selector": "a[href$=\"Linux\"] > span",
+            "snippet": "<span>Linux</span>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-links > li:nth-child(2) > a",
+            "snippet": "<a href=\"https://fosstodon.org/@fossgaming\"> <i class=\"fab fa-mastodon social-icon mastodon\"></i> </a>"
+          },
+          {
+            "selector": "a[href$=\"follow.rss\"]",
+            "snippet": "<a href=\"/follow.rss\"> <i class=\"fa-solid fa-rss social-icon rss\"></i> </a>"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(17) > .blog-entry-header > .right-section > .video-embed.media-content > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=Q9ijuQPBaD8\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">B…"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(17) > .blog-entry-header > .right-section > .video-embed.media-content > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(17) > .blog-entry-header > .right-section > .video-embed.media-content > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7a6bf8bdd047",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"23568221ecb9f05463390fc35d677f274fb52741\"",
+          "last-modified": "Tue, 22 Dec 2026 12:49:03 GMT"
+        }
+      },
+      {
+        "hash": "7a6bf8bdd047",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"23568221ecb9f05463390fc35d677f274fb52741\"",
+          "last-modified": "Tue, 22 Dec 2026 12:49:03 GMT"
+        }
+      },
+      {
+        "hash": "7a6bf8bdd047",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"23568221ecb9f05463390fc35d677f274fb52741\"",
+          "last-modified": "Tue, 22 Dec 2026 12:49:03 GMT"
+        }
+      },
+      {
+        "hash": "7a6bf8bdd047",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"23568221ecb9f05463390fc35d677f274fb52741\"",
+          "last-modified": "Tue, 22 Dec 2026 12:49:03 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
