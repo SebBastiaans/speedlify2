@@ -1,0 +1,340 @@
+{
+  "url": "https://www.meta.com/",
+  "name": "Meta",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1797912227867,
+  "date": "2026-12-22T04:03:47.867Z",
+  "runId": "2026-12-22T03-54-22-793Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 181184,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 27,
+    "max": 29,
+    "spread": 2,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.meta.com/",
+    "finalUrl": "https://www.meta.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 27,
+      "accessibility": 100,
+      "best-practices": 50,
+      "seo": 92,
+      "agentic-browsing": 86
+    },
+    "timings": {
+      "fcp": 4857,
+      "lcp": 5950,
+      "si": 7869,
+      "tbt": 2060,
+      "tti": 22117,
+      "cls": 0.168,
+      "ttfb": 568,
+      "maxPotentialFid": 463,
+      "serverResponseTime": 278,
+      "networkRtt": 50.1,
+      "networkServerLatency": 118.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 376.2,
+      "resourceLoadDelay": 20.5,
+      "resourceLoadDuration": 223.3,
+      "elementRenderDelay": 316.7
+    },
+    "weight": {
+      "total": 7109776,
+      "requests": 171,
+      "mainDocument": 155364,
+      "byType": {
+        "total": {
+          "bytes": 7109776,
+          "requests": 159
+        },
+        "script": {
+          "bytes": 2903109,
+          "requests": 72
+        },
+        "media": {
+          "bytes": 2538561,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 757947,
+          "requests": 22
+        },
+        "stylesheet": {
+          "bytes": 446947,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 213013,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 189290,
+          "requests": 9
+        },
+        "other": {
+          "bytes": 60909,
+          "requests": 48
+        },
+        "third-party": {
+          "bytes": 6892556,
+          "requests": 123
+        }
+      },
+      "scripts": 84,
+      "stylesheets": 5,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 6369375,
+      "mainThreadMs": 1696,
+      "top": [
+        {
+          "entity": "Facebook",
+          "bytes": 6369110,
+          "mainThreadMs": 1696,
+          "byType": {
+            "script": 2413938,
+            "stylesheet": 443060,
+            "media": 2538561,
+            "font": 213013,
+            "image": 757758,
+            "other": 2780
+          },
+          "typedBytes": 6369110
+        },
+        {
+          "entity": "conversionsapigateway.com",
+          "bytes": 265,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 265
+          },
+          "typedBytes": 265
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 11603.1,
+      "byGroup": {
+        "scriptEvaluation": 6738.9,
+        "other": 3078.7,
+        "scriptParseCompile": 792.2,
+        "styleLayout": 475.6,
+        "garbageCollection": 278.6,
+        "parseHTML": 164.2,
+        "paintCompositeRender": 74.9
+      },
+      "bootupMs": 7022.3,
+      "longTasks": 20,
+      "longestTaskMs": 910
+    },
+    "dom": {
+      "elements": 1614,
+      "depth": 34,
+      "maxChildren": 115
+    },
+    "waste": {
+      "unusedJsBytes": 1215595,
+      "unusedCssBytes": 424221,
+      "legacyJsBytes": 35002,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 3117,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 3597351.9250000003,
+      "poorlyCachedCount": 22
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 32,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 5
+        },
+        {
+          "id": "charset",
+          "title": "Charset declaration is missing or occurs too late in the HTML",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 9
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 4,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 74
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2541.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T04:03:49.126Z",
+      "runtimeMs": 33777.9
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 654.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1705.1,
+    "elementRenderDelay": 2836.5
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 3,
+    "passes": 2053,
+    "incomplete": 108,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".xawggmj[aria-label=\"Shop our holiday offers\"][href$=\"shop-all/\"]",
+            "snippet": "<a data-logging-label=\"holiday_26_lms_xmas_...\" aria-label=\"Shop our holiday off...\" class=\"x1i10hfl x1qjc9v5 xj...\" href=\"/ai-glasses/shop-all...\" role=\"link\" tabindex=\"0\" target=\"_self\">"
+          },
+          {
+            "selector": ".x10muauk.x1yvbtxp.x1dshhg4 > .xm5vtmc.x1k03ns3.xrm2kyc > p:nth-child(1) > .x1uhb9sk.x1bvjpef[href$=\"parent-info/\"]",
+            "snippet": "<a aria-label=\"Click to learn more ...\" class=\"x1i10hfl x1qjc9v5 xj...\" href=\"/quest/parent-info/\" role=\"link\" tabindex=\"0\" target=\"_self\" data-qm-allow=\"public-product\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport-large",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Users should be able to zoom and scale the text up to 500%",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=2,shrink-to-fit=no\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "aedbf30011f8",
+        "nonce": "936c63bd496c",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ed947af81749",
+        "nonce": "d10b94e233d7",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "a9cd3b2d755a",
+        "nonce": "e58bcf06f176",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "0bceefaafd7b",
+        "nonce": "bda47d102054",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

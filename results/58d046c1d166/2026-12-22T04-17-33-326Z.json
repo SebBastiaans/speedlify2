@@ -1,0 +1,278 @@
+{
+  "url": "https://www.npmjs.com/",
+  "name": "npm",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797913053326,
+  "date": "2026-12-22T04:17:33.326Z",
+  "runId": "2026-12-22T03-54-22-793Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 52310,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 69,
+    "max": 76,
+    "spread": 7,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.npmjs.com/",
+    "finalUrl": "https://www.npmjs.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2617,
+      "lcp": 7564,
+      "si": 2617,
+      "tbt": 200,
+      "tti": 7928,
+      "cls": 0,
+      "ttfb": 622,
+      "maxPotentialFid": 216,
+      "serverResponseTime": 21,
+      "networkRtt": 2.5,
+      "networkServerLatency": 21.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 23.1,
+      "resourceLoadDelay": 78,
+      "resourceLoadDuration": 37.5,
+      "elementRenderDelay": 48
+    },
+    "weight": {
+      "total": 1232353,
+      "requests": 21,
+      "mainDocument": 11297,
+      "byType": {
+        "total": {
+          "bytes": 1232353,
+          "requests": 21
+        },
+        "script": {
+          "bytes": 577655,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 485009,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 83488,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 74043,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 11297,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 861,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 86969,
+          "requests": 12
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 5,
+      "fonts": 8
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 86969,
+      "mainThreadMs": 0.5,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 86969,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "stylesheet": 3481,
+            "font": 83488
+          },
+          "typedBytes": 86969
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5044.8,
+      "byGroup": {
+        "scriptEvaluation": 4162.1,
+        "other": 298.1,
+        "garbageCollection": 205.5,
+        "scriptParseCompile": 192,
+        "styleLayout": 131.5,
+        "parseHTML": 41.5,
+        "paintCompositeRender": 14.3
+      },
+      "bootupMs": 4343.8,
+      "longTasks": 4,
+      "longestTaskMs": 216
+    },
+    "dom": {
+      "elements": 136,
+      "depth": 17,
+      "maxChildren": 5
+    },
+    "waste": {
+      "unusedJsBytes": 322378,
+      "unusedCssBytes": 54880,
+      "legacyJsBytes": 19163,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 16221,
+      "renderBlockingMs": 1846,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 139001.4868715084,
+      "poorlyCachedCount": 6
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 28,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 12
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2487,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T04:17:47.643Z",
+      "runtimeMs": 12489.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127,
+    "resourceLoadDelay": 2147.6,
+    "resourceLoadDuration": 4415.9,
+    "elementRenderDelay": 30.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6dc52827aeda7d8-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 349,
+    "incomplete": 10,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "dc88b36c2e4d",
+        "nonce": "214fdfdca9c9",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8818ba903e24",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1965",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 22 Dec 2026 03:45:03 GMT"
+        }
+      },
+      {
+        "hash": "8818ba903e24",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1978",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 22 Dec 2026 03:45:03 GMT"
+        }
+      },
+      {
+        "hash": "8818ba903e24",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2001",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 22 Dec 2026 03:45:03 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
