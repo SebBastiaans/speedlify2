@@ -1,0 +1,444 @@
+{
+  "url": "https://www.netflix.com/",
+  "name": "Netflix",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1797913082655,
+  "date": "2026-12-22T04:18:02.655Z",
+  "runId": "2026-12-22T03-54-21-898Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 213518,
+  "error": null,
+  "variance": {
+    "min": 42,
+    "max": 53,
+    "spread": 11,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.netflix.com/",
+    "finalUrl": "https://www.netflix.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 51,
+      "accessibility": 87,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 25
+    },
+    "timings": {
+      "fcp": 2112,
+      "lcp": 4528,
+      "si": 5683,
+      "tbt": 1466,
+      "tti": 24240,
+      "cls": 0.001,
+      "ttfb": 610,
+      "maxPotentialFid": 563,
+      "serverResponseTime": 315,
+      "networkRtt": 0.9,
+      "networkServerLatency": 133.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 317.2,
+      "resourceLoadDelay": 50.4,
+      "resourceLoadDuration": 9.1,
+      "elementRenderDelay": 115.8
+    },
+    "weight": {
+      "total": 3684899,
+      "requests": 117,
+      "mainDocument": 111907,
+      "byType": {
+        "total": {
+          "bytes": 3684899,
+          "requests": 117
+        },
+        "script": {
+          "bytes": 2169604,
+          "requests": 37
+        },
+        "font": {
+          "bytes": 715223,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 348798,
+          "requests": 21
+        },
+        "other": {
+          "bytes": 229017,
+          "requests": 41
+        },
+        "document": {
+          "bytes": 184974,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 37283,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3559503,
+          "requests": 104
+        }
+      },
+      "scripts": 37,
+      "stylesheets": 3,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 2742541,
+      "mainThreadMs": 845,
+      "top": [
+        {
+          "entity": "NetFlix",
+          "bytes": 1684071,
+          "mainThreadMs": 523.4,
+          "byType": {
+            "script": 1135572,
+            "other": 209188,
+            "stylesheet": 1775,
+            "image": 173990,
+            "font": 163546
+          },
+          "typedBytes": 1684071
+        },
+        {
+          "entity": "nflxso.net",
+          "bytes": 689400,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 172423,
+            "font": 516977
+          },
+          "typedBytes": 689400
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 367825,
+          "mainThreadMs": 319.7,
+          "byType": {
+            "other": 367825
+          },
+          "typedBytes": 367825
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 1089,
+          "mainThreadMs": 1.8,
+          "byType": {
+            "script": 1089
+          },
+          "typedBytes": 1089
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 156,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 156
+          },
+          "typedBytes": 156
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 6573.2,
+      "byGroup": {
+        "scriptEvaluation": 3659.9,
+        "other": 1140.1,
+        "scriptParseCompile": 860,
+        "styleLayout": 342.6,
+        "paintCompositeRender": 246,
+        "garbageCollection": 195.4,
+        "parseHTML": 129.3
+      },
+      "bootupMs": 4297.4,
+      "longTasks": 20,
+      "longestTaskMs": 563
+    },
+    "dom": {
+      "elements": 923,
+      "depth": 25,
+      "maxChildren": 33
+    },
+    "waste": {
+      "unusedJsBytes": 861355,
+      "unusedCssBytes": 26565,
+      "legacyJsBytes": 8911,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1504,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 842109.783746286,
+      "poorlyCachedCount": 36
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 24,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 12
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 38,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 43
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2547,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T04:18:34.019Z",
+      "runtimeMs": 16923.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 705.3,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 5745,
+    "elementRenderDelay": 34.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Envoy",
+      "detailIcon": "Envoyproxy",
+      "source": "server"
+    },
+    "headers": {
+      "server": "envoy",
+      "via": "2 i-0c65e04c75bc765e9 (us-east-1), 1.1 c000.was001.ix.nflxvideo.net (FTL-L4-M8yN)"
+    },
+    "violations": 18,
+    "passes": 1076,
+    "incomplete": 38,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 13,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".default-ltr-iqcdef-cache-slza4h > div:nth-child(1)",
+            "snippet": "<div><h1 data-uia=\"nmhp-hero-headline\" data-headline-variant=\"control\" class=\"hcw-ltr-iqcdef-cache-1ttrzps e8zmz550\">Unlimited movies, TV shows, and more</h1><p class=\"hcw-ltr-iqcdef-cache-1tss235 e8…"
+          },
+          {
+            "selector": ".default-ltr-iqcdef-cache-bz4hbi > .hcw-ltr-iqcdef-cache-o52mr9[data-layout=\"wrapper\"] > .e1rk860t0.hcw-ltr-iqcdef-cache-1tdwc78[data-layout=\"container\"] > .elwvmhr0.hcw-ltr-iqcdef-cache-3wtymp[data-layout=\"item\"]:nth-child(1)",
+            "snippet": "<div style=\"--hcw--layout-shared...\" data-layout=\"item\" class=\"elwvmhr0 hcw-ltr-iqc...\">"
+          },
+          {
+            "selector": "div[data-uia=\"nmhp-top-10\"] > div:nth-child(1)",
+            "snippet": "<div><h2 class=\"hcw-ltr-iqcdef-cache-1vv2fce e8zmz550\">Trending Now</h2></div>"
+          },
+          {
+            "selector": "#nmhp-full-value-props > .elwvmhr0.hcw-ltr-iqcdef-cache-3wtymp[data-layout=\"item\"]",
+            "snippet": "<div style=\"--hcw--layout-shared--padding:0px;--hcw--layout-shared--width:calc(100% - 0px)\" data-layout=\"item\" class=\"elwvmhr0 hcw-ltr-iqcdef-cache-3wtymp e1kkan1f0\"><h2 class=\"hcw-ltr-iqcdef-cache-1…"
+          },
+          {
+            "selector": ".elwvmhr0.hcw-ltr-iqcdef-cache-3wtymp[data-layout=\"item\"]:nth-child(1) > .default-ltr-iqcdef-cache-19slw8k.e1g1vhz91[dir=\"ltr\"] > div > .hcw-ltr-iqcdef-cache-o52mr9[data-layout=\"wrapper\"] > .e1rk860t0.hcw-ltr-iqcdef-cache-1tdwc78[data-layout=\"container\"] > .elwvmhr0.hcw-ltr-iqcdef-cache-3wtymp[data-layout=\"item\"]:nth-child(1)",
+            "snippet": "<div style=\"--hcw--layout-shared--padding:0px;--hcw--layout-shared--width:calc(100% - 0px)\" data-layout=\"item\" class=\"elwvmhr0 hcw-ltr-iqcdef-cache-3wtymp e1kkan1f0\"><h3 class=\"hcw-ltr-iqcdef-cache-m…"
+          }
+        ]
+      },
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA hidden element must not be focusable or contain focusable elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".default-ltr-iqcdef-cache-17hs6dg",
+            "snippet": "<div aria-hidden=\"true\" class=\"default-ltr-iqcdef-cache-17hs6dg egpstn40 nav-animation-enter-done\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".default-ltr-iqcdef-cache-1josprq > .default-ltr-iqcdef-cache-noi56b.e5e63l02 > form > .default-ltr-iqcdef-cache-18zqjlh.e5e63l01",
+            "snippet": "<h3 class=\"default-ltr-iqcdef-cache-18zqjlh e5e63l01\">Ready to watch? Enter your email to create or restart your membership.</h3>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" class=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".default-ltr-iqcdef-cache-1josprq > .default-ltr-iqcdef-cache-noi56b.e5e63l02 > form",
+            "snippet": "<form aria-label=\"Sign up or restart your membership with Netflix.\" method=\"post\" data-uia=\"email-form\" class=\"hcw-ltr-iqcdef-cache-12vu0mq e1ejc77y0\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d3d2e9ac129e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "28395021083f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "987172d2e0f9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ab198336db45",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "0b16d6610e62",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
