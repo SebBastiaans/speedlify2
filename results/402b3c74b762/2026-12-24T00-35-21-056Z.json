@@ -1,0 +1,495 @@
+{
+  "url": "https://www.amd.com/",
+  "name": "AMD",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798072521056,
+  "date": "2026-12-24T00:35:21.056Z",
+  "runId": "2026-12-24T00-17-40-822Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 100475,
+  "error": null,
+  "variance": {
+    "min": 49,
+    "max": 58,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.amd.com/",
+    "finalUrl": "https://www.amd.com/en.html",
+    "redirect": {
+      "from": "https://www.amd.com/",
+      "to": "https://www.amd.com/en.html",
+      "chain": [
+        {
+          "url": "https://www.amd.com/",
+          "status": 301
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 53,
+      "accessibility": 87,
+      "best-practices": 96,
+      "seo": 85,
+      "agentic-browsing": 25
+    },
+    "timings": {
+      "fcp": 1587,
+      "lcp": 12018,
+      "si": 7007,
+      "tbt": 569,
+      "tti": 19054,
+      "cls": 0,
+      "ttfb": 704,
+      "maxPotentialFid": 289,
+      "serverResponseTime": 104,
+      "networkRtt": 54.9,
+      "networkServerLatency": 109.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 300.3,
+      "resourceLoadDelay": 254.7,
+      "resourceLoadDuration": 173.8,
+      "elementRenderDelay": 66.2
+    },
+    "weight": {
+      "total": 3494187,
+      "requests": 157,
+      "mainDocument": 31559,
+      "byType": {
+        "total": {
+          "bytes": 3493523,
+          "requests": 152
+        },
+        "script": {
+          "bytes": 1403075,
+          "requests": 71
+        },
+        "image": {
+          "bytes": 885889,
+          "requests": 39
+        },
+        "font": {
+          "bytes": 858587,
+          "requests": 9
+        },
+        "other": {
+          "bytes": 202634,
+          "requests": 26
+        },
+        "stylesheet": {
+          "bytes": 111779,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 31559,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 629012,
+          "requests": 33
+        }
+      },
+      "scripts": 74,
+      "stylesheets": 6,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 629012,
+      "mainThreadMs": 178.8,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 371526,
+          "mainThreadMs": 114.6,
+          "byType": {
+            "script": 371526
+          },
+          "typedBytes": 371526
+        },
+        {
+          "entity": "userway.org",
+          "bytes": 133050,
+          "mainThreadMs": 19.7,
+          "byType": {
+            "script": 122069,
+            "stylesheet": 4734,
+            "other": 2417,
+            "image": 3830
+          },
+          "typedBytes": 133050
+        },
+        {
+          "entity": "mPulse",
+          "bytes": 59109,
+          "mainThreadMs": 11.7,
+          "byType": {
+            "script": 58895,
+            "other": 214
+          },
+          "typedBytes": 59109
+        },
+        {
+          "entity": "mida.so",
+          "bytes": 46668,
+          "mainThreadMs": 26.7,
+          "byType": {
+            "script": 41000,
+            "other": 5668
+          },
+          "typedBytes": 46668
+        },
+        {
+          "entity": "JSPM",
+          "bytes": 12963,
+          "mainThreadMs": 5.8,
+          "byType": {
+            "script": 12963
+          },
+          "typedBytes": 12963
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 6402,
+      "byGroup": {
+        "scriptEvaluation": 3722.8,
+        "other": 1452.6,
+        "styleLayout": 562.8,
+        "paintCompositeRender": 223.8,
+        "scriptParseCompile": 192.3,
+        "garbageCollection": 158.5,
+        "parseHTML": 89.4
+      },
+      "bootupMs": 3625.1,
+      "longTasks": 16,
+      "longestTaskMs": 289
+    },
+    "dom": {
+      "elements": 2814,
+      "depth": 40,
+      "maxChildren": 63
+    },
+    "waste": {
+      "unusedJsBytes": 380607,
+      "unusedCssBytes": 116724,
+      "legacyJsBytes": 19950,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 6023,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 612,
+      "renderBlockingCount": 6,
+      "poorlyCachedBytes": 966261.0136634398,
+      "poorlyCachedCount": 83
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 30,
+      "failingNodes": 30,
+      "failing": [
+        {
+          "id": "aria-required-parent",
+          "title": "`[role]`s are not contained by their required parent element",
+          "weight": 10,
+          "nodes": 13
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "title": "`[aria-*]` attributes do not have valid values",
+          "weight": 10,
+          "nodes": 8
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 8
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 40
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 16,
+      "redirectMs": 911.2,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 124
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3981.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T00:35:22.223Z",
+      "runtimeMs": 16323.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1258.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 2946.9,
+    "elementRenderDelay": 532.7
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.5.45"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": 27,
+    "passes": 2506,
+    "incomplete": 17,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "nodes": 13,
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#carousel-77df094cd0-item-ca81b7ecee-tab",
+            "snippet": "<button id=\"carousel-77df094cd0-item-ca81b7ecee-tab\" class=\"carousel-indicator opacity-75\" data-glide-dir=\"=0\" role=\"tab\" aria-controls=\"carousel-77df094cd0-item-ca81b7ecee-tabpanel\" aria-label=\"Slid…"
+          },
+          {
+            "selector": "#carousel-77df094cd0-item-751c706de8-tab",
+            "snippet": "<button id=\"carousel-77df094cd0-item-751c706de8-tab\" class=\"carousel-indicator opacity-75\" data-glide-dir=\"=1\" role=\"tab\" aria-controls=\"carousel-77df094cd0-item-751c706de8-tabpanel\" aria-label=\"Slid…"
+          },
+          {
+            "selector": "#carousel-77df094cd0-item-c628bc0d6f-tab",
+            "snippet": "<button id=\"carousel-77df094cd0-item-c628bc0d6f-tab\" class=\"carousel-indicator opacity-75\" data-glide-dir=\"=2\" role=\"tab\" aria-controls=\"carousel-77df094cd0-item-c628bc0d6f-tabpanel\" aria-label=\"Slid…"
+          },
+          {
+            "selector": "#carousel-77df094cd0-item-43aac675f7-tab",
+            "snippet": "<button id=\"carousel-77df094cd0-item-43aac675f7-tab\" class=\"carousel-indicator opacity-75\" data-glide-dir=\"=3\" role=\"tab\" aria-controls=\"carousel-77df094cd0-item-43aac675f7-tabpanel\" aria-label=\"Slid…"
+          },
+          {
+            "selector": "#carousel-77df094cd0-item-e859a76de4-tab",
+            "snippet": "<button id=\"carousel-77df094cd0-item-e859a76de4-tab\" class=\"carousel-indicator opacity-75\" data-glide-dir=\"=4\" role=\"tab\" aria-controls=\"carousel-77df094cd0-item-e859a76de4-tabpanel\" aria-label=\"Slid…"
+          }
+        ]
+      },
+      {
+        "id": "aria-valid-attr-value",
+        "impact": "critical",
+        "nodes": 8,
+        "help": "ARIA attributes must conform to valid values",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cmp-carousel__item.glide-bullets[data-glide-el=\"controls[nav]\"] > .glide__bullet--active[data-glide-dir=\"=0\"][aria-label=\"Slide 1\"]",
+            "snippet": "<button id=\"-tab\" class=\"carousel-indicator opacity-75 glide__bullet--active\" data-glide-dir=\"=0\" role=\"tab\" aria-controls=\"-tabpanel\" aria-label=\"Slide 1\"></button>"
+          },
+          {
+            "selector": "button[data-glide-dir=\"=1\"][aria-label=\"Slide 2\"][aria-controls=\"-tabpanel\"]",
+            "snippet": "<button id=\"-tab\" class=\"carousel-indicator opacity-75\" data-glide-dir=\"=1\" role=\"tab\" aria-controls=\"-tabpanel\" aria-label=\"Slide 2\"></button>"
+          },
+          {
+            "selector": "button[data-glide-dir=\"=2\"][aria-label=\"Slide 3\"][aria-controls=\"-tabpanel\"]",
+            "snippet": "<button id=\"-tab\" class=\"carousel-indicator opacity-75\" data-glide-dir=\"=2\" role=\"tab\" aria-controls=\"-tabpanel\" aria-label=\"Slide 3\"></button>"
+          },
+          {
+            "selector": "button[data-glide-dir=\"=3\"][aria-label=\"Slide 4\"][aria-controls=\"-tabpanel\"]",
+            "snippet": "<button id=\"-tab\" class=\"carousel-indicator opacity-75\" data-glide-dir=\"=3\" role=\"tab\" aria-controls=\"-tabpanel\" aria-label=\"Slide 4\"></button>"
+          },
+          {
+            "selector": "button[data-glide-dir=\"=4\"][aria-label=\"Slide 5\"][aria-controls=\"-tabpanel\"]",
+            "snippet": "<button id=\"-tab\" class=\"carousel-indicator opacity-75\" data-glide-dir=\"=4\" role=\"tab\" aria-controls=\"-tabpanel\" aria-label=\"Slide 5\"></button>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#skipToMain",
+            "snippet": "<a href=\"#\" id=\"skipToMain\">Skip to main content</a>"
+          },
+          {
+            "selector": "#container-1f1ab115c3 > .cmp-container__content > .aem-Grid.aem-Grid--12.aem-Grid--default--12 > .text.aem-GridColumn.aem-GridColumn--default--12",
+            "snippet": "<div class=\"text aem-GridColumn aem-GridColumn--default--12\"> <div id=\"text-5470e3c3f3\" class=\"cmp-text\"> <div class=\"visually-hidden\"><a href=\"/en/site-notifications/accessibility-statement.html\">AM…"
+          },
+          {
+            "selector": "#onetrust-banner-sdk",
+            "snippet": "<div id=\"onetrust-banner-sdk\" class=\"otFlat bottom vertical-align-content ot-buttons-fw\" tabindex=\"0\" aria-label=\"Cookie Notice\" style=\"bottom: 0px;\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#langDropdown",
+            "snippet": "<a class=\" dropdown-toggle\" href=\"#\" id=\"langDropdown\" data-tracking-information=\"languageDropdown\" role=\"button\" data-bs-toggle=\"dropdown\" data-bs-auto-close=\"outside\" aria-expanded=\"false\" aria-lab…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-banner",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one banner landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#header-909787930b",
+            "snippet": "<header class=\"common-header\" id=\"header-909787930b\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#header-909787930b",
+            "snippet": "<header class=\"common-header\" id=\"header-909787930b\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0c758a25baaf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 23 Dec 2026 16:28:17 GMT"
+        }
+      },
+      {
+        "hash": "bafa51659bf1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 23 Dec 2026 16:28:17 GMT"
+        }
+      },
+      {
+        "hash": "f7acad6eee71",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 23 Dec 2026 16:28:17 GMT"
+        }
+      },
+      {
+        "hash": "c4d8c7c430ed",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 23 Dec 2026 16:28:17 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
