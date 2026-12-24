@@ -1,0 +1,352 @@
+{
+  "url": "https://justin.poehnelt.com/",
+  "name": "justin.poehnelt.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798127111845,
+  "date": "2026-12-24T15:45:11.845Z",
+  "runId": "2026-12-24T15-41-08-109Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 35801,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 62,
+    "max": 77,
+    "spread": 15,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://justin.poehnelt.com/",
+    "finalUrl": "https://justin.poehnelt.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 62,
+      "accessibility": 97,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 6314,
+      "lcp": 6314,
+      "si": 6314,
+      "tbt": 0,
+      "tti": 6314,
+      "cls": 0,
+      "ttfb": 652,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 112,
+      "networkRtt": 24.6,
+      "networkServerLatency": 51.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 205,
+      "elementRenderDelay": 402.9
+    },
+    "weight": {
+      "total": 1604328,
+      "requests": 34,
+      "mainDocument": 52407,
+      "byType": {
+        "total": {
+          "bytes": 1604328,
+          "requests": 34
+        },
+        "script": {
+          "bytes": 1340019,
+          "requests": 15
+        },
+        "document": {
+          "bytes": 121559,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 81417,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 34700,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 18179,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 8454,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1373190,
+          "requests": 16
+        }
+      },
+      "scripts": 15,
+      "stylesheets": 5,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 185689,
+      "mainThreadMs": 75.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 184582,
+          "mainThreadMs": 75.1,
+          "byType": {
+            "script": 184582
+          },
+          "typedBytes": 184582
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 558,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 558
+          },
+          "typedBytes": 558
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 549,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 549
+          },
+          "typedBytes": 549
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2926.1,
+      "byGroup": {
+        "scriptEvaluation": 1591.6,
+        "other": 540.7,
+        "styleLayout": 394.6,
+        "garbageCollection": 185.7,
+        "parseHTML": 119.8,
+        "scriptParseCompile": 53.8,
+        "paintCompositeRender": 40.1
+      },
+      "bootupMs": 1636.4,
+      "longTasks": 8,
+      "longestTaskMs": 774
+    },
+    "dom": {
+      "elements": 3366,
+      "depth": 17,
+      "maxChildren": 432
+    },
+    "waste": {
+      "unusedJsBytes": 79164,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 2200.5,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 34,
+      "failingNodes": 13,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 13
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 61
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2289.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T15:45:13.105Z",
+      "runtimeMs": 9223.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "sveltekit",
+      "name": "SvelteKit",
+      "icon": "Svelte",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "sveltekit",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6f0bc1b6e85b1b0-DFW",
+      "server": "cloudflare"
+    },
+    "violations": 5,
+    "passes": 2834,
+    "incomplete": 45,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#workout-frequency > .heatmap-container > .calendar-section",
+            "snippet": "<figure class=\"calendar-section svelte-1rtg4ov\">"
+          },
+          {
+            "selector": "#commit-frequency > .heatmap-container > .calendar-section",
+            "snippet": "<figure class=\"calendar-section svelte-1rtg4ov\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=BLXKd0IUqM8\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f1746ebd03df",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f1746ebd03df",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f1746ebd03df",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
