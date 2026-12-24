@@ -1,0 +1,382 @@
+{
+  "url": "https://aws.amazon.com/amplify",
+  "name": "AWS Amplify",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798073681171,
+  "date": "2026-12-24T00:54:41.171Z",
+  "runId": "2026-12-24T00-17-48-384Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 128841,
+  "error": null,
+  "variance": {
+    "min": 28,
+    "max": 29,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://aws.amazon.com/amplify",
+    "finalUrl": "https://aws.amazon.com/amplify/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 28,
+      "accessibility": 95,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 4618,
+      "lcp": 32975,
+      "si": 18782,
+      "tbt": 2283,
+      "tti": 63374,
+      "cls": 0.007,
+      "ttfb": 694,
+      "maxPotentialFid": 582,
+      "serverResponseTime": 141,
+      "networkRtt": 3.4,
+      "networkServerLatency": 346.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 192.1,
+      "elementRenderDelay": 731.4
+    },
+    "weight": {
+      "total": 15241038,
+      "requests": 156,
+      "mainDocument": 59779,
+      "byType": {
+        "total": {
+          "bytes": 15239484,
+          "requests": 151
+        },
+        "script": {
+          "bytes": 7303704,
+          "requests": 56
+        },
+        "image": {
+          "bytes": 6287541,
+          "requests": 36
+        },
+        "other": {
+          "bytes": 878822,
+          "requests": 38
+        },
+        "stylesheet": {
+          "bytes": 377526,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 283704,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 59779,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 48408,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 15239484,
+          "requests": 151
+        }
+      },
+      "scripts": 57,
+      "stylesheets": 15,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 15178463,
+      "mainThreadMs": 785,
+      "top": [
+        {
+          "entity": "awsstatic.com",
+          "bytes": 13675539,
+          "mainThreadMs": 539.3,
+          "byType": {
+            "script": 5882968,
+            "stylesheet": 377526,
+            "image": 6285189,
+            "other": 846152,
+            "font": 283704
+          },
+          "typedBytes": 13675539
+        },
+        {
+          "entity": "aws.dev",
+          "bytes": 1498156,
+          "mainThreadMs": 245.7,
+          "byType": {
+            "script": 1420736,
+            "other": 29012,
+            "media": 48408
+          },
+          "typedBytes": 1498156
+        },
+        {
+          "entity": "Adobe Experience Cloud",
+          "bytes": 3685,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 1333,
+            "image": 2352
+          },
+          "typedBytes": 3685
+        },
+        {
+          "entity": "api.aws",
+          "bytes": 468,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 468
+          },
+          "typedBytes": 468
+        },
+        {
+          "entity": "Marketo",
+          "bytes": 318,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 318
+          },
+          "typedBytes": 318
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 8650.6,
+      "byGroup": {
+        "scriptEvaluation": 4380.9,
+        "other": 2478,
+        "styleLayout": 690.5,
+        "scriptParseCompile": 683.6,
+        "paintCompositeRender": 158.8,
+        "parseHTML": 150.1,
+        "garbageCollection": 108.8
+      },
+      "bootupMs": 4910.7,
+      "longTasks": 20,
+      "longestTaskMs": 582
+    },
+    "dom": {
+      "elements": 1954,
+      "depth": 34,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 2660505,
+      "unusedCssBytes": 549379,
+      "legacyJsBytes": 23731,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 753962,
+      "unminifiedCssBytes": 9227,
+      "renderBlockingMs": 6633,
+      "renderBlockingCount": 17,
+      "poorlyCachedBytes": 1574039.4541666668,
+      "poorlyCachedCount": 9
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 30,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 6
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 844.4,
+      "consoleErrors": 6,
+      "baselineLimitedFeatures": 58
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3127.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T00:55:22.145Z",
+      "runtimeMs": 19571.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1699.7,
+    "elementRenderDelay": 6531.7
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Server",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Server",
+      "via": "1.1 6bfb1833062fb090100ec2406acfab4c.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "QIzMhfoppnMesWoyYiJ-qY77LTNqNQrBsNzjNTi0Q9gWwmY5mrbFgg=="
+    },
+    "violations": 5,
+    "passes": 1305,
+    "incomplete": 9,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#aws-page-skip-to-main",
+            "snippet": "<a aria-label=\"Skip to main content link\" class=\"m-sr-only m-sr-only-focusable m-skip-el\" href=\"#aws-page-content-main\" id=\"aws-page-skip-to-main\">Skip to main content</a>"
+          },
+          {
+            "selector": "#floating-ui-bpl10 > div[data-rg-theme=\"indigo\"][data-rg-style-count=\"0\"][data-rg-mode=\"dark\"]",
+            "snippet": "<div data-rg-theme=\"indigo\" data-rg-mode=\"dark\" data-rg-style-count=\"0\">"
+          },
+          {
+            "selector": "#floating-ui-4ea916 > div[data-rg-theme=\"indigo\"][data-rg-style-count=\"0\"][data-rg-mode=\"dark\"]",
+            "snippet": "<div data-rg-theme=\"indigo\" data-rg-mode=\"dark\" data-rg-style-count=\"0\">"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#floating-ui-byip5",
+            "snippet": "<button data-testid=\"nav-switcher-trigger-mobile\" class=\"rggn_427b7d20\" data-rigel-analytics=\"{\"name\":\"NavSwitcher\",\"toggle\":\"open\"}\" tabindex=\"0\" data-rg-n=\"Popover\" aria-expanded=\"false\" aria-haspo…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".rghr_45aa7e54",
+            "snippet": "<button type=\"button\" class=\"rghr_45aa7e54 rghr_b5405438\" aria-label=\"Copy prompt\" data-testid=\"code-copy-button\" data-rigel-analytics=\"{\"name\":\"CodeCopyButton\",\"properties\":{\"variant\":\"primary\"}}\" t…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "4eb1f8d9af3f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Thu, 17 Dec 2026 03:43:18 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "f3d7c5ac7383",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Thu, 17 Dec 2026 03:43:18 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "67847c2b23fc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Thu, 17 Dec 2026 03:43:18 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "8824ebb2fe0e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Thu, 17 Dec 2026 03:43:18 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
