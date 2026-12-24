@@ -1,0 +1,356 @@
+{
+  "url": "https://crates.io/",
+  "name": "crates.io",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798073539828,
+  "date": "2026-12-24T00:52:19.828Z",
+  "runId": "2026-12-24T00-17-42-847Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43747,
+  "error": null,
+  "variance": {
+    "min": 95,
+    "max": 96,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://crates.io/",
+    "finalUrl": "https://crates.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 95,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 931,
+      "lcp": 2866,
+      "si": 931,
+      "tbt": 83,
+      "tti": 2866,
+      "cls": 0.004,
+      "ttfb": 631,
+      "maxPotentialFid": 122,
+      "serverResponseTime": 47,
+      "networkRtt": 0,
+      "networkServerLatency": 30.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 48.4,
+      "elementRenderDelay": 268.3
+    },
+    "weight": {
+      "total": 260463,
+      "requests": 74,
+      "mainDocument": 2564,
+      "byType": {
+        "total": {
+          "bytes": 255772,
+          "requests": 62
+        },
+        "font": {
+          "bytes": 99864,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 96929,
+          "requests": 41
+        },
+        "other": {
+          "bytes": 33379,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 20516,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 2564,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 2520,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 22482,
+          "requests": 2
+        }
+      },
+      "scripts": 41,
+      "stylesheets": 10,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 22482,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "rust-lang.org",
+          "bytes": 22482,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 22482
+          },
+          "typedBytes": 22482
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 852,
+      "byGroup": {
+        "other": 287.4,
+        "scriptEvaluation": 257.5,
+        "styleLayout": 159.7,
+        "paintCompositeRender": 78.4,
+        "parseHTML": 52.3,
+        "garbageCollection": 9.6,
+        "scriptParseCompile": 7.1
+      },
+      "bootupMs": 244.8,
+      "longTasks": 2,
+      "longestTaskMs": 122
+    },
+    "dom": {
+      "elements": 684,
+      "depth": 12,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 6,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 27,
+      "failingNodes": 164,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 104
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 60
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 24
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3383.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T00:52:35.805Z",
+      "runtimeMs": 6783.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "elementRenderDelay": 1769.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "sveltekit",
+      "name": "SvelteKit",
+      "icon": "Svelte",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "sveltekit",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Heroku",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Heroku",
+      "via": "1.1 heroku-router, 1.1 varnish",
+      "x-served-by": "cache-dfw-kdfw8210165-DFW"
+    },
+    "violations": 164,
+    "passes": 1462,
+    "incomplete": 2,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 104,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".all",
+            "snippet": "<a class=\"all svelte-1f1yxno\" href=\"https://blog.rust-lang.org/tags/crates-io/\">All posts on the Rust blog <span class=\"icon i-mdi:chevron-right svelte-1eqehiz\" aria-hidden=\"true\"></span><!----></a>"
+          },
+          {
+            "selector": "time[datetime=\"2026-12-18T00:00:00.000Z\"]",
+            "snippet": "<time class=\"svelte-1f1yxno\" datetime=\"2026-12-18T00:00:00.000Z\">Dec 18, 2026</time>"
+          },
+          {
+            "selector": "time[datetime=\"2026-09-17T00:00:00.000Z\"]",
+            "snippet": "<time class=\"svelte-1f1yxno\" datetime=\"2026-09-17T00:00:00.000Z\">Sep 17, 2026</time>"
+          },
+          {
+            "selector": "time[datetime=\"2026-08-20T00:00:00.000Z\"]",
+            "snippet": "<time class=\"svelte-1f1yxno\" datetime=\"2026-08-20T00:00:00.000Z\">Aug 20, 2026</time>"
+          },
+          {
+            "selector": "#c4-subtitle",
+            "snippet": "<div class=\"subtitle svelte-124xg1a\" id=\"c4-subtitle\">File storage for the RustGeek framework <span class=\"anchor svelte-11extwn\"></span> <!----><!----></div>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 60,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"rustgeek-storage\"]",
+            "snippet": "<a href=\"/crates/rustgeek-storage\" class=\"box svelte-124xg1a\" aria-labelledby=\"c4-title\" aria-describedby=\"c4-subtitle c4-trailing\">"
+          },
+          {
+            "selector": "a[href$=\"snitchy\"]",
+            "snippet": "<a href=\"/crates/snitchy\" class=\"box svelte-124xg1a\" aria-labelledby=\"c5-title\" aria-describedby=\"c5-subtitle c5-trailing\">"
+          },
+          {
+            "selector": "a[href$=\"anyherd\"]",
+            "snippet": "<a href=\"/crates/anyherd\" class=\"box svelte-124xg1a\" aria-labelledby=\"c6-title\" aria-describedby=\"c6-subtitle c6-trailing\">"
+          },
+          {
+            "selector": "a[href$=\"estate-data-kit\"]",
+            "snippet": "<a href=\"/crates/estate-data-kit\" class=\"box svelte-124xg1a\" aria-labelledby=\"c7-title\" aria-describedby=\"c7-subtitle c7-trailing\">"
+          },
+          {
+            "selector": "a[href$=\"estate-data-derive\"]",
+            "snippet": "<a href=\"/crates/estate-data-derive\" class=\"box svelte-124xg1a\" aria-labelledby=\"c8-title\" aria-describedby=\"c8-subtitle c8-trailing\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "472990e883aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "472990e883aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "472990e883aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "472990e883aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "472990e883aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
