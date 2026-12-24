@@ -1,0 +1,338 @@
+{
+  "url": "https://extensionworkshop.com/",
+  "name": "extensionworkshop.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798097329203,
+  "date": "2026-12-24T07:28:49.203Z",
+  "runId": "2026-12-24T07-23-55-595Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29456,
+  "error": null,
+  "variance": {
+    "min": 83,
+    "max": 92,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://extensionworkshop.com/",
+    "finalUrl": "https://extensionworkshop.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 89,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1275,
+      "lcp": 3592,
+      "si": 2039,
+      "tbt": 110,
+      "tti": 3759,
+      "cls": 0.002,
+      "ttfb": 825,
+      "maxPotentialFid": 121,
+      "serverResponseTime": 107,
+      "networkRtt": 0.2,
+      "networkServerLatency": 276.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 109.2,
+      "resourceLoadDelay": 161.4,
+      "resourceLoadDuration": 318.9,
+      "elementRenderDelay": 57.7
+    },
+    "weight": {
+      "total": 780418,
+      "requests": 41,
+      "mainDocument": 28280,
+      "byType": {
+        "total": {
+          "bytes": 780418,
+          "requests": 41
+        },
+        "script": {
+          "bytes": 267728,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 248403,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 184224,
+          "requests": 29
+        },
+        "stylesheet": {
+          "bytes": 38699,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 28280,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 13084,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 188188,
+          "requests": 4
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 1,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 188188,
+      "mainThreadMs": 58.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 169177,
+          "mainThreadMs": 55.1,
+          "byType": {
+            "script": 169177
+          },
+          "typedBytes": 169177
+        },
+        {
+          "entity": "YouTube",
+          "bytes": 10260,
+          "mainThreadMs": 3.2,
+          "byType": {
+            "script": 10260
+          },
+          "typedBytes": 10260
+        },
+        {
+          "entity": "Mozilla",
+          "bytes": 8751,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "other": 8751
+          },
+          "typedBytes": 8751
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1315.6,
+      "byGroup": {
+        "scriptEvaluation": 447.9,
+        "other": 418.4,
+        "styleLayout": 245.9,
+        "paintCompositeRender": 105.5,
+        "scriptParseCompile": 50.5,
+        "parseHTML": 47.5
+      },
+      "bootupMs": 482.2,
+      "longTasks": 4,
+      "longestTaskMs": 121
+    },
+    "dom": {
+      "elements": 1461,
+      "depth": 16,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 107781,
+      "unusedCssBytes": 34014,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 80933.41666666666,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 33,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 4
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 10
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2465.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T07:28:59.742Z",
+      "runtimeMs": 8980.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "OpenResty",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "openresty",
+      "via": "1.1 google"
+    },
+    "violations": 5,
+    "passes": 854,
+    "incomplete": 39,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 4,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".medium-12 > .block-link > h4",
+            "snippet": "<h4>Brand new to extensions development?</h4>"
+          },
+          {
+            "selector": ".tile-compact.medium-6.tile-block-link:nth-child(1) > .block-link > h4",
+            "snippet": "<h4>Community Forums</h4>"
+          },
+          {
+            "selector": "#slick-slide10 > div > .no-img.illustrated-tile.large-4 > .block-link > h4",
+            "snippet": "<h4>Developer Spotlight: Video Transformer</h4>"
+          },
+          {
+            "selector": ".large-3.small-12.cell > h4",
+            "snippet": "<h4>Twitter</h4>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mzp-c-footer-primary",
+            "snippet": "<nav class=\"grid-container grid-x grid-padding-x mzp-c-footer-primary\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "11c9a50fdf20",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fba9de7aaecc334e201cccb8d25a3df2\"",
+          "last-modified": "Wed, 02 Dec 2026 13:50:48 GMT"
+        }
+      },
+      {
+        "hash": "11c9a50fdf20",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fba9de7aaecc334e201cccb8d25a3df2\"",
+          "last-modified": "Wed, 02 Dec 2026 13:50:48 GMT"
+        }
+      },
+      {
+        "hash": "11c9a50fdf20",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fba9de7aaecc334e201cccb8d25a3df2\"",
+          "last-modified": "Wed, 02 Dec 2026 13:50:48 GMT"
+        }
+      },
+      {
+        "hash": "11c9a50fdf20",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fba9de7aaecc334e201cccb8d25a3df2\"",
+          "last-modified": "Wed, 02 Dec 2026 13:50:48 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
