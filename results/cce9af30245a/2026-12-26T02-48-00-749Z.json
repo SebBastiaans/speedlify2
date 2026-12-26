@@ -1,0 +1,335 @@
+{
+  "url": "https://azure.microsoft.com/en-us/products/app-service/static",
+  "name": "Azure Static Web Apps",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798253280749,
+  "date": "2026-12-26T02:48:00.749Z",
+  "runId": "2026-12-26T02-18-57-473Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 128553,
+  "error": null,
+  "variance": {
+    "min": 23,
+    "max": 27,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://azure.microsoft.com/en-us/products/app-service/static",
+    "finalUrl": "https://azure.microsoft.com/en-us/products/app-service/static",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 24,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 85,
+      "agentic-browsing": 89
+    },
+    "timings": {
+      "fcp": 6041,
+      "lcp": 16423,
+      "si": 7238,
+      "tbt": 2761,
+      "tti": 36087,
+      "cls": 0.141,
+      "ttfb": 624,
+      "maxPotentialFid": 825,
+      "serverResponseTime": 291,
+      "networkRtt": 22.9,
+      "networkServerLatency": 190.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 292.6,
+      "resourceLoadDelay": 18.1,
+      "resourceLoadDuration": 332.6,
+      "elementRenderDelay": 191.9
+    },
+    "weight": {
+      "total": 6538693,
+      "requests": 166,
+      "mainDocument": 35355,
+      "byType": {
+        "total": {
+          "bytes": 6341125,
+          "requests": 165
+        },
+        "script": {
+          "bytes": 3461395,
+          "requests": 87
+        },
+        "image": {
+          "bytes": 1493391,
+          "requests": 25
+        },
+        "font": {
+          "bytes": 919683,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 417101,
+          "requests": 22
+        },
+        "document": {
+          "bytes": 35797,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 13758,
+          "requests": 25
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 6341125,
+          "requests": 165
+        }
+      },
+      "scripts": 87,
+      "stylesheets": 22,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 17,
+      "bytes": 798526,
+      "mainThreadMs": 353.3,
+      "top": [
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 183876,
+          "mainThreadMs": 78,
+          "byType": {
+            "script": 183067,
+            "other": 809
+          },
+          "typedBytes": 183876
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 180004,
+          "mainThreadMs": 87.1,
+          "byType": {
+            "script": 179987,
+            "image": 17
+          },
+          "typedBytes": 180004
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 163685,
+          "mainThreadMs": 63.9,
+          "byType": {
+            "script": 161205,
+            "other": 1589,
+            "image": 891
+          },
+          "typedBytes": 163685
+        },
+        {
+          "entity": "s-microsoft.com",
+          "bytes": 63855,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 63855
+          },
+          "typedBytes": 63855
+        },
+        {
+          "entity": "mPulse",
+          "bytes": 57752,
+          "mainThreadMs": 16.4,
+          "byType": {
+            "script": 57752
+          },
+          "typedBytes": 57752
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 9947.7,
+      "byGroup": {
+        "scriptEvaluation": 5979.9,
+        "other": 1473.1,
+        "styleLayout": 1350.6,
+        "scriptParseCompile": 632.1,
+        "parseHTML": 256.3,
+        "paintCompositeRender": 162,
+        "garbageCollection": 93.7
+      },
+      "bootupMs": 5984.8,
+      "longTasks": 20,
+      "longestTaskMs": 825
+    },
+    "dom": {
+      "elements": 1985,
+      "depth": 36,
+      "maxChildren": 37
+    },
+    "waste": {
+      "unusedJsBytes": 1384903,
+      "unusedCssBytes": 370991,
+      "legacyJsBytes": 112313,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 610420,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 27893,
+      "renderBlockingCount": 25,
+      "poorlyCachedBytes": 2965960.2051053247,
+      "poorlyCachedCount": 61
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 32,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 24
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 10
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 12
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 82,
+      "redirectMs": 0,
+      "consoleErrors": 10,
+      "baselineLimitedFeatures": 64
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2559.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-26T02:48:22.128Z",
+      "runtimeMs": 18678.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 655.4,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 22282.4,
+    "elementRenderDelay": 103.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.3"
+      }
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 0,
+    "passes": 1658,
+    "incomplete": 5,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c78e1b5fef7c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "982e19c6332d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b2744e1dfb08",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8131eec6ab3b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "3bb8fff4f92e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
