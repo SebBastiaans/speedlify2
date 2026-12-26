@@ -1,0 +1,297 @@
+{
+  "url": "https://theo-courant.com/",
+  "name": "theo-courant.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798302716845,
+  "date": "2026-12-26T16:31:56.845Z",
+  "runId": "2026-12-26T16-22-21-583Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 148590,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 80,
+    "max": 85,
+    "spread": 5,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://theo-courant.com/",
+    "finalUrl": "https://theo-courant.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 89,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1583,
+      "lcp": 5264,
+      "si": 1870,
+      "tbt": 25,
+      "tti": 5390,
+      "cls": 0,
+      "ttfb": 651,
+      "maxPotentialFid": 99,
+      "serverResponseTime": 148,
+      "networkRtt": 165.5,
+      "networkServerLatency": 230.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 185.3,
+      "resourceLoadDelay": 8.7,
+      "resourceLoadDuration": 403.8,
+      "elementRenderDelay": 22.2
+    },
+    "weight": {
+      "total": 2643708,
+      "requests": 61,
+      "mainDocument": 10986,
+      "byType": {
+        "total": {
+          "bytes": 2643708,
+          "requests": 60
+        },
+        "image": {
+          "bytes": 2501315,
+          "requests": 44
+        },
+        "font": {
+          "bytes": 71207,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 42179,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 12479,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 10986,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 5542,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2370542,
+          "requests": 39
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 2370542,
+      "mainThreadMs": 9.1,
+      "top": [
+        {
+          "entity": "wsrv.nl",
+          "bytes": 1907285,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1907285
+          },
+          "typedBytes": 1907285
+        },
+        {
+          "entity": "Cloudinary",
+          "bytes": 443813,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 443813
+          },
+          "typedBytes": 443813
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 6.9,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        },
+        {
+          "entity": "zgo.at",
+          "bytes": 4389,
+          "mainThreadMs": 1.5,
+          "byType": {
+            "script": 4389
+          },
+          "typedBytes": 4389
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 4199,
+          "mainThreadMs": 0.7,
+          "byType": {
+            "script": 2613,
+            "stylesheet": 1586
+          },
+          "typedBytes": 4199
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 789.5,
+      "byGroup": {
+        "other": 300.6,
+        "scriptEvaluation": 298.6,
+        "styleLayout": 91.7,
+        "paintCompositeRender": 51.9,
+        "parseHTML": 22,
+        "garbageCollection": 18.2,
+        "scriptParseCompile": 6.5
+      },
+      "bootupMs": 272.9,
+      "longTasks": 1,
+      "longestTaskMs": 99
+    },
+    "dom": {
+      "elements": 357,
+      "depth": 7,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 932,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 4189.6,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 15,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 27
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3469,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-26T16:31:58.052Z",
+      "runtimeMs": 7478.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7017e1798aa2d7c-PDX",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c03a620d38dd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "d9d1cb291b5d",
+        "nonce": "678f403b9e66",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
