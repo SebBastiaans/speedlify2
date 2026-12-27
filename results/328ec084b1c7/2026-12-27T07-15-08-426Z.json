@@ -1,0 +1,289 @@
+{
+  "url": "https://webperformancereport.com/",
+  "name": "webperformancereport.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798355708426,
+  "date": "2026-12-27T07:15:08.426Z",
+  "runId": "2026-12-27T07-09-07-582Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 30413,
+  "error": null,
+  "variance": {
+    "min": 84,
+    "max": 87,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://webperformancereport.com/",
+    "finalUrl": "https://webperformancereport.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 86,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 802,
+      "lcp": 4080,
+      "si": 1051,
+      "tbt": 65,
+      "tti": 4129,
+      "cls": 0.004,
+      "ttfb": 613,
+      "maxPotentialFid": 94,
+      "serverResponseTime": 13,
+      "networkRtt": 0.1,
+      "networkServerLatency": 126
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 14.9,
+      "elementRenderDelay": 327.3
+    },
+    "weight": {
+      "total": 521692,
+      "requests": 18,
+      "mainDocument": 12123,
+      "byType": {
+        "total": {
+          "bytes": 519848,
+          "requests": 15
+        },
+        "script": {
+          "bytes": 350628,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 96574,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 35883,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 22668,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 12942,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 1153,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 352066,
+          "requests": 7
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 351247,
+      "mainThreadMs": 78.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 178127,
+          "mainThreadMs": 42.1,
+          "byType": {
+            "script": 178127
+          },
+          "typedBytes": 178127
+        },
+        {
+          "entity": "Cookiebot",
+          "bytes": 162773,
+          "mainThreadMs": 31,
+          "byType": {
+            "script": 162154,
+            "other": 619
+          },
+          "typedBytes": 162773
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 5.4,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 995.3,
+      "byGroup": {
+        "scriptEvaluation": 333.1,
+        "other": 302.2,
+        "styleLayout": 216.8,
+        "scriptParseCompile": 62.5,
+        "paintCompositeRender": 41.7,
+        "parseHTML": 30.6,
+        "garbageCollection": 8.3
+      },
+      "bootupMs": 383.1,
+      "longTasks": 4,
+      "longestTaskMs": 94
+    },
+    "dom": {
+      "elements": 781,
+      "depth": 22,
+      "maxChildren": 25
+    },
+    "waste": {
+      "unusedJsBytes": 128176,
+      "unusedCssBytes": 33455,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 10472,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 41411.05533333334,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 32,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 5,
+      "baselineLimitedFeatures": 35
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2946.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T07:15:28.943Z",
+      "runtimeMs": 7952.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a70688e5bb3c0d0f-SEA",
+      "server": "cloudflare",
+      "x-powered-by": "PleskLin"
+    },
+    "violations": 0,
+    "passes": 1186,
+    "incomplete": 2,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6bd9241fa881",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "52310",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 21 Dec 2026 19:25:00 GMT"
+        }
+      },
+      {
+        "hash": "6bd9241fa881",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "52321",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 21 Dec 2026 19:25:00 GMT"
+        }
+      },
+      {
+        "hash": "6bd9241fa881",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "52329",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 21 Dec 2026 19:25:00 GMT"
+        }
+      },
+      {
+        "hash": "6bd9241fa881",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "52334",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 21 Dec 2026 19:25:00 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
