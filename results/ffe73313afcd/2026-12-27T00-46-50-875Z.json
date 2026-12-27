@@ -1,0 +1,421 @@
+{
+  "url": "https://www.cisco.com/",
+  "name": "Cisco",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798332410875,
+  "date": "2026-12-27T00:46:50.875Z",
+  "runId": "2026-12-27T00-42-37-349Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 331747,
+  "error": null,
+  "variance": {
+    "min": 44,
+    "max": 46,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.cisco.com/",
+    "finalUrl": "https://www.cisco.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 45,
+      "accessibility": 96,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 46
+    },
+    "timings": {
+      "fcp": 3011,
+      "lcp": 3011,
+      "si": 5310,
+      "tbt": 1257,
+      "tti": 27611,
+      "cls": 0.316,
+      "ttfb": 662,
+      "maxPotentialFid": 246,
+      "serverResponseTime": 71,
+      "networkRtt": 49.3,
+      "networkServerLatency": 226.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 72.9,
+      "elementRenderDelay": 230
+    },
+    "weight": {
+      "total": 3766070,
+      "requests": 253,
+      "mainDocument": 31718,
+      "byType": {
+        "total": {
+          "bytes": 3763530,
+          "requests": 236
+        },
+        "script": {
+          "bytes": 2388450,
+          "requests": 99
+        },
+        "image": {
+          "bytes": 709895,
+          "requests": 67
+        },
+        "other": {
+          "bytes": 335360,
+          "requests": 59
+        },
+        "stylesheet": {
+          "bytes": 248617,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 49419,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 31789,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2203953,
+          "requests": 121
+        }
+      },
+      "scripts": 103,
+      "stylesheets": 5,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 19,
+      "bytes": 2203862,
+      "mainThreadMs": 1258.3,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 352614,
+          "mainThreadMs": 76,
+          "byType": {
+            "script": 352614
+          },
+          "typedBytes": 352614
+        },
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 297455,
+          "mainThreadMs": 112.9,
+          "byType": {
+            "script": 297455
+          },
+          "typedBytes": 297455
+        },
+        {
+          "entity": "Brightcove",
+          "bytes": 265572,
+          "mainThreadMs": 274.1,
+          "byType": {
+            "script": 257676,
+            "other": 7388,
+            "image": 508
+          },
+          "typedBytes": 265572
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 235116,
+          "mainThreadMs": 81.7,
+          "byType": {
+            "script": 235116
+          },
+          "typedBytes": 235116
+        },
+        {
+          "entity": "brightcovecdn.com",
+          "bytes": 222850,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "other": 222850
+          },
+          "typedBytes": 222850
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 13659.3,
+      "byGroup": {
+        "scriptEvaluation": 7273.3,
+        "other": 4629,
+        "styleLayout": 760.6,
+        "scriptParseCompile": 326.8,
+        "paintCompositeRender": 278.1,
+        "garbageCollection": 246.2,
+        "parseHTML": 145.4
+      },
+      "bootupMs": 6888.8,
+      "longTasks": 20,
+      "longestTaskMs": 246
+    },
+    "dom": {
+      "elements": 4621,
+      "depth": 39,
+      "maxChildren": 49
+    },
+    "waste": {
+      "unusedJsBytes": 830282,
+      "unusedCssBytes": 192330,
+      "legacyJsBytes": 67168,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 5512,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1950,
+      "renderBlockingCount": 13,
+      "poorlyCachedBytes": 1632052.0979166676,
+      "poorlyCachedCount": 95
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 37,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "tabindex",
+          "title": "Some elements have a `[tabindex]` value greater than 0",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "skip-link",
+          "title": "Skip links are not focusable.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 7
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 69
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3496,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T00:49:03.557Z",
+      "runtimeMs": 62995.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.1,
+    "elementRenderDelay": 2610.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.3"
+      }
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "x-served-by": "cache-bur-kbur8200134-BUR"
+    },
+    "violations": 40,
+    "passes": 1744,
+    "incomplete": 11,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 34,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".fw-c-skiplinks__container > li:nth-child(2)",
+            "snippet": "<li><a id=\"fw-c-skiplinks__skiplink--search\" href=\"#fw-c-header__button--search\">Skip to search</a></li>"
+          },
+          {
+            "selector": ".cdc-homepage-scroll-animate-in",
+            "snippet": "<div class=\"container responsivegrid aem-GridColumn aem-GridColumn--default--12 cdc-homepage-scroll-animate-target cdc-homepage-scroll-animate-in\">"
+          },
+          {
+            "selector": "h1",
+            "snippet": "<h1 class=\"muse-heading-hero\"> The critical infrastructure for the AI era </h1>"
+          },
+          {
+            "selector": ".muse-l-grid > .cmp-teaser__content > .cmp-teaser__action-container > .cds-c-cta__wrapper:nth-child(2)",
+            "snippet": "<span class=\"cds-c-cta__wrapper\"> <a class=\"cds-c-cta cds-c-cta--secondary \" href=\"/site/us/en/about/whats-new.html\" target=\"_self\"><span class=\"cmp-button__text\">What's new</span></a> </span>"
+          },
+          {
+            "selector": ".muse-tile--compact.muse-tile:nth-child(1) > .muse-tile__link[target=\"_self\"] > .muse-tile__content > .muse-tile__text",
+            "snippet": "<span class=\"muse-tile__text\">Downloads</span>"
+          }
+        ]
+      },
+      {
+        "id": "tabindex",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements should not have tabindex greater than zero",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#features-accordion-item-2d9e2e6166 > div[slot=\"feature-title\"] > .cds-c-features-accordion-item__title.title",
+            "snippet": "<div class=\"title cds-c-features-accordion-item__title\" tabindex=\"1\"> <div data-c-version=\"DM:Title (V2):V2.1.0\" id=\"title-2aa6ccc270\" class=\"cmp-title muse-prose \"> <h3 class=\"cmp-title__text \">AI-r…"
+          },
+          {
+            "selector": "#features-accordion-item-ece9c10011 > div[slot=\"feature-title\"] > .cds-c-features-accordion-item__title.title",
+            "snippet": "<div class=\"title cds-c-features-accordion-item__title\" tabindex=\"1\"> <div data-c-version=\"DM:Title (V2):V2.1.0\" id=\"title-ce389deba2\" class=\"cmp-title muse-prose \"> <h3 class=\"cmp-title__text \">Futu…"
+          },
+          {
+            "selector": "#features-accordion-item-591eef1be0 > div[slot=\"feature-title\"] > .cds-c-features-accordion-item__title.title",
+            "snippet": "<div class=\"title cds-c-features-accordion-item__title\" tabindex=\"1\"> <div data-c-version=\"DM:Title (V2):V2.1.0\" id=\"title-08037a1fde\" class=\"cmp-title muse-prose \"> <h3 class=\"cmp-title__text \">Digi…"
+          }
+        ]
+      },
+      {
+        "id": "label-title-only",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Form elements should have a visible label",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-title-only?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#fw-c-global-search__form-phrase",
+            "snippet": "<input type=\"text\" aria-activedescendan...=\"\" aria-labelledby=\"fw-c-global-search__...\" aria-autocomplete=\"both\" aria-describedby=\"fw-c-global-search__...\" aria-expanded=\"false\" aria-haspopup=\"listbo…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#fw-c-global-search",
+            "snippet": "<section id=\"fw-c-global-search\" class=\"fw-c-search --global-search\" is=\"cdc-global-search\" role=\"search\">"
+          }
+        ]
+      },
+      {
+        "id": "skip-link",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "The skip-link target should exist and be focusable",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/skip-link?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#fw-c-skiplinks__skiplink--search",
+            "snippet": "<a id=\"fw-c-skiplinks__skiplink--search\" href=\"#fw-c-header__button--search\">Skip to search</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b04f24ca1816",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "a81599196224",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "a1d2c0e5fd8b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "4b687c978921",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "75c4c73996e3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
