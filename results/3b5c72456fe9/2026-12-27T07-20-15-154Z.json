@@ -1,0 +1,272 @@
+{
+  "url": "https://www.dofd.info/",
+  "name": "www.dofd.info",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798356015154,
+  "date": "2026-12-27T07:20:15.154Z",
+  "runId": "2026-12-27T07-09-15-579Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 154899,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 76,
+    "max": 81,
+    "spread": 5,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.dofd.info/",
+    "finalUrl": "https://dofd.info/",
+    "redirect": {
+      "from": "https://www.dofd.info/",
+      "to": "https://dofd.info/",
+      "chain": [
+        {
+          "url": "https://www.dofd.info/",
+          "status": 301
+        },
+        {
+          "url": "https://dofd.info/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 76,
+      "accessibility": 100,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 3003,
+      "lcp": 4203,
+      "si": 5915,
+      "tbt": 26,
+      "tti": 4261,
+      "cls": 0,
+      "ttfb": 2281,
+      "maxPotentialFid": 101,
+      "serverResponseTime": 1101,
+      "networkRtt": 16.6,
+      "networkServerLatency": 1058.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 2281,
+      "resourceLoadDelay": 7.6,
+      "resourceLoadDuration": 678.8,
+      "elementRenderDelay": 157.9
+    },
+    "weight": {
+      "total": 439658,
+      "requests": 16,
+      "mainDocument": 6312,
+      "byType": {
+        "total": {
+          "bytes": 436788,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 277854,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 53280,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 51716,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 44552,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 6312,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 3074,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 311410,
+          "requests": 4
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 3,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 311410,
+      "mainThreadMs": 8.4,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 300936,
+          "mainThreadMs": 2,
+          "byType": {
+            "stylesheet": 23082,
+            "font": 277854
+          },
+          "typedBytes": 300936
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 6.4,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 498.6,
+      "byGroup": {
+        "scriptEvaluation": 265.8,
+        "other": 134.3,
+        "styleLayout": 49.3,
+        "parseHTML": 21.2,
+        "scriptParseCompile": 10.8,
+        "paintCompositeRender": 8.8,
+        "garbageCollection": 8.4
+      },
+      "bootupMs": 241,
+      "longTasks": 1,
+      "longestTaskMs": 101
+    },
+    "dom": {
+      "elements": 143,
+      "depth": 8,
+      "maxChildren": 48
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 48440,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 69996.92679166666,
+      "poorlyCachedCount": 6
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 16,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1858.4,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 27
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2934.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T07:20:16.347Z",
+      "runtimeMs": 10899
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a706909cd8660d0f-SEA",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "13de98823e2c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 21 Dec 2026 21:21:20 GMT"
+        }
+      },
+      {
+        "hash": "d7a766745213",
+        "nonce": "925389d718c7",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
