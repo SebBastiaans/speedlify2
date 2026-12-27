@@ -1,0 +1,242 @@
+{
+  "url": "https://theological.me/",
+  "name": "theological.me",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798355697847,
+  "date": "2026-12-27T07:14:57.847Z",
+  "runId": "2026-12-27T07-09-17-771Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 152937,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://theological.me/",
+    "finalUrl": "https://theological.me/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 93,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1290,
+      "lcp": 1290,
+      "si": 2562,
+      "tbt": 44,
+      "tti": 2480,
+      "cls": 0,
+      "ttfb": 808,
+      "maxPotentialFid": 138,
+      "serverResponseTime": 727,
+      "networkRtt": 13.7,
+      "networkServerLatency": 358.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 768.3,
+      "elementRenderDelay": 429.3
+    },
+    "weight": {
+      "total": 265446,
+      "requests": 14,
+      "mainDocument": 9633,
+      "byType": {
+        "total": {
+          "bytes": 265446,
+          "requests": 14
+        },
+        "image": {
+          "bytes": 216406,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 29955,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 9633,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 7013,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2439,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10474,
+          "requests": 1
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 10474,
+      "mainThreadMs": 7.2,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 7.2,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 641.5,
+      "byGroup": {
+        "scriptEvaluation": 347.5,
+        "other": 170.1,
+        "styleLayout": 60.1,
+        "paintCompositeRender": 28.3,
+        "parseHTML": 16.6,
+        "garbageCollection": 12,
+        "scriptParseCompile": 7
+      },
+      "bootupMs": 314.7,
+      "longTasks": 1,
+      "longestTaskMs": 138
+    },
+    "dom": {
+      "elements": 658,
+      "depth": 10,
+      "maxChildren": 52
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 158,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 156941.39999999997,
+      "poorlyCachedCount": 9
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 15,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 21
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2686,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T07:14:59.093Z",
+      "runtimeMs": 9231.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7068ba9ab858c9d-IAD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "5ce4c3ab8dbe",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Sat, 26 Dec 2026 14:32:41 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
