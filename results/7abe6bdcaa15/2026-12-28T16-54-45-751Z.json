@@ -1,0 +1,311 @@
+{
+  "url": "https://www.doordash.com/",
+  "name": "DoorDash",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798476885751,
+  "date": "2026-12-28T16:54:45.751Z",
+  "runId": "2026-12-28T16-49-48-030Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 257651,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 27,
+    "max": 79,
+    "spread": 52,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.doordash.com/",
+    "finalUrl": "https://www.doordash.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 27,
+      "accessibility": 99,
+      "best-practices": 54,
+      "seo": 100,
+      "agentic-browsing": 94
+    },
+    "timings": {
+      "fcp": 3236,
+      "lcp": 16419,
+      "si": 10869,
+      "tbt": 7279,
+      "tti": 52252,
+      "cls": 0.107,
+      "ttfb": 613,
+      "maxPotentialFid": 1117,
+      "serverResponseTime": 517,
+      "networkRtt": 81,
+      "networkServerLatency": 1648.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 518.8,
+      "elementRenderDelay": 456.4
+    },
+    "weight": {
+      "total": 7579544,
+      "requests": 427,
+      "mainDocument": 346668,
+      "byType": {
+        "total": {
+          "bytes": 7579544,
+          "requests": 426
+        },
+        "script": {
+          "bytes": 6592425,
+          "requests": 209
+        },
+        "document": {
+          "bytes": 421226,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 303251,
+          "requests": 8
+        },
+        "image": {
+          "bytes": 126275,
+          "requests": 34
+        },
+        "other": {
+          "bytes": 91230,
+          "requests": 159
+        },
+        "stylesheet": {
+          "bytes": 45137,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 7200755,
+          "requests": 408
+        }
+      },
+      "scripts": 209,
+      "stylesheets": 7,
+      "fonts": 8
+    },
+    "thirdParty": {
+      "count": 37,
+      "bytes": 7052033,
+      "mainThreadMs": 2771.8,
+      "top": [
+        {
+          "entity": "cdn4dd.com",
+          "bytes": 3618865,
+          "mainThreadMs": 1595.4,
+          "byType": {
+            "script": 3210856,
+            "stylesheet": 9403,
+            "image": 117968,
+            "font": 268551,
+            "other": 12087
+          },
+          "typedBytes": 3618865
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 1629601,
+          "mainThreadMs": 668.3,
+          "byType": {
+            "script": 1629601
+          },
+          "typedBytes": 1629601
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 368323,
+          "mainThreadMs": 46.2,
+          "byType": {
+            "other": 368323
+          },
+          "typedBytes": 368323
+        },
+        {
+          "entity": "Google Maps",
+          "bytes": 335847,
+          "mainThreadMs": 37.3,
+          "byType": {
+            "script": 335470,
+            "other": 377
+          },
+          "typedBytes": 335847
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 291150,
+          "mainThreadMs": 116.5,
+          "byType": {
+            "script": 291150
+          },
+          "typedBytes": 291150
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 24751,
+      "byGroup": {
+        "scriptEvaluation": 18400.3,
+        "other": 2788.7,
+        "scriptParseCompile": 1451.8,
+        "garbageCollection": 913.1,
+        "styleLayout": 825,
+        "parseHTML": 332.1,
+        "paintCompositeRender": 40
+      },
+      "bootupMs": 18403.7,
+      "longTasks": 20,
+      "longestTaskMs": 1117
+    },
+    "dom": {
+      "elements": 883,
+      "depth": 22,
+      "maxChildren": 90
+    },
+    "waste": {
+      "unusedJsBytes": 2316156,
+      "unusedCssBytes": 10582,
+      "legacyJsBytes": 102293,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 32294,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 823,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 658009.2767070143,
+      "poorlyCachedCount": 41
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 28,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 47
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 148
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 63
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2853,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T16:55:04.988Z",
+      "runtimeMs": 61320.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7121ce57fed54b2-IAD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c8b0fb353597",
+        "nonce": "0dc6020a937e",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "e05a7ccaf777",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
