@@ -1,0 +1,281 @@
+{
+  "url": "https://www.solidjs.com/",
+  "name": "SolidJS",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798479600977,
+  "date": "2026-12-28T17:40:00.977Z",
+  "runId": "2026-12-28T16-50-04-171Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 83582,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 82,
+    "max": 85,
+    "spread": 3,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.solidjs.com/",
+    "finalUrl": "https://www.solidjs.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 82,
+      "accessibility": 97,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1722,
+      "lcp": 3724,
+      "si": 1722,
+      "tbt": 297,
+      "tti": 4397,
+      "cls": 0,
+      "ttfb": 474,
+      "maxPotentialFid": 316,
+      "serverResponseTime": 82,
+      "networkRtt": 14.6,
+      "networkServerLatency": 23.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 113.4,
+      "resourceLoadDelay": 111.2,
+      "resourceLoadDuration": 67.9,
+      "elementRenderDelay": 28.5
+    },
+    "weight": {
+      "total": 937303,
+      "requests": 79,
+      "mainDocument": 40479,
+      "byType": {
+        "total": {
+          "bytes": 937303,
+          "requests": 72
+        },
+        "image": {
+          "bytes": 441498,
+          "requests": 20
+        },
+        "script": {
+          "bytes": 368504,
+          "requests": 30
+        },
+        "font": {
+          "bytes": 51846,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 40479,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 24770,
+          "requests": 12
+        },
+        "other": {
+          "bytes": 10206,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3260,
+          "requests": 4
+        }
+      },
+      "scripts": 30,
+      "stylesheets": 12,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 3260,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "GitHub",
+          "bytes": 2393,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 2393
+          },
+          "typedBytes": 2393
+        },
+        {
+          "entity": "npmjs.org",
+          "bytes": 867,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 867
+          },
+          "typedBytes": 867
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1690.8,
+      "byGroup": {
+        "scriptEvaluation": 603.1,
+        "other": 558.2,
+        "styleLayout": 271,
+        "paintCompositeRender": 182.6,
+        "parseHTML": 36.5,
+        "garbageCollection": 25.9,
+        "scriptParseCompile": 13.4
+      },
+      "bootupMs": 576.6,
+      "longTasks": 5,
+      "longestTaskMs": 316
+    },
+    "dom": {
+      "elements": 951,
+      "depth": 13,
+      "maxChildren": 174
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 155,
+      "renderBlockingCount": 12,
+      "poorlyCachedBytes": 160250.4,
+      "poorlyCachedCount": 15
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 4
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 4,
+      "baselineLimitedFeatures": 42
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3505,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T17:40:02.166Z",
+      "runtimeMs": 7514.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7125af468525ddf-PDX",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d03b52cebff6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "11ccd1d6dacd",
+        "nonce": "df055b5452be",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

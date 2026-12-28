@@ -1,0 +1,377 @@
+{
+  "url": "https://www.whitehouse.gov/",
+  "name": "The White House",
+  "group": "wordpress-showcase",
+  "groupName": "WordPress Showcase",
+  "timestamp": 1798478884249,
+  "date": "2026-12-28T17:28:04.249Z",
+  "runId": "2026-12-28T16-50-04-171Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 85932,
+  "error": null,
+  "variance": {
+    "min": 55,
+    "max": 58,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.whitehouse.gov/",
+    "finalUrl": "https://www.whitehouse.gov/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 57,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 85,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1072,
+      "lcp": 21365,
+      "si": 4399,
+      "tbt": 591,
+      "tti": 22577,
+      "cls": 0.028,
+      "ttfb": 621,
+      "maxPotentialFid": 177,
+      "serverResponseTime": 11,
+      "networkRtt": 2.8,
+      "networkServerLatency": 68.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 13.1,
+      "resourceLoadDelay": 56.8,
+      "resourceLoadDuration": 240.3,
+      "elementRenderDelay": 216
+    },
+    "weight": {
+      "total": 31587498,
+      "requests": 101,
+      "mainDocument": 37516,
+      "byType": {
+        "total": {
+          "bytes": 31587498,
+          "requests": 101
+        },
+        "media": {
+          "bytes": 27088060,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 3271948,
+          "requests": 31
+        },
+        "script": {
+          "bytes": 627506,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 513316,
+          "requests": 26
+        },
+        "document": {
+          "bytes": 37516,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 31697,
+          "requests": 9
+        },
+        "stylesheet": {
+          "bytes": 17455,
+          "requests": 6
+        },
+        "third-party": {
+          "bytes": 845485,
+          "requests": 26
+        }
+      },
+      "scripts": 21,
+      "stylesheets": 6,
+      "fonts": 26
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 845485,
+      "mainThreadMs": 149.2,
+      "top": [
+        {
+          "entity": "Mailchimp",
+          "bytes": 423085,
+          "mainThreadMs": 41.7,
+          "byType": {
+            "script": 200896,
+            "image": 209765,
+            "other": 12424
+          },
+          "typedBytes": 423085
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 328240,
+          "mainThreadMs": 94.9,
+          "byType": {
+            "script": 328240
+          },
+          "typedBytes": 328240
+        },
+        {
+          "entity": "Parse.ly",
+          "bytes": 61398,
+          "mainThreadMs": 12.5,
+          "byType": {
+            "script": 60896,
+            "other": 348,
+            "image": 154
+          },
+          "typedBytes": 61398
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 32554,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 630,
+            "font": 31924
+          },
+          "typedBytes": 32554
+        },
+        {
+          "entity": "intuit.com",
+          "bytes": 208,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 208
+          },
+          "typedBytes": 208
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3392.7,
+      "byGroup": {
+        "other": 1306.8,
+        "scriptEvaluation": 1204.5,
+        "styleLayout": 566.4,
+        "scriptParseCompile": 134.4,
+        "parseHTML": 82.8,
+        "paintCompositeRender": 72.3,
+        "garbageCollection": 25.5
+      },
+      "bootupMs": 1233,
+      "longTasks": 15,
+      "longestTaskMs": 177
+    },
+    "dom": {
+      "elements": 1047,
+      "depth": 19,
+      "maxChildren": 246
+    },
+    "waste": {
+      "unusedJsBytes": 250525,
+      "unusedCssBytes": 13242,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 30225,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 352893.8794444445,
+      "poorlyCachedCount": 8
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 34,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 14
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 50
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3494.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T17:28:15.791Z",
+      "runtimeMs": 8383.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "elementRenderDelay": 3373.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx"
+    },
+    "violations": 4,
+    "passes": 574,
+    "incomplete": 26,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#mcforms-132923-353640 .visible",
+            "snippet": "<form data-amped-type=\"step\" role=\"dialog\" aria-modal=\"false\" aria-labelledby=\"popup_label_353640\" aria-live=\"assertive\" tabindex=\"-1\" class=\"step visible\" style=\"display: block; outline-color: trans…"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h1",
+            "snippet": "<h1 class=\"wp-block-whitehouse-topper__headline\"> </h1>"
+          }
+        ]
+      },
+      {
+        "id": "label-title-only",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Form elements should have a visible label",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-title-only?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "input[name=\"EMAIL\"]",
+            "snippet": "<input type=\"email\" value=\"\" name=\"EMAIL\" placeholder=\"Your email\" title=\"Your email\" required=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".wp-block-whitehouse-header__primary-navigation",
+            "snippet": "<nav class=\"wp-block-whitehouse-header__primary-navigation\" data-wp-init=\"callbacks.initPrimaryNavigation\" data-wp-on-async-window--resize=\"callbacks.handlePrimaryNavigationResize\" data-wp-on-async--…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6dc2213de19f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "6dc2213de19f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "6dc2213de19f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "6dc2213de19f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "cda041d37b72",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

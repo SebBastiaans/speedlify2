@@ -1,0 +1,305 @@
+{
+  "url": "https://www.wayfair.com/",
+  "name": "Wayfair",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798478420364,
+  "date": "2026-12-28T17:20:20.364Z",
+  "runId": "2026-12-28T16-50-04-171Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 69669,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 429)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 429)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://www.wayfair.com/",
+    "finalUrl": "https://www.wayfair.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 43,
+      "accessibility": 95,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 1761,
+      "lcp": 13181,
+      "si": 6323,
+      "tbt": 1342,
+      "tti": 18033,
+      "cls": 0,
+      "ttfb": 680,
+      "maxPotentialFid": 362,
+      "serverResponseTime": 11,
+      "networkRtt": 17.3,
+      "networkServerLatency": 208.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 63.4,
+      "resourceLoadDelay": 683.9,
+      "resourceLoadDuration": 13.1,
+      "elementRenderDelay": 148.5
+    },
+    "weight": {
+      "total": 4207929,
+      "requests": 258,
+      "mainDocument": 164007,
+      "byType": {
+        "total": {
+          "bytes": 4204742,
+          "requests": 256
+        },
+        "script": {
+          "bytes": 2343869,
+          "requests": 120
+        },
+        "media": {
+          "bytes": 879695,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 707612,
+          "requests": 16
+        },
+        "document": {
+          "bytes": 164007,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 60300,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 49259,
+          "requests": 105
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 9
+        },
+        "third-party": {
+          "bytes": 4204742,
+          "requests": 256
+        }
+      },
+      "scripts": 121,
+      "stylesheets": 9,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 5217508,
+      "mainThreadMs": 2041.9,
+      "top": [
+        {
+          "entity": "wfcdn.com",
+          "bytes": 4993214,
+          "mainThreadMs": 1916.1,
+          "byType": {
+            "script": 1898537,
+            "stylesheet": 0,
+            "image": 707612,
+            "media": 2323577,
+            "font": 60300,
+            "other": 3188
+          },
+          "typedBytes": 4993214
+        },
+        {
+          "entity": "Quantum Metric",
+          "bytes": 157842,
+          "mainThreadMs": 92.5,
+          "byType": {
+            "script": 157097,
+            "other": 745
+          },
+          "typedBytes": 157842
+        },
+        {
+          "entity": "datadome.co",
+          "bytes": 53830,
+          "mainThreadMs": 32.9,
+          "byType": {
+            "script": 53368,
+            "other": 462
+          },
+          "typedBytes": 53830
+        },
+        {
+          "entity": "Conviva",
+          "bytes": 11415,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "other": 11415
+          },
+          "typedBytes": 11415
+        },
+        {
+          "entity": "px-cdn.net",
+          "bytes": 645,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 645
+          },
+          "typedBytes": 645
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 13156.4,
+      "byGroup": {
+        "scriptEvaluation": 10162.1,
+        "other": 2010.4,
+        "scriptParseCompile": 481.2,
+        "garbageCollection": 179.3,
+        "styleLayout": 161.9,
+        "parseHTML": 121.8,
+        "paintCompositeRender": 39.7
+      },
+      "bootupMs": 10086.7,
+      "longTasks": 20,
+      "longestTaskMs": 362
+    },
+    "dom": {
+      "elements": 1384,
+      "depth": 27,
+      "maxChildren": 691
+    },
+    "waste": {
+      "unusedJsBytes": 494030,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 34995,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 8,
+      "poorlyCachedBytes": 408540.4416666667,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 32,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 8
+        },
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 24
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 116
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 24,
+      "baselineLimitedFeatures": 75
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3524,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T17:20:21.543Z",
+      "runtimeMs": 22562.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7123dc90fa9b395-PDX",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "Cannot read properties of undefined (reading 'toLowerCase')"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "5ef969a9f55a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f8d24cce3985",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

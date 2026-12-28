@@ -1,0 +1,287 @@
+{
+  "url": "https://www.landia.com/",
+  "name": "Landia",
+  "group": "wordpress-showcase",
+  "groupName": "WordPress Showcase",
+  "timestamp": 1798477239991,
+  "date": "2026-12-28T17:00:39.991Z",
+  "runId": "2026-12-28T16-50-04-171Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 206402,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 72,
+    "max": 85,
+    "spread": 13,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.landia.com/",
+    "finalUrl": "https://www.landia.com/us/",
+    "redirect": {
+      "from": "https://www.landia.com/",
+      "to": "https://www.landia.com/us",
+      "chain": [
+        {
+          "url": "https://www.landia.com/",
+          "status": 302
+        },
+        {
+          "url": "https://www.landia.com/us/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 72,
+      "accessibility": 90,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1378,
+      "lcp": 13479,
+      "si": 4294,
+      "tbt": 86,
+      "tti": 14357,
+      "cls": 0.002,
+      "ttfb": 727,
+      "maxPotentialFid": 85,
+      "serverResponseTime": 147,
+      "networkRtt": 10,
+      "networkServerLatency": 19.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 726.5,
+      "resourceLoadDelay": 67.6,
+      "resourceLoadDuration": 51.1,
+      "elementRenderDelay": 35.7
+    },
+    "weight": {
+      "total": 2675721,
+      "requests": 35,
+      "mainDocument": 12133,
+      "byType": {
+        "total": {
+          "bytes": 2672800,
+          "requests": 33
+        },
+        "image": {
+          "bytes": 2005277,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 437431,
+          "requests": 17
+        },
+        "font": {
+          "bytes": 188125,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 24890,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 12133,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 4944,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 185992,
+          "requests": 3
+        }
+      },
+      "scripts": 18,
+      "stylesheets": 4,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 185992,
+      "mainThreadMs": 41.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 174962,
+          "mainThreadMs": 37.4,
+          "byType": {
+            "script": 174962
+          },
+          "typedBytes": 174962
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 4.5,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 556,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 556
+          },
+          "typedBytes": 556
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1269.2,
+      "byGroup": {
+        "scriptEvaluation": 544.8,
+        "other": 370.1,
+        "styleLayout": 181.9,
+        "scriptParseCompile": 67.9,
+        "paintCompositeRender": 53.1,
+        "parseHTML": 33.1,
+        "garbageCollection": 18.2
+      },
+      "bootupMs": 540.4,
+      "longTasks": 4,
+      "longestTaskMs": 85
+    },
+    "dom": {
+      "elements": 292,
+      "depth": 9,
+      "maxChildren": 25
+    },
+    "waste": {
+      "unusedJsBytes": 228571,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2063,
+      "renderBlockingMs": 600,
+      "renderBlockingCount": 18,
+      "poorlyCachedBytes": 4189.6,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 11,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 4
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 773.3,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 34
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3540.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T17:00:41.173Z",
+      "runtimeMs": 8192.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a712244f3e632d7c-PDX",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "04add8124ef2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-kinsta-cache": "HIT"
+        }
+      },
+      {
+        "hash": "e0c777f1ce41",
+        "nonce": "bae64621fbd7",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
