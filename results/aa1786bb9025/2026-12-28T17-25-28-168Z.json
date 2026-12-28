@@ -1,0 +1,361 @@
+{
+  "url": "https://mistral.ai/",
+  "name": "Mistral",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1798478728168,
+  "date": "2026-12-28T17:25:28.168Z",
+  "runId": "2026-12-28T16-49-44-919Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 69887,
+  "error": null,
+  "variance": {
+    "min": 66,
+    "max": 68,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://mistral.ai/",
+    "finalUrl": "https://mistral.ai/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 67,
+      "accessibility": 100,
+      "best-practices": 58,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1396,
+      "lcp": 12992,
+      "si": 4325,
+      "tbt": 253,
+      "tti": 13062,
+      "cls": 0.018,
+      "ttfb": 646,
+      "maxPotentialFid": 120,
+      "serverResponseTime": 108,
+      "networkRtt": 0,
+      "networkServerLatency": 152.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 109.2,
+      "elementRenderDelay": 1282.8
+    },
+    "weight": {
+      "total": 2275648,
+      "requests": 109,
+      "mainDocument": 61835,
+      "byType": {
+        "total": {
+          "bytes": 2267986,
+          "requests": 98
+        },
+        "script": {
+          "bytes": 914777,
+          "requests": 39
+        },
+        "font": {
+          "bytes": 684603,
+          "requests": 9
+        },
+        "image": {
+          "bytes": 537307,
+          "requests": 32
+        },
+        "document": {
+          "bytes": 61835,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 61590,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 7874,
+          "requests": 13
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 753633,
+          "requests": 24
+        }
+      },
+      "scripts": 39,
+      "stylesheets": 4,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 753630,
+      "mainThreadMs": 203.6,
+      "top": [
+        {
+          "entity": "axept.io",
+          "bytes": 530840,
+          "mainThreadMs": 136.9,
+          "byType": {
+            "script": 385390,
+            "stylesheet": 1091,
+            "font": 139039,
+            "other": 5320
+          },
+          "typedBytes": 530840
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 222224,
+          "mainThreadMs": 66.6,
+          "byType": {
+            "script": 222224
+          },
+          "typedBytes": 222224
+        },
+        {
+          "entity": "axeptio.tech",
+          "bytes": 392,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "script": 392
+          },
+          "typedBytes": 392
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 60,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 60
+          },
+          "typedBytes": 60
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 57,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 57
+          },
+          "typedBytes": 57
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3578.3,
+      "byGroup": {
+        "scriptEvaluation": 1497.5,
+        "other": 1094.7,
+        "styleLayout": 522.8,
+        "paintCompositeRender": 271,
+        "scriptParseCompile": 91.8,
+        "parseHTML": 58.2,
+        "garbageCollection": 42.3
+      },
+      "bootupMs": 1352.6,
+      "longTasks": 8,
+      "longestTaskMs": 120
+    },
+    "dom": {
+      "elements": 2320,
+      "depth": 20,
+      "maxChildren": 28
+    },
+    "waste": {
+      "unusedJsBytes": 162658,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 38950,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 435224.20000000007,
+      "poorlyCachedCount": 11
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 31,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 70
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3914,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T17:25:50.101Z",
+      "runtimeMs": 9689.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "elementRenderDelay": 13568.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a71245542bfa4bce-MSP",
+      "server": "cloudflare",
+      "x-nf-request-id": "01MAYV14618BA3041WC8VFGYH6"
+    },
+    "violations": 1,
+    "passes": 1129,
+    "incomplete": 3,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".needsclick #axeptio_main_button",
+            "snippet": "<button id=\"axeptio_main_button\" role=\"button\" title=\"Close the widget without accepting cookie settings\" tabindex=\"0\" class=\"sc-gGmKaI dwZRlT\" aria-hidden=\"false\" aria-label=\"Close the widget withou…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a6cdd9065475",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31532634",
+          "cf-cache-status": "BYPASS"
+        }
+      },
+      {
+        "hash": "a6cdd9065475",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31532623",
+          "cf-cache-status": "BYPASS"
+        }
+      },
+      {
+        "hash": "a6cdd9065475",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31532613",
+          "cf-cache-status": "BYPASS"
+        }
+      },
+      {
+        "hash": "a6cdd9065475",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31532603",
+          "cf-cache-status": "BYPASS"
+        }
+      },
+      {
+        "hash": "a6cdd9065475",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31531969",
+          "cf-cache-status": "BYPASS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,442 @@
+{
+  "url": "https://huggingface.co/",
+  "name": "Hugging Face",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1798478631592,
+  "date": "2026-12-28T17:23:51.592Z",
+  "runId": "2026-12-28T16-49-44-919Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 93575,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 83,
+    "max": 85,
+    "spread": 2,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://huggingface.co/",
+    "finalUrl": "https://huggingface.co/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 83,
+      "accessibility": 81,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1526,
+      "lcp": 3401,
+      "si": 1526,
+      "tbt": 363,
+      "tti": 9624,
+      "cls": 0,
+      "ttfb": 625,
+      "maxPotentialFid": 245,
+      "serverResponseTime": 14,
+      "networkRtt": 0.2,
+      "networkServerLatency": 55.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 15.4,
+      "elementRenderDelay": 204.6
+    },
+    "weight": {
+      "total": 3464774,
+      "requests": 84,
+      "mainDocument": 25764,
+      "byType": {
+        "total": {
+          "bytes": 3258707,
+          "requests": 82
+        },
+        "image": {
+          "bytes": 2115151,
+          "requests": 26
+        },
+        "script": {
+          "bytes": 930473,
+          "requests": 44
+        },
+        "stylesheet": {
+          "bytes": 120635,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 61118,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 28697,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 2633,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 716913,
+          "requests": 9
+        }
+      },
+      "scripts": 44,
+      "stylesheets": 2,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 695645,
+      "mainThreadMs": 81.5,
+      "top": [
+        {
+          "entity": "awswaf.com",
+          "bytes": 405451,
+          "mainThreadMs": 44.6,
+          "byType": {
+            "script": 403412,
+            "other": 2039
+          },
+          "typedBytes": 405451
+        },
+        {
+          "entity": "Stripe",
+          "bytes": 290194,
+          "mainThreadMs": 36.9,
+          "byType": {
+            "script": 290194
+          },
+          "typedBytes": 290194
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1779.7,
+      "byGroup": {
+        "other": 736.2,
+        "scriptEvaluation": 467.8,
+        "styleLayout": 309.7,
+        "scriptParseCompile": 122.1,
+        "paintCompositeRender": 72.3,
+        "parseHTML": 54.9,
+        "garbageCollection": 16.6
+      },
+      "bootupMs": 564.3,
+      "longTasks": 8,
+      "longestTaskMs": 245
+    },
+    "dom": {
+      "elements": 967,
+      "depth": 19,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 468238,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 600,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 466242.5999999999,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 23,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 5
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 57
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3886.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T17:24:22.854Z",
+      "runtimeMs": 12836
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "elementRenderDelay": 2545.5
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "via": "1.1 3da753c0e17bca7629e9d27a37dae7f0.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "kr1RHWvkA8BHdp_A7fLQyYE29Gcrg6gF2_a1QsvW59rdwdSTPvgAvA==",
+      "x-powered-by": "huggingface-moon"
+    },
+    "violations": 16,
+    "passes": 984,
+    "incomplete": 98,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 5,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "header[title=\"zai-org/GLM-5.4\"] > .group-hover\\/repo\\:text-indigo-600.text-md.dark\\:group-hover\\/repo\\:text-yellow-500",
+            "snippet": "<h4 class=\"text-md truncate font-mono text-black dark:group-hover/repo:text-yellow-500 group-hover/repo:text-indigo-600 text-smd\">zai-org/GLM-5.4</h4>"
+          },
+          {
+            "selector": "h4[title=\"Local LLM Leaderboard\"]",
+            "snippet": "<h4 class=\"overflow-hidden text-ellipsis whitespace-nowrap text-balance text-left drop-shadow-lg\" title=\"Local LLM Leaderboard\">Local LLM Leaderboard</h4>"
+          },
+          {
+            "selector": "header[title=\"aimar00/OpenFrontier-10K\"] > .group-hover\\/repo\\:text-red-600.text-md.dark\\:group-hover\\/repo\\:text-yellow-500",
+            "snippet": "<h4 class=\"text-md truncate font-mono text-black dark:group-hover/repo:text-yellow-500 group-hover/repo:text-red-600 text-smd\">aimar00/OpenFrontier-10K</h4>"
+          },
+          {
+            "selector": "h4[title=\"Ai2\"]",
+            "snippet": "<h4 href=\"/allenai\" class=\"truncate font-semibold \" title=\"Ai2\">Ai2<!----></h4>"
+          },
+          {
+            "selector": "a[href$=\"transformers\"] > .leading-tight\\!.sm\\:gap-2.sm\\:text-xl",
+            "snippet": "<h4 class=\"leading-tight! flex items-center gap-1.5 text-lg font-bold sm:gap-2 sm:text-xl 2xl:text-2xl\"><div class=\"h-2 w-2 flex-none rounded-full bg-orange-500\"></div> Transformers</h4>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "nodes": 5,
+        "help": "Main landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".to-yellow-600 > .pt-0\\.5",
+            "snippet": "<main class=\"px-3 flex flex-col justify-center h-full pt-0.5 relative\">"
+          },
+          {
+            "selector": ".from-pink-600 > .pt-0\\.5",
+            "snippet": "<main class=\"px-3 flex flex-col justify-center h-full pt-0.5 relative\">"
+          },
+          {
+            "selector": ".to-gray-600 > .pt-0\\.5",
+            "snippet": "<main class=\"px-3 flex flex-col justify-center h-full pt-0.5 relative\">"
+          },
+          {
+            "selector": ".from-indigo-600 > .pt-0\\.5",
+            "snippet": "<main class=\"px-3 flex flex-col justify-center h-full pt-0.5 relative\">"
+          },
+          {
+            "selector": ".from-purple-600 > .pt-0\\.5",
+            "snippet": "<main class=\"px-3 flex flex-col justify-center h-full pt-0.5 relative\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".form-input-alt > .truncate",
+            "snippet": "<span class=\"truncate\">Search models, datasets, users...</span>"
+          },
+          {
+            "selector": ".px-5.py-7.md\\:px-8 > .sm\\:gap-x-3\\.5.gap-x-2\\.5.whitespace-nowrap > .\\32 xl\\:text-base.text-smd",
+            "snippet": "<p class=\"text-smd text-gray-400 2xl:text-base\">Starting at $0.60/hour for GPU</p>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".h-6",
+            "snippet": "<button class=\"relative z-40 flex h-6 w-8 items-center justify-center\" type=\"button\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".min-h-dvh.flex-col.flex > main",
+            "snippet": "<main class=\"flex flex-1 flex-col\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".min-h-dvh.flex-col.flex > main",
+            "snippet": "<main class=\"flex flex-1 flex-col\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=no\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6406679c5e77",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10",
+          "etag": "W/\"2cb10-SSoZ0XOROzG5ojxB2mjaGv0Pc8c\"",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "6406679c5e77",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "40",
+          "etag": "W/\"2cb10-SSoZ0XOROzG5ojxB2mjaGv0Pc8c\"",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "6406679c5e77",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "53",
+          "etag": "W/\"2cb10-SSoZ0XOROzG5ojxB2mjaGv0Pc8c\"",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "3961597087db",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "40",
+          "etag": "W/\"2cb0d-VIcRngYAeFM2ixL7Y2vHi31Oiao\"",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,392 @@
+{
+  "url": "https://jobs.redbull.com/",
+  "name": "Red Bull Jobs",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798476920202,
+  "date": "2026-12-28T16:55:20.202Z",
+  "runId": "2026-12-28T16-49-44-919Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 86610,
+  "error": null,
+  "variance": {
+    "min": 31,
+    "max": 45,
+    "spread": 14,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://jobs.redbull.com/",
+    "finalUrl": "https://jobs.redbull.com/en-us",
+    "redirect": {
+      "from": "https://jobs.redbull.com/",
+      "to": "https://jobs.redbull.com/en-us",
+      "chain": [
+        {
+          "url": "https://jobs.redbull.com/",
+          "status": 302
+        },
+        {
+          "url": "https://jobs.redbull.com/en-us",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 37,
+      "accessibility": 96,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 15
+    },
+    "timings": {
+      "fcp": 2709,
+      "lcp": 10619,
+      "si": 6757,
+      "tbt": 417,
+      "tti": 14821,
+      "cls": 0.363,
+      "ttfb": 621,
+      "maxPotentialFid": 191,
+      "serverResponseTime": 40,
+      "networkRtt": 19.8,
+      "networkServerLatency": 174.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 350.3,
+      "resourceLoadDelay": 306.4,
+      "resourceLoadDuration": 335.3,
+      "elementRenderDelay": 120.6
+    },
+    "weight": {
+      "total": 5696328,
+      "requests": 100,
+      "mainDocument": 24658,
+      "byType": {
+        "total": {
+          "bytes": 5696328,
+          "requests": 99
+        },
+        "media": {
+          "bytes": 2987039,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 1373066,
+          "requests": 40
+        },
+        "image": {
+          "bytes": 796345,
+          "requests": 18
+        },
+        "font": {
+          "bytes": 391848,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 92990,
+          "requests": 19
+        },
+        "stylesheet": {
+          "bytes": 29407,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 25633,
+          "requests": 3
+        },
+        "third-party": {
+          "bytes": 283865,
+          "requests": 10
+        }
+      },
+      "scripts": 40,
+      "stylesheets": 8,
+      "fonts": 8
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 283865,
+      "mainThreadMs": 26.1,
+      "top": [
+        {
+          "entity": "Optanon",
+          "bytes": 188866,
+          "mainThreadMs": 26,
+          "byType": {
+            "script": 161369,
+            "other": 27497
+          },
+          "typedBytes": 188866
+        },
+        {
+          "entity": "Cloudinary",
+          "bytes": 94634,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 94634
+          },
+          "typedBytes": 94634
+        },
+        {
+          "entity": "polyfill-fastly.io",
+          "bytes": 365,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "script": 365
+          },
+          "typedBytes": 365
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2712.5,
+      "byGroup": {
+        "scriptEvaluation": 1373,
+        "other": 595,
+        "styleLayout": 262.7,
+        "scriptParseCompile": 250.3,
+        "paintCompositeRender": 114.1,
+        "garbageCollection": 66.7,
+        "parseHTML": 50.7
+      },
+      "bootupMs": 1480.9,
+      "longTasks": 10,
+      "longestTaskMs": 191
+    },
+    "dom": {
+      "elements": 1662,
+      "depth": 18,
+      "maxChildren": 31
+    },
+    "waste": {
+      "unusedJsBytes": 693127,
+      "unusedCssBytes": 41751,
+      "legacyJsBytes": 20349,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 5865,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 326488.00000000006,
+      "poorlyCachedCount": 6
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 30,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 9
+        },
+        {
+          "id": "aria-dialog-name",
+          "title": "Elements with `role=\"dialog\"` or `role=\"alertdialog\"` do not have accessible names.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 45,
+      "redirectMs": 791.6,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 49
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4212.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T16:55:21.387Z",
+      "runtimeMs": 11788.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1698.2,
+    "resourceLoadDelay": 364.6,
+    "resourceLoadDuration": 6704.4,
+    "elementRenderDelay": 8160.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 27,
+    "passes": 1207,
+    "incomplete": 44,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 17,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "rbcom-navigation .global-header__media-bull",
+            "snippet": "<a class=\"global-header__content global-header__media-bull\" href=\"https://www.redbull.com\"><div class=\"global-header__media-bull-icon\"><img class=\"global-header__media-bull-image\" src=\"https://www.re…"
+          },
+          {
+            "selector": "rbcom-navigation .tenant-header__logo-image--dark",
+            "snippet": "<img class=\"tenant-header__logo-image tenant-header__logo-image--dark\" src=\"https://www.redbull.com/v3/resources/images/client/header/redbullcom-logo_double-with-text.svg\" alt=\"Red Bull Logo\">"
+          },
+          {
+            "selector": ".StageSearchNew_stage-search-background__T7rar",
+            "snippet": "<div class=\"StageSearchNew_stage-search-background__T7rar StageSearchNew_has-inline-results__1r6oR\">"
+          },
+          {
+            "selector": ".StageSearchNew_stage-search-content__0vgPp",
+            "snippet": "<div class=\"StageSearchNew_stage-search-content__0vgPp StageSearchNew_has-inline-results__1r6oR\">"
+          },
+          {
+            "selector": "input[placeholder=\"Search in locations\"]",
+            "snippet": "<input tabindex=\"0\" type=\"search\" class=\"SearchInputControl_search-control-input__input-field__W7sVJ\" placeholder=\"Search in locations\" value=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 9,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".WorbGrid_worb-grid__card-wrapper--first__yLUlp > cosmos-default-card[tag=\"Esports\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/red-bull-home-ground-best-moments\" class=\"cosmos-default-card__link\">"
+          },
+          {
+            "selector": "cosmos-default-card[tag=\"Music\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/lil-yachty-red-bull-setlist-chicago\" class=\"cosmos-default-card__link\">"
+          },
+          {
+            "selector": "cosmos-default-card[tag=\"Snowboarding\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/zeb-powell-zebulon-mixtape-snowboarding-video\" class=\"cosmos-default-card__link\">"
+          },
+          {
+            "selector": "cosmos-default-card[tag=\"Speedriding\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/speedrider-valentin-delluc-mammoth-mountain\" class=\"cosmos-default-card__link\">"
+          },
+          {
+            "selector": ".WorbGrid_worb-grid__card-wrapper__8HtwA:nth-child(6) > cosmos-default-card[tag=\"Esports\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/red-bull-wings-cup-usa-national-final-2026-results-highlights\" class=\"cosmos-default-card__link\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-dialog-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-dialog-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".FraudModal_fraud-modal__kQy_5",
+            "snippet": "<div class=\"FraudModal_fraud-modal__kQy_5 FraudModal_fraud-modal--visible__5WXtj\" role=\"dialog\" aria-modal=\"true\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b1b11fa85c95",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b1b11fa85c95",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b1b11fa85c95",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b1b11fa85c95",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

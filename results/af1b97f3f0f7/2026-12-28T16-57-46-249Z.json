@@ -1,0 +1,350 @@
+{
+  "url": "https://packages.united.com/",
+  "name": "United Airlines Packages",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798477066249,
+  "date": "2026-12-28T16:57:46.249Z",
+  "runId": "2026-12-28T16-49-44-919Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 56733,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://packages.united.com/",
+    "finalUrl": "https://packages.united.com/vacationpackages/",
+    "redirect": {
+      "from": "https://packages.united.com/",
+      "to": "https://packages.united.com/vacationpackages",
+      "chain": [
+        {
+          "url": "https://packages.united.com/",
+          "status": 301
+        },
+        {
+          "url": "https://packages.united.com/vacationpackages/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 51,
+      "accessibility": 78,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 49
+    },
+    "timings": {
+      "fcp": 2002,
+      "lcp": 8455,
+      "si": 2002,
+      "tbt": 1033,
+      "tti": 23239,
+      "cls": 0.054,
+      "ttfb": 688,
+      "maxPotentialFid": 234,
+      "serverResponseTime": 387,
+      "networkRtt": 36.6,
+      "networkServerLatency": 88.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 567.5,
+      "resourceLoadDelay": 124.2,
+      "resourceLoadDuration": 133.2,
+      "elementRenderDelay": 122.4
+    },
+    "weight": {
+      "total": 3794417,
+      "requests": 108,
+      "mainDocument": 47751,
+      "byType": {
+        "total": {
+          "bytes": 3788358,
+          "requests": 105
+        },
+        "script": {
+          "bytes": 2364143,
+          "requests": 36
+        },
+        "image": {
+          "bytes": 1277214,
+          "requests": 19
+        },
+        "other": {
+          "bytes": 60101,
+          "requests": 43
+        },
+        "document": {
+          "bytes": 49692,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 35540,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 1668,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2898542,
+          "requests": 82
+        }
+      },
+      "scripts": 38,
+      "stylesheets": 2,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 17,
+      "bytes": 2902967,
+      "mainThreadMs": 488.9,
+      "top": [
+        {
+          "entity": "ctfassets.net",
+          "bytes": 1235131,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1235131
+          },
+          "typedBytes": 1235131
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 734237,
+          "mainThreadMs": 185.9,
+          "byType": {
+            "script": 734237
+          },
+          "typedBytes": 734237
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 232906,
+          "mainThreadMs": 67,
+          "byType": {
+            "script": 232886,
+            "image": 20
+          },
+          "typedBytes": 232906
+        },
+        {
+          "entity": "Forter",
+          "bytes": 226674,
+          "mainThreadMs": 109,
+          "byType": {
+            "script": 222170,
+            "other": 4504
+          },
+          "typedBytes": 226674
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 195463,
+          "mainThreadMs": 28.2,
+          "byType": {
+            "script": 132276,
+            "other": 40953,
+            "image": 22234
+          },
+          "typedBytes": 195463
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4386.3,
+      "byGroup": {
+        "scriptEvaluation": 3052.3,
+        "other": 658.5,
+        "scriptParseCompile": 346.3,
+        "garbageCollection": 138.2,
+        "styleLayout": 106.9,
+        "paintCompositeRender": 46,
+        "parseHTML": 38.1
+      },
+      "bootupMs": 3158.5,
+      "longTasks": 20,
+      "longestTaskMs": 234
+    },
+    "dom": {
+      "elements": 558,
+      "depth": 24,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 970086,
+      "unusedCssBytes": 21898,
+      "legacyJsBytes": 77899,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 826,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 612022.7905959032,
+      "poorlyCachedCount": 21
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 26,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "title": "Form elements do not have associated labels",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 859.3,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 46
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4085.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T16:57:47.438Z",
+      "runtimeMs": 9901.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7121bcf2c544cab-MSP",
+      "server": "cloudflare",
+      "x-served-by": "cache-msp11862-MSP"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "Cannot read properties of undefined (reading 'toLowerCase')"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "795801bd0c94",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gssp"
+        ],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

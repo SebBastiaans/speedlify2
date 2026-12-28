@@ -1,0 +1,322 @@
+{
+  "url": "https://crates.io/",
+  "name": "crates.io",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798479546675,
+  "date": "2026-12-28T17:39:06.675Z",
+  "runId": "2026-12-28T16-49-44-919Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 44002,
+  "error": null,
+  "variance": {
+    "min": 92,
+    "max": 95,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://crates.io/",
+    "finalUrl": "https://crates.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 94,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 918,
+      "lcp": 2845,
+      "si": 1091,
+      "tbt": 150,
+      "tti": 2845,
+      "cls": 0.001,
+      "ttfb": 618,
+      "maxPotentialFid": 140,
+      "serverResponseTime": 145,
+      "networkRtt": 0,
+      "networkServerLatency": 18
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 146.9,
+      "elementRenderDelay": 270.6
+    },
+    "weight": {
+      "total": 270278,
+      "requests": 84,
+      "mainDocument": 2718,
+      "byType": {
+        "total": {
+          "bytes": 265459,
+          "requests": 66
+        },
+        "script": {
+          "bytes": 103536,
+          "requests": 43
+        },
+        "font": {
+          "bytes": 99887,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 32800,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 24052,
+          "requests": 12
+        },
+        "document": {
+          "bytes": 2718,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 2466,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 22372,
+          "requests": 2
+        }
+      },
+      "scripts": 43,
+      "stylesheets": 12,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 22372,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "rust-lang.org",
+          "bytes": 22372,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 22372
+          },
+          "typedBytes": 22372
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1016.2,
+      "byGroup": {
+        "scriptEvaluation": 333.3,
+        "other": 320.6,
+        "styleLayout": 195.4,
+        "paintCompositeRender": 62.5,
+        "parseHTML": 59.8,
+        "garbageCollection": 39.6,
+        "scriptParseCompile": 5.1
+      },
+      "bootupMs": 316.9,
+      "longTasks": 2,
+      "longestTaskMs": 140
+    },
+    "dom": {
+      "elements": 930,
+      "depth": 12,
+      "maxChildren": 90
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 6,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 27,
+      "failingNodes": 60,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 60
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 29
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4153,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T17:39:15.635Z",
+      "runtimeMs": 7034.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.5,
+    "elementRenderDelay": 1761
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "sveltekit",
+      "name": "SvelteKit",
+      "icon": "Svelte",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "sveltekit",
+        "svelte",
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Heroku",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Heroku",
+      "via": "1.1 heroku-router, 1.1 varnish",
+      "x-served-by": "cache-dfw-kdfw8210148-DFW"
+    },
+    "violations": 60,
+    "passes": 1367,
+    "incomplete": 206,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 60,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"jira-rs-cli\"]",
+            "snippet": "<a href=\"/crates/jira-rs-cli\" class=\"box svelte-124xg1a\" aria-labelledby=\"c4-title\" aria-describedby=\"c4-subtitle c4-trailing\">"
+          },
+          {
+            "selector": "a[href$=\"jira-rs-cli-tui\"]",
+            "snippet": "<a href=\"/crates/jira-rs-cli-tui\" class=\"box svelte-124xg1a\" aria-labelledby=\"c5-title\" aria-describedby=\"c5-subtitle c5-trailing\">"
+          },
+          {
+            "selector": "a[href$=\"jira-rs-cli-core\"]",
+            "snippet": "<a href=\"/crates/jira-rs-cli-core\" class=\"box svelte-124xg1a\" aria-labelledby=\"c6-title\" aria-describedby=\"c6-subtitle c6-trailing\">"
+          },
+          {
+            "selector": "a[href$=\"jira-rs-cli-api\"]",
+            "snippet": "<a href=\"/crates/jira-rs-cli-api\" class=\"box svelte-124xg1a\" aria-labelledby=\"c7-title\" aria-describedby=\"c7-subtitle c7-trailing\">"
+          },
+          {
+            "selector": "a[href$=\"atlassian-text\"]",
+            "snippet": "<a href=\"/crates/atlassian-text\" class=\"box svelte-124xg1a\" aria-labelledby=\"c8-title\" aria-describedby=\"c8-subtitle c8-trailing\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6a0506d4c774",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "6a0506d4c774",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "6a0506d4c774",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "6a0506d4c774",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "6a0506d4c774",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
