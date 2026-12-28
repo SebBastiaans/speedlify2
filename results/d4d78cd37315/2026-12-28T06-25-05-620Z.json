@@ -1,0 +1,235 @@
+{
+  "url": "https://rs-rss.com/",
+  "name": "www.rs-rss.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798439105620,
+  "date": "2026-12-28T06:25:05.620Z",
+  "runId": "2026-12-28T06-17-26-516Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 262075,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://rs-rss.com/",
+    "finalUrl": "https://rs-rss.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1266,
+      "lcp": 1266,
+      "si": 2586,
+      "tbt": 13,
+      "tti": 2038,
+      "cls": 0,
+      "ttfb": 917,
+      "maxPotentialFid": 75,
+      "serverResponseTime": 865,
+      "networkRtt": 8.2,
+      "networkServerLatency": 348.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 916.9,
+      "elementRenderDelay": 417.4
+    },
+    "weight": {
+      "total": 167463,
+      "requests": 21,
+      "mainDocument": 12677,
+      "byType": {
+        "total": {
+          "bytes": 161996,
+          "requests": 20
+        },
+        "image": {
+          "bytes": 96894,
+          "requests": 9
+        },
+        "script": {
+          "bytes": 28749,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 16682,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 12677,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 6994,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10474,
+          "requests": 1
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 10474,
+      "mainThreadMs": 4.7,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 4.7,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 391.2,
+      "byGroup": {
+        "scriptEvaluation": 196.1,
+        "other": 118,
+        "styleLayout": 34.4,
+        "paintCompositeRender": 18.2,
+        "garbageCollection": 10.9,
+        "parseHTML": 9.5,
+        "scriptParseCompile": 4
+      },
+      "bootupMs": 174.7,
+      "longTasks": 1,
+      "longestTaskMs": 75
+    },
+    "dom": {
+      "elements": 658,
+      "depth": 10,
+      "maxChildren": 52
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 154,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 75648.07999999999,
+      "poorlyCachedCount": 12
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 16,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 10
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4165.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T06:25:06.771Z",
+      "runtimeMs": 9261.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a70e7fcea94d4f6c-ORD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8a7306bcef7e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Sun, 27 Dec 2026 14:58:49 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
