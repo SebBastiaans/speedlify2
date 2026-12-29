@@ -1,0 +1,313 @@
+{
+  "url": "https://fly.io/",
+  "name": "Fly.io",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798506786319,
+  "date": "2026-12-29T01:13:06.319Z",
+  "runId": "2026-12-29T01-04-57-415Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 80256,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 73,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://fly.io/",
+    "finalUrl": "https://fly.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 67,
+      "accessibility": 97,
+      "best-practices": 77,
+      "seo": 85,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1813,
+      "lcp": 5457,
+      "si": 2263,
+      "tbt": 469,
+      "tti": 9264,
+      "cls": 0,
+      "ttfb": 606,
+      "maxPotentialFid": 232,
+      "serverResponseTime": 10,
+      "networkRtt": 0.5,
+      "networkServerLatency": 79.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 12.3,
+      "resourceLoadDelay": 182.1,
+      "resourceLoadDuration": 21.3,
+      "elementRenderDelay": 170.9
+    },
+    "weight": {
+      "total": 1378231,
+      "requests": 44,
+      "mainDocument": 29386,
+      "byType": {
+        "total": {
+          "bytes": 1378231,
+          "requests": 40
+        },
+        "script": {
+          "bytes": 904282,
+          "requests": 8
+        },
+        "font": {
+          "bytes": 154684,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 154294,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 112083,
+          "requests": 16
+        },
+        "document": {
+          "bytes": 32882,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 20006,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 359784,
+          "requests": 6
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 1,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 342047,
+      "mainThreadMs": 62.7,
+      "top": [
+        {
+          "entity": "Stripe",
+          "bytes": 342047,
+          "mainThreadMs": 62.7,
+          "byType": {
+            "script": 342047
+          },
+          "typedBytes": 342047
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1907.9,
+      "byGroup": {
+        "scriptEvaluation": 700.8,
+        "styleLayout": 450.8,
+        "other": 418.5,
+        "scriptParseCompile": 205.6,
+        "parseHTML": 88,
+        "paintCompositeRender": 44.2
+      },
+      "bootupMs": 893.4,
+      "longTasks": 7,
+      "longestTaskMs": 232
+    },
+    "dom": {
+      "elements": 1006,
+      "depth": 15,
+      "maxChildren": 18
+    },
+    "waste": {
+      "unusedJsBytes": 574027,
+      "unusedCssBytes": 146570,
+      "legacyJsBytes": 17363,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 906,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 350347.4666666667,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 29,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 31,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 56
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2394.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-29T01:13:18.263Z",
+      "runtimeMs": 15505.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 766.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1795.4,
+    "elementRenderDelay": 882
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "fly",
+      "name": "Fly.io",
+      "icon": "Flydotio",
+      "source": "fly-request-id"
+    },
+    "headers": {
+      "fly-request-id": "01MAZNSQE45V98CDXW61PA70HP-iad",
+      "server": "Fly/4477299af (2026-12-18)",
+      "via": "1.1 fly.io"
+    },
+    "violations": 1,
+    "passes": 829,
+    "incomplete": 81,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#hero-deploy",
+            "snippet": "<a href=\"/app/sign-up\" id=\"hero-deploy\" class=\"gap-2 btn-xl btn-orange group/btn justify-center rounded-full\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "20d8ff2e058b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2c461a3e0bf2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "22f24455b74d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b21c7652a6c6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "0d2e26957d51",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
