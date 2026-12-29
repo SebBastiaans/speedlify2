@@ -1,0 +1,276 @@
+{
+  "url": "https://kompaktapp.com/",
+  "name": "kompaktapp.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798564580340,
+  "date": "2026-12-29T17:16:20.340Z",
+  "runId": "2026-12-29T17-12-58-490Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 73495,
+  "error": null,
+  "partialErrors": [
+    "NO_FCP: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)",
+    "NO_FCP: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://kompaktapp.com/",
+    "finalUrl": "https://kompaktapp.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 88,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 989,
+      "lcp": 3877,
+      "si": 1640,
+      "tbt": 103,
+      "tti": 3906,
+      "cls": 0,
+      "ttfb": 502,
+      "maxPotentialFid": 117,
+      "serverResponseTime": 153,
+      "networkRtt": 15.5,
+      "networkServerLatency": 66
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 233.6,
+      "resourceLoadDelay": 7.3,
+      "resourceLoadDuration": 879.8,
+      "elementRenderDelay": 41.2
+    },
+    "weight": {
+      "total": 629684,
+      "requests": 31,
+      "mainDocument": 9398,
+      "byType": {
+        "total": {
+          "bytes": 538613,
+          "requests": 30
+        },
+        "image": {
+          "bytes": 253642,
+          "requests": 18
+        },
+        "script": {
+          "bytes": 205701,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 57303,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 10727,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 9398,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1842,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 192555,
+          "requests": 5
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 192555,
+      "mainThreadMs": 44.4,
+      "top": [
+        {
+          "entity": "playheadapp.com",
+          "bytes": 182052,
+          "mainThreadMs": 38.6,
+          "byType": {
+            "script": 181405,
+            "other": 647
+          },
+          "typedBytes": 182052
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10503,
+          "mainThreadMs": 5.8,
+          "byType": {
+            "script": 10503
+          },
+          "typedBytes": 10503
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5097.2,
+      "byGroup": {
+        "scriptEvaluation": 4154.8,
+        "other": 503.2,
+        "styleLayout": 174.8,
+        "garbageCollection": 169,
+        "paintCompositeRender": 49.9,
+        "scriptParseCompile": 31.5,
+        "parseHTML": 14
+      },
+      "bootupMs": 4135.6,
+      "longTasks": 2,
+      "longestTaskMs": 117
+    },
+    "dom": {
+      "elements": 223,
+      "depth": 9,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 117433,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 19356,
+      "duplicatedJsBytes": 4763,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 159,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 177309.2,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 50
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4372.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-29T17:16:21.499Z",
+      "runtimeMs": 8700.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a71a75753ad4393c-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 341,
+    "incomplete": 10,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".dock",
+            "snippet": "<div class=\"dock\" aria-label=\"macOS Dock\" data-astro-cid-kmzjmlzo=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7c827d7dc1d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "7c827d7dc1d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
