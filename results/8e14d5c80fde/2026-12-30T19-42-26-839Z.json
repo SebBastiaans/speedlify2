@@ -1,0 +1,549 @@
+{
+  "url": "https://www.tsmc.com/",
+  "name": "TSMC",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798659746839,
+  "date": "2026-12-30T19:42:26.839Z",
+  "runId": "2026-12-30T19-28-30-684Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 65966,
+  "error": null,
+  "variance": {
+    "min": 70,
+    "max": 78,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.tsmc.com/",
+    "finalUrl": "https://www.tsmc.com/english",
+    "redirect": {
+      "from": "https://www.tsmc.com/",
+      "to": "https://www.tsmc.com/english",
+      "chain": [
+        {
+          "url": "https://www.tsmc.com/",
+          "status": 301
+        },
+        {
+          "url": "https://www.tsmc.com/english",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 74,
+      "accessibility": 84,
+      "best-practices": 100,
+      "seo": 83,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2277,
+      "lcp": 5727,
+      "si": 3626,
+      "tbt": 116,
+      "tti": 9830,
+      "cls": 0.021,
+      "ttfb": 627,
+      "maxPotentialFid": 132,
+      "serverResponseTime": 37,
+      "networkRtt": 0.2,
+      "networkServerLatency": 36.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 63.2,
+      "resourceLoadDelay": 10.4,
+      "resourceLoadDuration": 48,
+      "elementRenderDelay": 77.2
+    },
+    "weight": {
+      "total": 2692224,
+      "requests": 46,
+      "mainDocument": 19094,
+      "byType": {
+        "total": {
+          "bytes": 2691506,
+          "requests": 44
+        },
+        "image": {
+          "bytes": 1636463,
+          "requests": 16
+        },
+        "script": {
+          "bytes": 655256,
+          "requests": 13
+        },
+        "font": {
+          "bytes": 218736,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 160634,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 19094,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1323,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 552605,
+          "requests": 12
+        }
+      },
+      "scripts": 14,
+      "stylesheets": 6,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 552605,
+      "mainThreadMs": 73.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 307594,
+          "mainThreadMs": 69.1,
+          "byType": {
+            "script": 307594
+          },
+          "typedBytes": 307594
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 185408,
+          "mainThreadMs": 2,
+          "byType": {
+            "stylesheet": 15267,
+            "font": 170141
+          },
+          "typedBytes": 185408
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 52440,
+          "mainThreadMs": 1.2,
+          "byType": {
+            "stylesheet": 3845,
+            "font": 48595
+          },
+          "typedBytes": 52440
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 7106,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "script": 7106
+          },
+          "typedBytes": 7106
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 57,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 57
+          },
+          "typedBytes": 57
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2560.3,
+      "byGroup": {
+        "other": 796.7,
+        "scriptEvaluation": 712.3,
+        "styleLayout": 420,
+        "paintCompositeRender": 347.9,
+        "scriptParseCompile": 182.9,
+        "parseHTML": 80.3,
+        "garbageCollection": 20.1
+      },
+      "bootupMs": 835.8,
+      "longTasks": 5,
+      "longestTaskMs": 132
+    },
+    "dom": {
+      "elements": 1343,
+      "depth": 22,
+      "maxChildren": 22
+    },
+    "waste": {
+      "unusedJsBytes": 381307,
+      "unusedCssBytes": 141064,
+      "legacyJsBytes": 8057,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 3070,
+      "renderBlockingCount": 6,
+      "poorlyCachedBytes": 2734.05,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 32,
+      "failingNodes": 56,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 32
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 11
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 9
+        },
+        {
+          "id": "select-name",
+          "title": "Select elements do not have associated label elements.",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 12
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 776.9,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 28
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2946,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T19:42:45.831Z",
+      "runtimeMs": 8393.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1212.3,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 7705.9,
+    "elementRenderDelay": 14.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "5.15.4"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a72387c72e1fafef-LAX",
+      "server": "cloudflare",
+      "via": "1.1 google",
+      "x-cloud-trace-context": "b6ed3e637ea33b92594682b33a1405c5/6176545909332643864"
+    },
+    "violations": 66,
+    "passes": 1044,
+    "incomplete": 3,
+    "violationRules": 8,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 32,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#nav-mobile-toggle > .isIcon.nav-item:nth-child(2) > .lang > .select > .col-12 > .language-switcher-language-url.language-select.block-language > .content > ul[region=\"header_form\"] > .zh-hant[data-drupal-language=\"zh-hant\"][data-drupal-link-system-path=\"<front>\"] > .language-link[href$=\"chinese\"][hreflang$=\"zh-hant\"]",
+            "snippet": "<a href=\"/chinese\" class=\"language-link\" hreflang=\"zh-hant\" data-drupal-link-system-path=\"&lt;front&gt;\">繁中</a>"
+          },
+          {
+            "selector": "#nav-mobile-toggle > .isIcon.nav-item:nth-child(2) > .lang > .select > .col-12 > .language-switcher-language-url.language-select.block-language > .content > ul[region=\"header_form\"] > .zh-hans[data-drupal-language=\"zh-hans\"][data-drupal-link-system-path=\"<front>\"] > .language-link[href$=\"schinese\"][hreflang$=\"zh-hans\"]",
+            "snippet": "<a href=\"/schinese\" class=\"language-link\" hreflang=\"zh-hans\" data-drupal-link-system-path=\"&lt;front&gt;\">简中</a>"
+          },
+          {
+            "selector": "#nav-mobile-toggle > .isIcon.nav-item:nth-child(2) > .lang > .select > .col-12 > .language-switcher-language-url.language-select.block-language > .content > ul[region=\"header_form\"] > .ja[data-drupal-language=\"ja\"][data-drupal-link-system-path=\"<front>\"] > .language-link[href$=\"japanese\"][hreflang=\"ja\"]",
+            "snippet": "<a href=\"/japanese\" class=\"language-link\" hreflang=\"ja\" data-drupal-link-system-path=\"&lt;front&gt;\">日本語</a>"
+          },
+          {
+            "selector": ".linkList > a:nth-child(1) > .date",
+            "snippet": "<span class=\"date\">(2026/12/17)</span>"
+          },
+          {
+            "selector": "a:nth-child(2) > .date",
+            "snippet": "<span class=\"date\">(2026/12/10)</span>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 15,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".under-banner-wrapper",
+            "snippet": "<div class=\"under-banner-wrapper py-5 mb-8\">"
+          },
+          {
+            "selector": ".fullWidthBannerWithContext > .container",
+            "snippet": "<div class=\"container\">"
+          },
+          {
+            "selector": ".careerForm-item:nth-child(2)",
+            "snippet": "<div class=\"careerForm-item\">"
+          },
+          {
+            "selector": ".careerForm-item:nth-child(3)",
+            "snippet": "<div class=\"careerForm-item\">"
+          },
+          {
+            "selector": ".careerForm-item:nth-child(6)",
+            "snippet": "<div class=\"careerForm-item\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 11,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#nav-searchBtn-mobile",
+            "snippet": "<a id=\"nav-searchBtn-mobile\" class=\"nav-link dropdown-toggle\" href=\"#\" role=\"button\" gtag=\"Header-search_icon\"> <i class=\"fas fa-search\"></i> </a>"
+          },
+          {
+            "selector": ".img[data-label_content=\"Sustainability Report\"][data-category_type=\"Img-Box\"]",
+            "snippet": "<a class=\"img ga-tag\" href=\"https://esg.tsmc.com...\" style=\"background-image:url...\" data-category_type=\"Img-Box\" data-category_area=\"Related-Information\" data-label_content=\"Sustainability Repor...\"…"
+          },
+          {
+            "selector": ".swiper-slide-next.swiper-slide.field__item > .imgBox > .img.ga-tag[data-category_type=\"Img-Box\"]",
+            "snippet": "<a class=\"img ga-tag\" href=\"https://www.tsmc.com...\" style=\"background-image:url...\" data-category_type=\"Img-Box\" data-category_area=\"Related-Information\" data-label_content=\"38th Taiwan Continuo...\"…"
+          },
+          {
+            "selector": ".img[data-label_content=\"TSMC Charity Foundation\"][data-category_type=\"Img-Box\"]",
+            "snippet": "<a class=\"img ga-tag\" href=\"/english/aboutTSMC/tsmc_charity\" style=\"background-image:url(/sites/dcom/2020-08/icharity.jpg);\" data-category_type=\"Img-Box\" data-category_area=\"Related-Information\" data…"
+          },
+          {
+            "selector": ".swiper-slide.field__item:nth-child(4) > .imgBox > .img.ga-tag[data-category_type=\"Img-Box\"]",
+            "snippet": "<a class=\"img ga-tag\" href=\"/english/aboutTSMC/t...\" style=\"background-image:url...\" data-category_type=\"Img-Box\" data-category_area=\"Related-Information\" data-label_content=\"TSMC Education and C...\"…"
+          }
+        ]
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Select element must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#location",
+            "snippet": "<select id=\"location\" name=\"location\" class=\"customSelect\" data-location=\"data-location\" style=\"\">"
+          },
+          {
+            "selector": "#jobField",
+            "snippet": "<select id=\"jobField\" name=\"jobfield\" class=\"customSelect\" data-job-field=\"data-job-field\">"
+          },
+          {
+            "selector": "#careerSectionInput",
+            "snippet": "<select id=\"careerSectionInput\" name=\"careerSectionInput\" class=\"customSelect\" data-career-section=\"data-career-section\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#nav_main",
+            "snippet": "<nav id=\"nav_main\" class=\"navbar navbar-expand-lg navbar-light bg-white\">"
+          },
+          {
+            "selector": ".highlighted > aside",
+            "snippet": "<aside class=\"container-fluid section clearfix\" role=\"complementary\"> <div data-drupal-messages-fallback=\"\" class=\"hidden\"></div> </aside>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".swiper-slide-active.swiper-slide.field__item > .card-body > h5",
+            "snippet": "<h5 class=\"card-title\">Sustainability Report</h5>"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[alt=\"tsmc-online\"]",
+            "snippet": "<img loading=\"lazy\" src=\"/sites/dcom/2020-02/shortcut_tsmcOnline_120x120.png\" width=\"120\" height=\"120\" alt=\"tsmc-online\" typeof=\"foaf:Image\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl...\" class=\" js\" data-once=\"drupal-dialog-deprec...\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8ce2b2d8d4f2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8496",
+          "cf-cache-status": "HIT",
+          "last-modified": "Wed, 30 Dec 2026 17:21:11 GMT"
+        }
+      },
+      {
+        "hash": "8ce2b2d8d4f2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8505",
+          "cf-cache-status": "HIT",
+          "last-modified": "Wed, 30 Dec 2026 17:21:11 GMT"
+        }
+      },
+      {
+        "hash": "8ce2b2d8d4f2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8514",
+          "cf-cache-status": "HIT",
+          "last-modified": "Wed, 30 Dec 2026 17:21:11 GMT"
+        }
+      },
+      {
+        "hash": "8ce2b2d8d4f2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8523",
+          "cf-cache-status": "HIT",
+          "last-modified": "Wed, 30 Dec 2026 17:21:11 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
