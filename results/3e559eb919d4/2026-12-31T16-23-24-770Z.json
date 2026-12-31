@@ -1,0 +1,331 @@
+{
+  "url": "https://balordi.es/",
+  "name": "balordi.es",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798734204770,
+  "date": "2026-12-31T16:23:24.770Z",
+  "runId": "2026-12-31T16-22-57-725Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25504,
+  "error": null,
+  "variance": {
+    "min": 98,
+    "max": 99,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://balordi.es/",
+    "finalUrl": "https://balordi.es/en/",
+    "redirect": {
+      "from": "https://balordi.es/",
+      "to": "https://balordi.es/en",
+      "chain": [
+        {
+          "url": "https://balordi.es/",
+          "status": 200
+        },
+        {
+          "url": "https://balordi.es/en/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1734,
+      "lcp": 1734,
+      "si": 1734,
+      "tbt": 81,
+      "tti": 4716,
+      "cls": 0.002,
+      "ttfb": 488,
+      "maxPotentialFid": 148,
+      "serverResponseTime": 64,
+      "networkRtt": 0,
+      "networkServerLatency": 38.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 67.2,
+      "elementRenderDelay": 84.1
+    },
+    "weight": {
+      "total": 639685,
+      "requests": 34,
+      "mainDocument": 170927,
+      "byType": {
+        "total": {
+          "bytes": 637467,
+          "requests": 24
+        },
+        "script": {
+          "bytes": 223363,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 171793,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 159200,
+          "requests": 6
+        },
+        "font": {
+          "bytes": 71846,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 8205,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 3060,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 213669,
+          "requests": 3
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 2,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 213669,
+      "mainThreadMs": 75,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 203323,
+          "mainThreadMs": 67,
+          "byType": {
+            "script": 203323
+          },
+          "typedBytes": 203323
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10346,
+          "mainThreadMs": 8,
+          "byType": {
+            "script": 10346
+          },
+          "typedBytes": 10346
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 862.4,
+      "byGroup": {
+        "scriptEvaluation": 332.4,
+        "other": 262,
+        "styleLayout": 155.7,
+        "scriptParseCompile": 45.6,
+        "paintCompositeRender": 39.3,
+        "parseHTML": 27.4
+      },
+      "bootupMs": 323.3,
+      "longTasks": 2,
+      "longestTaskMs": 148
+    },
+    "dom": {
+      "elements": 442,
+      "depth": 12,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 85796,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10351,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 4443.204703703705,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 5
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 788.4,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 34
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2545,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T16:23:42.162Z",
+      "runtimeMs": 7326.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a72aa1803b87dfe0-SEA",
+      "server": "cloudflare"
+    },
+    "violations": 6,
+    "passes": 695,
+    "incomplete": 11,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".bg-\\[hsl\\(40_40\\%_90\\%\\)\\] > .p-7.md\\:p-8.flex-grow > .tracking-\\[0\\.2em\\].text-\\[hsl\\(var\\(--accent\\)\\)\\].mb-2",
+            "snippet": "<span class=\"text-[hsl(var(--accent))] font-body text-xs tracking-[0.2em] uppercase mb-2\">The Name</span>"
+          },
+          {
+            "selector": ".bg-\\[\\#00704a\\] > .p-7.md\\:p-8.flex-grow > .tracking-\\[0\\.2em\\].text-\\[hsl\\(var\\(--accent\\)\\)\\].mb-2",
+            "snippet": "<span class=\"text-[hsl(var(--accent))] font-body text-xs tracking-[0.2em] uppercase mb-2\">Our Story</span>"
+          },
+          {
+            "selector": ".text-white\\/75",
+            "snippet": "<p class=\"font-body text-white/75 text-base leading-relaxed mb-6\">Two Italians left their corporate jobs to make the best meatballs in Barcelona. No plan. No safety net. Just a lot of passion — and a…"
+          },
+          {
+            "selector": ".mt-auto",
+            "snippet": "<a href=\"/en/our-story/\" class=\"mt-auto inline-flex items-center gap-2 text-[hsl(var(--accent))] font-body font-bold text-sm hover:gap-3 transition-all duration-200\">"
+          },
+          {
+            "selector": ".text-white\\/60",
+            "snippet": "<p class=\"text-white/60 font-body text-xs text-center max-w-[200px]\" data-astro-cid-ouamjn2i=\"\">Handmade Italian polpette in the heart of Barcelona.</p>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".md\\:justify-start",
+            "snippet": "<nav class=\"flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-1 md:flex-1\" data-astro-cid-ouamjn2i=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "ed17e2805f9a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "ed17e2805f9a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "ed17e2805f9a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
