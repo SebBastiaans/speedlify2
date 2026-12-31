@@ -1,0 +1,390 @@
+{
+  "url": "https://ed.ponce.info/",
+  "name": "erickdavid.net",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798704831214,
+  "date": "2026-12-31T08:13:51.214Z",
+  "runId": "2026-12-31T07-56-18-377Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27728,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://ed.ponce.info/",
+    "finalUrl": "https://ed.ponce.info/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 87,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1333,
+      "lcp": 2035,
+      "si": 2382,
+      "tbt": 15,
+      "tti": 2035,
+      "cls": 0.019,
+      "ttfb": 739,
+      "maxPotentialFid": 65,
+      "serverResponseTime": 425,
+      "networkRtt": 33.2,
+      "networkServerLatency": 642.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 571.5,
+      "elementRenderDelay": 365.1
+    },
+    "weight": {
+      "total": 895627,
+      "requests": 70,
+      "mainDocument": 61549,
+      "byType": {
+        "total": {
+          "bytes": 894679,
+          "requests": 62
+        },
+        "media": {
+          "bytes": 679569,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 134404,
+          "requests": 49
+        },
+        "document": {
+          "bytes": 61549,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 9765,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 7099,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 2293,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 820512,
+          "requests": 53
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 4,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 820512,
+      "mainThreadMs": 3.8,
+      "top": [
+        {
+          "entity": "sanity.io",
+          "bytes": 813973,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 134404,
+            "media": 679569
+          },
+          "typedBytes": 813973
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 6539,
+          "mainThreadMs": 3.8,
+          "byType": {
+            "script": 5537,
+            "other": 1002
+          },
+          "typedBytes": 6539
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1011.7,
+      "byGroup": {
+        "styleLayout": 411.9,
+        "other": 385.9,
+        "scriptEvaluation": 90.6,
+        "paintCompositeRender": 61,
+        "parseHTML": 52.5,
+        "garbageCollection": 5.4,
+        "scriptParseCompile": 4.5
+      },
+      "bootupMs": 69.9,
+      "longTasks": 1,
+      "longestTaskMs": 65
+    },
+    "dom": {
+      "elements": 2280,
+      "depth": 10,
+      "maxChildren": 52
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 28,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 41
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3382,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T08:13:52.415Z",
+      "runtimeMs": 9765.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "3.1.6",
+      "source": "meta",
+      "raw": "Eleventy v3.1.6"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v3.1.6"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB5JKZMBW1KT9EJQSSJF6N8N"
+    },
+    "violations": 9,
+    "passes": 2986,
+    "incomplete": 17,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h2",
+            "snippet": "<h2 class=\"header__subtitle\">Graphic Designer, Web Developer</h2>"
+          },
+          {
+            "selector": "a[href$=\"listening/\"]",
+            "snippet": "<a href=\"/listening/\" class=\"navigation__link\">Listening</a>"
+          },
+          {
+            "selector": "a[href$=\"contact/\"]",
+            "snippet": "<a href=\"/contact/\" class=\"navigation__link\">Contact</a>"
+          },
+          {
+            "selector": "a[href$=\"about/\"]",
+            "snippet": "<a href=\"/about/\" class=\"navigation__link\">About</a>"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#supercontinente > .projects__blocks.blocks > block-project-header > label",
+            "snippet": "<label for=\"toggle-mobile-info\" title=\"Toggle between information and images\" class=\"project-header__toggle\" tabindex=\"0\" role=\"button\">Toggle between information and images</label>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-banner-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Banner landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-banner-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#supercontinente > .projects__blocks.blocks > block-project-header",
+            "snippet": "<block-project-header role=\"banner\" class=\"blocks__block\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-banner",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one banner landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "header",
+            "snippet": "<header class=\"header\"> <h1 class=\"header__title\"> <span title=\"ED PON-seh\">Ed Ponce</span> </h1> <h2 class=\"header__subtitle\">Graphic Designer, Web Developer</h2> </header>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "header",
+            "snippet": "<header class=\"header\"> <h1 class=\"header__title\"> <span title=\"ED PON-seh\">Ed Ponce</span> </h1> <h2 class=\"header__subtitle\">Graphic Designer, Web Developer</h2> </header>"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "45466a4a6721",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"f5d971309121dc27aad6bcbd85bc988d-ssl\""
+        }
+      },
+      {
+        "hash": "45466a4a6721",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535991",
+          "etag": "W/\"f5d971309121dc27aad6bcbd85bc988d-ssl\""
+        }
+      },
+      {
+        "hash": "45466a4a6721",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535983",
+          "etag": "W/\"f5d971309121dc27aad6bcbd85bc988d-ssl\""
+        }
+      },
+      {
+        "hash": "45466a4a6721",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535977",
+          "etag": "W/\"f5d971309121dc27aad6bcbd85bc988d-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
