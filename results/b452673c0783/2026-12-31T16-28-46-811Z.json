@@ -1,0 +1,472 @@
+{
+  "url": "https://dayofthedead.holiday/",
+  "name": "dayofthedead.holiday",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798734526811,
+  "date": "2026-12-31T16:28:46.811Z",
+  "runId": "2026-12-31T16-22-58-161Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 226342,
+  "error": null,
+  "variance": {
+    "min": 35,
+    "max": 36,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://dayofthedead.holiday/",
+    "finalUrl": "https://dayofthedead.holiday/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 36,
+      "accessibility": 94,
+      "best-practices": 54,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1749,
+      "lcp": 19981,
+      "si": 9640,
+      "tbt": 2839,
+      "tti": 35199,
+      "cls": 0.039,
+      "ttfb": 650,
+      "maxPotentialFid": 948,
+      "serverResponseTime": 118,
+      "networkRtt": 196.6,
+      "networkServerLatency": 695.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 119.9,
+      "resourceLoadDelay": 8.3,
+      "resourceLoadDuration": 52.1,
+      "elementRenderDelay": 1206.5
+    },
+    "weight": {
+      "total": 5176695,
+      "requests": 730,
+      "mainDocument": 17745,
+      "byType": {
+        "total": {
+          "bytes": 5176695,
+          "requests": 718
+        },
+        "script": {
+          "bytes": 2312409,
+          "requests": 89
+        },
+        "other": {
+          "bytes": 1818223,
+          "requests": 332
+        },
+        "image": {
+          "bytes": 502002,
+          "requests": 199
+        },
+        "font": {
+          "bytes": 286084,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 237080,
+          "requests": 80
+        },
+        "stylesheet": {
+          "bytes": 20897,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4531847,
+          "requests": 695
+        }
+      },
+      "scripts": 90,
+      "stylesheets": 8,
+      "fonts": 10
+    },
+    "thirdParty": {
+      "count": 31,
+      "bytes": 2585697,
+      "mainThreadMs": 1119.2,
+      "top": [
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 1205303,
+          "mainThreadMs": 464.5,
+          "byType": {
+            "script": 1165890,
+            "other": 39413
+          },
+          "typedBytes": 1205303
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 307027,
+          "mainThreadMs": 73.1,
+          "byType": {
+            "script": 307027
+          },
+          "typedBytes": 307027
+        },
+        {
+          "entity": "adtrafficquality.google",
+          "bytes": 289915,
+          "mainThreadMs": 176.2,
+          "byType": {
+            "script": 190767,
+            "other": 99029,
+            "image": 119
+          },
+          "typedBytes": 289915
+        },
+        {
+          "entity": "confiant-integrations.net",
+          "bytes": 161876,
+          "mainThreadMs": 71.9,
+          "byType": {
+            "script": 161876
+          },
+          "typedBytes": 161876
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 142999,
+          "mainThreadMs": 4.2,
+          "byType": {
+            "stylesheet": 14679,
+            "font": 128320
+          },
+          "typedBytes": 142999
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 20855.3,
+      "byGroup": {
+        "scriptEvaluation": 10946.4,
+        "other": 6659.4,
+        "paintCompositeRender": 1323.3,
+        "styleLayout": 868.7,
+        "scriptParseCompile": 623,
+        "garbageCollection": 293.3,
+        "parseHTML": 141.1
+      },
+      "bootupMs": 11251.7,
+      "longTasks": 20,
+      "longestTaskMs": 948
+    },
+    "dom": {
+      "elements": 879,
+      "depth": 15,
+      "maxChildren": 36
+    },
+    "waste": {
+      "unusedJsBytes": 1934647,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 297513.9953606843,
+      "poorlyCachedCount": 78
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 28,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 216
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 64
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2969,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T16:30:02.149Z",
+      "runtimeMs": 30077
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a72aab2e7b0015b2-SJC",
+      "server": "cloudflare"
+    },
+    "violations": 52,
+    "passes": 1535,
+    "incomplete": 42,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 36,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead728x90FL_1_0 >>> ins[data-ad-client=\"ca-pub-6022628118304495\"]",
+            "snippet": "<ins class=\"adsbygoogle\" style=\"display:inline-block;width:320px;height:50px\" data-ad-client=\"ca-pub-6022628118304495\" data-ad-slot=\"9304261258\" data-page-url=\"https://dayofthedead.holiday/\" data-ads…"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead728x90FS_1_0 >>> ins[data-ad-client=\"ca-pub-6022628118304495\"]",
+            "snippet": "<ins class=\"adsbygoogle\" style=\"display:inline-block;width:320px;height:50px\" data-ad-client=\"ca-pub-6022628118304495\" data-ad-slot=\"9304261258\" data-page-url=\"https://dayofthedead.holiday/\" data-ads…"
+          },
+          {
+            "selector": ".content-block > .mb-120",
+            "snippet": "<h2 class=\"offset-heading mb-120\"><span>One time a year, </span><span>our departed come back </span><span class=\"c-gold\">to celebrate with us</span></h2>"
+          },
+          {
+            "selector": ".first",
+            "snippet": "<div class=\"content-block-row first\">"
+          },
+          {
+            "selector": "#marker",
+            "snippet": "<div id=\"marker\" class=\"content-block-row second\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead728x90FS_2_0 >>> #aswift_1 >>> .ns-3rk8f-e-14",
+            "snippet": "<a class=\"ns-3rk8f-e-14\" data-asoch-targets=\"ad0,ochUrl\" dir=\"auto\" href=\"https://www.googlead...\" target=\"_top\">"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead300x250FL_1_0 >>> #aswift_1 >>> .ns-jrwoc-e-14",
+            "snippet": "<a class=\"ns-jrwoc-e-14\" data-asoch-targets=\"ad0,ochUrl\" dir=\"auto\" href=\"https://www.googlead...\" target=\"_top\">"
+          },
+          {
+            "selector": ".link-callout[href$=\"sugar-skull/\"] > .c-white.fw-bold",
+            "snippet": "<p class=\"c-white fw-bold\">Sugar Skull art, coloring pages, and more!</p>"
+          },
+          {
+            "selector": "a[href$=\"the-ofrenda\"] > .c-white.fw-bold",
+            "snippet": "<p class=\"c-white fw-bold\">Learn how to make an Ofrenda</p>"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead300x250FL_2_0 >>> #aswift_1 >>> .ns-e2382-e-14",
+            "snippet": "<a class=\"ns-e2382-e-14\" data-asoch-targets=\"ad0,ochUrl\" dir=\"auto\" href=\"https://www.googlead...\" target=\"_top\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-command-name",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "ARIA commands must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead728x90FS_2_0 >>> #aswift_1 >>> #cbb",
+            "snippet": "<div id=\"cbb\" class=\"cbb\" tabindex=\"0\" role=\"button\">"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead300x250FL_1_0 >>> #aswift_1 >>> #cbb",
+            "snippet": "<div id=\"cbb\" class=\"cbb\" tabindex=\"0\" role=\"button\">"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead300x250FL_2_0 >>> #aswift_1 >>> #cbb",
+            "snippet": "<div id=\"cbb\" class=\"cbb\" tabindex=\"0\" role=\"button\">"
+          }
+        ]
+      },
+      {
+        "id": "avoid-inline-spacing",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Inline text spacing must be adjustable with custom stylesheets",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/avoid-inline-spacing?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead728x90FL_1_0 >>> .goog-rtopics",
+            "snippet": "<div class=\"goog-rtopics\" aria-label=\"These are topics rel...\" tabindex=\"0\" style=\"color-scheme: initia...\">"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead728x90FS_1_0 >>> .goog-rtopics",
+            "snippet": "<div class=\"goog-rtopics\" aria-label=\"These are topics rel...\" tabindex=\"0\" style=\"color-scheme: initia...\">"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/124067137\\,22679194194\\/dayofthedead728x90FS_3_0 >>> .goog-rtopics",
+            "snippet": "<div class=\"goog-rtopics\" aria-label=\"These are topics rel...\" tabindex=\"0\" style=\"color-scheme: initia...\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".h5",
+            "snippet": "<h5 class=\"h5 animate c-gold astro-AIJEIVNE\" style=\"opacity: 1; transform: translateY(0px);\">Dia de los muertos</h5>"
+          },
+          {
+            "selector": "h6",
+            "snippet": "<h6 class=\"mb-20 c-gold\">A dedication to the deceased</h6>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "569af9666fa2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "EXPIRED",
+          "last-modified": "Thu, 31 Dec 2026 16:28:48 GMT"
+        }
+      },
+      {
+        "hash": "569af9666fa2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "EXPIRED",
+          "last-modified": "Thu, 31 Dec 2026 16:29:30 GMT"
+        }
+      },
+      {
+        "hash": "569af9666fa2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "EXPIRED",
+          "last-modified": "Thu, 31 Dec 2026 16:30:02 GMT"
+        }
+      },
+      {
+        "hash": "569af9666fa2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "EXPIRED",
+          "last-modified": "Thu, 31 Dec 2026 16:30:25 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
