@@ -1,0 +1,340 @@
+{
+  "url": "http://themade.org/",
+  "name": "themade.org",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798734194880,
+  "date": "2026-12-31T16:23:14.880Z",
+  "runId": "2026-12-31T16-23-06-759Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 34175,
+  "error": null,
+  "variance": {
+    "min": 62,
+    "max": 71,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "http://themade.org/",
+    "finalUrl": "https://themade.org/en/",
+    "redirect": {
+      "from": "http://themade.org/",
+      "to": "https://themade.org/en",
+      "chain": [
+        {
+          "url": "http://themade.org/",
+          "status": 307
+        },
+        {
+          "url": "https://themade.org/",
+          "status": 302
+        },
+        {
+          "url": "https://themade.org/en",
+          "status": 307
+        },
+        {
+          "url": "https://themade.org/en/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        307,
+        302,
+        307
+      ],
+      "change": "scheme+path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 3
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 71,
+      "accessibility": 88,
+      "best-practices": 59,
+      "seo": 100,
+      "agentic-browsing": 42
+    },
+    "timings": {
+      "fcp": 2027,
+      "lcp": 5906,
+      "si": 2027,
+      "tbt": 143,
+      "tti": 5906,
+      "cls": 0.125,
+      "ttfb": 467,
+      "maxPotentialFid": 167,
+      "serverResponseTime": 18,
+      "networkRtt": 3.3,
+      "networkServerLatency": 28.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 83,
+      "resourceLoadDelay": 120.3,
+      "resourceLoadDuration": 11.1,
+      "elementRenderDelay": 31.3
+    },
+    "weight": {
+      "total": 2336617,
+      "requests": 59,
+      "mainDocument": 14141,
+      "byType": {
+        "total": {
+          "bytes": 2336617,
+          "requests": 59
+        },
+        "image": {
+          "bytes": 2062990,
+          "requests": 46
+        },
+        "script": {
+          "bytes": 202865,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 35356,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 19993,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 14141,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1272,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2295597,
+          "requests": 50
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 3,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 2295638,
+      "mainThreadMs": 62.6,
+      "top": [
+        {
+          "entity": "ctfassets.net",
+          "bytes": 2055829,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2055829
+          },
+          "typedBytes": 2055829
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 199762,
+          "mainThreadMs": 61.5,
+          "byType": {
+            "script": 199762
+          },
+          "typedBytes": 199762
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 36839,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 1483,
+            "font": 35356
+          },
+          "typedBytes": 36839
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 3103,
+          "mainThreadMs": 0.7,
+          "byType": {
+            "script": 3103
+          },
+          "typedBytes": 3103
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 105,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 64,
+            "other": 41
+          },
+          "typedBytes": 105
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 919.3,
+      "byGroup": {
+        "other": 374.7,
+        "scriptEvaluation": 262.9,
+        "styleLayout": 164.5,
+        "paintCompositeRender": 41.9,
+        "scriptParseCompile": 33,
+        "parseHTML": 24.7,
+        "garbageCollection": 17.6
+      },
+      "bootupMs": 289.8,
+      "longTasks": 2,
+      "longestTaskMs": 167
+    },
+    "dom": {
+      "elements": 394,
+      "depth": 13,
+      "maxChildren": 28
+    },
+    "waste": {
+      "unusedJsBytes": 67412,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 779,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 26,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "is-on-https",
+          "title": "Does not use HTTPS",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 0,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1097.5,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 24
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3542,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T16:23:36.586Z",
+      "runtimeMs": 8178.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Access denied | themade.org used Cloudflare to restrict access | themade.org | Cloudflare",
+    "host": null,
+    "headers": {},
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "64961d03cebf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "64961d03cebf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "64961d03cebf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
