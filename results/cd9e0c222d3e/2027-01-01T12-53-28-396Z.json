@@ -1,0 +1,385 @@
+{
+  "url": "https://roadmap.sh/",
+  "name": "roadmap.sh",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798808008396,
+  "date": "2027-01-01T12:53:28.396Z",
+  "runId": "2027-01-01T12-45-03-860Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 31809,
+  "error": null,
+  "variance": {
+    "min": 70,
+    "max": 74,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://roadmap.sh/",
+    "finalUrl": "https://roadmap.sh/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 71,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 1649,
+      "lcp": 9421,
+      "si": 2164,
+      "tbt": 202,
+      "tti": 9757,
+      "cls": 0,
+      "ttfb": 680,
+      "maxPotentialFid": 132,
+      "serverResponseTime": 19,
+      "networkRtt": 35,
+      "networkServerLatency": 80.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 142.1,
+      "elementRenderDelay": 595
+    },
+    "weight": {
+      "total": 1789072,
+      "requests": 193,
+      "mainDocument": 111648,
+      "byType": {
+        "total": {
+          "bytes": 1787535,
+          "requests": 192
+        },
+        "script": {
+          "bytes": 1281077,
+          "requests": 172
+        },
+        "image": {
+          "bytes": 300478,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 111648,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 55506,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 38826,
+          "requests": 14
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 654445,
+          "requests": 18
+        }
+      },
+      "scripts": 172,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 654466,
+      "mainThreadMs": 100.3,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 317561,
+          "mainThreadMs": 59.7,
+          "byType": {
+            "script": 317561
+          },
+          "typedBytes": 317561
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 305929,
+          "mainThreadMs": 32.6,
+          "byType": {
+            "script": 281556,
+            "other": 24373
+          },
+          "typedBytes": 305929
+        },
+        {
+          "entity": "cdn-cookieyes.com",
+          "bytes": 29262,
+          "mainThreadMs": 7.7,
+          "byType": {
+            "script": 18251,
+            "other": 10016,
+            "image": 995
+          },
+          "typedBytes": 29262
+        },
+        {
+          "entity": "Clarity",
+          "bytes": 902,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "script": 902
+          },
+          "typedBytes": 902
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 553,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 553
+          },
+          "typedBytes": 553
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2148.3,
+      "byGroup": {
+        "scriptEvaluation": 1028.4,
+        "other": 651.5,
+        "styleLayout": 205,
+        "scriptParseCompile": 110.3,
+        "parseHTML": 70.3,
+        "garbageCollection": 47.3,
+        "paintCompositeRender": 35.3
+      },
+      "bootupMs": 1070.2,
+      "longTasks": 11,
+      "longestTaskMs": 132
+    },
+    "dom": {
+      "elements": 1766,
+      "depth": 19,
+      "maxChildren": 62
+    },
+    "waste": {
+      "unusedJsBytes": 564801,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 159,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 36427,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 30,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "svg-img-alt",
+          "title": "SVG elements with an `img` role do not have an accessible text alternative",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 6
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 53
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3907,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T12:53:29.574Z",
+      "runtimeMs": 10860.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "reactrouter",
+      "name": "React Router",
+      "icon": "Reactrouter",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "reactrouter",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx",
+      "via": "1.1 e559e4e8a6ea7c3cef10d0694fa22758.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "HgH4ETrP-iJxJ3wEVDa23pen3yne-ezUtbmvSQvgw-pI885r13TTHQ=="
+    },
+    "violations": 46,
+    "passes": 2399,
+    "incomplete": 29,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 44,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".border-t.sm\\:text-center.py-6:nth-child(2) > .max-w-\\[650px\\]\\!.page-container > .text-2xl.sm\\:text-5xl.font-bold",
+            "snippet": "<p class=\"text-2xl font-bold sm:text-5xl\"><img src=\"/img/gifs/rocket.gif\" alt=\"Rocket\" class=\"mr-2 hidden h-12 w-12 sm:inline\">Actively Maintained</p>"
+          },
+          {
+            "selector": ".mb-2",
+            "snippet": "<p class=\"mt-1 mb-2 text-sm leading-relaxed text-gray-600 sm:my-5 sm:text-lg\">We are always improving our content, adding new resources and adding features to enhance your learning experience.</p>"
+          },
+          {
+            "selector": ".relative:nth-child(1) > .items-start.sm\\:flex-row.sm\\:items-center > .pr-0.text-right.sm\\:w-\\[120px\\]",
+            "snippet": "<span class=\"shrink-0 pr-0 text-right text-sm tracking-wide text-gray-500 sm:w-[120px] sm:pr-4\">30 Nov, 2026</span>"
+          },
+          {
+            "selector": ".relative:nth-child(1) > .items-start.sm\\:flex-row.sm\\:items-center > .text-balance.sm\\:pl-8.text-gray-900",
+            "snippet": "<span class=\"text-base font-medium text-balance text-gray-900 sm:pl-8\">Courses, New Roadmaps, and a Website Revamp</span>"
+          },
+          {
+            "selector": ".relative:nth-child(2) > .items-start.sm\\:flex-row.sm\\:items-center > .pr-0.text-right.sm\\:w-\\[120px\\]",
+            "snippet": "<span class=\"shrink-0 pr-0 text-right text-sm tracking-wide text-gray-500 sm:w-[120px] sm:pr-4\">26 Oct, 2026</span>"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport-large",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Users should be able to zoom and scale the text up to 500%",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, user-scalable=yes, initial-scale=1.0, maximum-scale=3.0, minimum-scale=1.0\">"
+          }
+        ]
+      },
+      {
+        "id": "svg-img-alt",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<svg> elements with an img or image role must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "svg[role=\"img\"]",
+            "snippet": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" height=\"24\" width=\"24\" class=\"inline-block h-5 w-5 fill-current\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "68f50022b666",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "39150",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "68f50022b666",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "39161",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "68f50022b666",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "39171",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "68f50022b666",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "39179",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

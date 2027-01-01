@@ -1,0 +1,293 @@
+{
+  "url": "https://nordvpn.org/",
+  "name": "nordvpn.org",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798807626075,
+  "date": "2027-01-01T12:47:06.075Z",
+  "runId": "2027-01-01T12-45-03-860Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 28223,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 88,
+    "spread": 14,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://nordvpn.org/",
+    "finalUrl": "https://nordvpn.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 88,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1825,
+      "lcp": 3763,
+      "si": 1825,
+      "tbt": 53,
+      "tti": 4799,
+      "cls": 0,
+      "ttfb": 613,
+      "maxPotentialFid": 139,
+      "serverResponseTime": 10,
+      "networkRtt": 0.3,
+      "networkServerLatency": 58.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 11.7,
+      "resourceLoadDelay": 155.8,
+      "resourceLoadDuration": 55.4,
+      "elementRenderDelay": 20
+    },
+    "weight": {
+      "total": 852990,
+      "requests": 63,
+      "mainDocument": 68100,
+      "byType": {
+        "total": {
+          "bytes": 852990,
+          "requests": 63
+        },
+        "script": {
+          "bytes": 506304,
+          "requests": 39
+        },
+        "font": {
+          "bytes": 145040,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 90429,
+          "requests": 11
+        },
+        "document": {
+          "bytes": 68100,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 39782,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 3335,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 483721,
+          "requests": 23
+        }
+      },
+      "scripts": 39,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 483721,
+      "mainThreadMs": 80.7,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 316930,
+          "mainThreadMs": 72.6,
+          "byType": {
+            "script": 316930
+          },
+          "typedBytes": 316930
+        },
+        {
+          "entity": "nordcdn.com",
+          "bytes": 165889,
+          "mainThreadMs": 8.1,
+          "byType": {
+            "script": 70567,
+            "stylesheet": 2460,
+            "image": 90429,
+            "other": 2433
+          },
+          "typedBytes": 165889
+        },
+        {
+          "entity": "nordvpn.com",
+          "bytes": 902,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 902
+          },
+          "typedBytes": 902
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1361,
+      "byGroup": {
+        "scriptEvaluation": 567,
+        "other": 400.6,
+        "styleLayout": 194.8,
+        "parseHTML": 63.2,
+        "scriptParseCompile": 61.1,
+        "paintCompositeRender": 47.5,
+        "garbageCollection": 26.7
+      },
+      "bootupMs": 521,
+      "longTasks": 3,
+      "longestTaskMs": 139
+    },
+    "dom": {
+      "elements": 2156,
+      "depth": 29,
+      "maxChildren": 22
+    },
+    "waste": {
+      "unusedJsBytes": 189919,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 763,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 69033.52368981481,
+      "poorlyCachedCount": 16
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 27,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 52
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3859.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T12:47:16.139Z",
+      "runtimeMs": 8510.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "solid"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a731a2131d86a1f4-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 1692,
+    "incomplete": 4,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "83478c0a7a97",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "83478c0a7a97",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "83478c0a7a97",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "83478c0a7a97",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
