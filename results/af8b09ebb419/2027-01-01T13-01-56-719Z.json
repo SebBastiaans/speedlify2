@@ -1,0 +1,358 @@
+{
+  "url": "https://work.optidata.com/",
+  "name": "work.optidata.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798808516719,
+  "date": "2027-01-01T13:01:56.719Z",
+  "runId": "2027-01-01T12-45-09-144Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 36079,
+  "error": null,
+  "variance": {
+    "min": 69,
+    "max": 72,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://work.optidata.com/",
+    "finalUrl": "https://work.optidata.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 72,
+      "accessibility": 98,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1927,
+      "lcp": 11227,
+      "si": 3267,
+      "tbt": 114,
+      "tti": 11227,
+      "cls": 0.046,
+      "ttfb": 727,
+      "maxPotentialFid": 88,
+      "serverResponseTime": 259,
+      "networkRtt": 0.1,
+      "networkServerLatency": 127.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 261,
+      "resourceLoadDelay": 12.8,
+      "resourceLoadDuration": 625.2,
+      "elementRenderDelay": 109.4
+    },
+    "weight": {
+      "total": 2197556,
+      "requests": 32,
+      "mainDocument": 46715,
+      "byType": {
+        "total": {
+          "bytes": 2197556,
+          "requests": 32
+        },
+        "font": {
+          "bytes": 741497,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 654734,
+          "requests": 16
+        },
+        "image": {
+          "bytes": 584098,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 167824,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 46715,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2688,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 208176,
+          "requests": 12
+        }
+      },
+      "scripts": 16,
+      "stylesheets": 4,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 208176,
+      "mainThreadMs": 107,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 172482,
+          "mainThreadMs": 45.5,
+          "byType": {
+            "script": 172482
+          },
+          "typedBytes": 172482
+        },
+        {
+          "entity": "Clarity",
+          "bytes": 27558,
+          "mainThreadMs": 56.9,
+          "byType": {
+            "script": 26636,
+            "other": 922
+          },
+          "typedBytes": 27558
+        },
+        {
+          "entity": "ActiveCampaign",
+          "bytes": 7687,
+          "mainThreadMs": 4.5,
+          "byType": {
+            "script": 7687
+          },
+          "typedBytes": 7687
+        },
+        {
+          "entity": "RD Station",
+          "bytes": 449,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "script": 449
+          },
+          "typedBytes": 449
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2253.1,
+      "byGroup": {
+        "other": 805.9,
+        "scriptEvaluation": 729.9,
+        "styleLayout": 449.2,
+        "paintCompositeRender": 148.4,
+        "parseHTML": 66.6,
+        "scriptParseCompile": 45.5,
+        "garbageCollection": 7.5
+      },
+      "bootupMs": 744,
+      "longTasks": 6,
+      "longestTaskMs": 88
+    },
+    "dom": {
+      "elements": 904,
+      "depth": 14,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 230127,
+      "unusedCssBytes": 11925,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 750,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 17676.708333333336,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 27,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 4
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 8
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 8,
+      "baselineLimitedFeatures": 50
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2519.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T13:02:08.671Z",
+      "runtimeMs": 10241.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.12",
+      "source": "meta",
+      "raw": "Astro v7.4.12"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.12"
+      ],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx"
+    },
+    "violations": 3,
+    "passes": 1178,
+    "incomplete": 184,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "button[data-video-id=\"kQx3gAlkz24\"]",
+            "snippet": "<button type=\"button\" class=\"story-card\" data-video-popup=\"\" data-video-id=\"kQx3gAlkz24\" aria-label=\"Watch testimonial: Contal\" data-astro-cid-55yu6fdr=\"\">"
+          },
+          {
+            "selector": "button[data-video-id=\"Ur07jwJ_V0Q\"]",
+            "snippet": "<button type=\"button\" class=\"story-card\" data-video-popup=\"\" data-video-id=\"Ur07jwJ_V0Q\" aria-label=\"Watch testimonial: Grupo Tozzo\" data-astro-cid-55yu6fdr=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-col[data-astro-cid-tcz3g3y3=\"\"]:nth-child(1) > h4",
+            "snippet": "<h4 class=\"footer-heading\" data-astro-cid-tcz3g3y3=\"\">Solutions</h4>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "2cae61cda5bb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2cae61cda5bb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2cae61cda5bb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2cae61cda5bb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,422 @@
+{
+  "url": "https://stanleycc.org/",
+  "name": "stanleycc.org",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798808266952,
+  "date": "2027-01-01T12:57:46.952Z",
+  "runId": "2027-01-01T12-45-09-144Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 28539,
+  "error": null,
+  "variance": {
+    "min": 68,
+    "max": 74,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://stanleycc.org/",
+    "finalUrl": "https://stanleycc.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 73,
+      "accessibility": 74,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1879,
+      "lcp": 6407,
+      "si": 1879,
+      "tbt": 186,
+      "tti": 9347,
+      "cls": 0.002,
+      "ttfb": 617,
+      "maxPotentialFid": 244,
+      "serverResponseTime": 4,
+      "networkRtt": 76.2,
+      "networkServerLatency": 39.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 38.5,
+      "resourceLoadDelay": 12.5,
+      "resourceLoadDuration": 122,
+      "elementRenderDelay": 164.9
+    },
+    "weight": {
+      "total": 2392017,
+      "requests": 51,
+      "mainDocument": 65139,
+      "byType": {
+        "total": {
+          "bytes": 2392017,
+          "requests": 51
+        },
+        "image": {
+          "bytes": 1620814,
+          "requests": 20
+        },
+        "script": {
+          "bytes": 506039,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 174352,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 65139,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 14403,
+          "requests": 12
+        },
+        "other": {
+          "bytes": 11270,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1228123,
+          "requests": 27
+        }
+      },
+      "scripts": 9,
+      "stylesheets": 12,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 1228166,
+      "mainThreadMs": 144.3,
+      "top": [
+        {
+          "entity": "sanity.io",
+          "bytes": 564741,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 564741
+          },
+          "typedBytes": 564741
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 478394,
+          "mainThreadMs": 143.2,
+          "byType": {
+            "script": 478394
+          },
+          "typedBytes": 478394
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 176894,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 2542,
+            "font": 174352
+          },
+          "typedBytes": 176894
+        },
+        {
+          "entity": "amplifieddigitalagency.com",
+          "bytes": 3700,
+          "mainThreadMs": 0.9,
+          "byType": {
+            "script": 3700
+          },
+          "typedBytes": 3700
+        },
+        {
+          "entity": "openweathermap.org",
+          "bytes": 3137,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2324,
+            "other": 813
+          },
+          "typedBytes": 3137
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1338.5,
+      "byGroup": {
+        "scriptEvaluation": 596.5,
+        "other": 377.1,
+        "styleLayout": 163.6,
+        "scriptParseCompile": 111.3,
+        "paintCompositeRender": 48.2,
+        "parseHTML": 41.9
+      },
+      "bootupMs": 700.6,
+      "longTasks": 6,
+      "longestTaskMs": 244
+    },
+    "dom": {
+      "elements": 670,
+      "depth": 13,
+      "maxChildren": 31
+    },
+    "waste": {
+      "unusedJsBytes": 234676,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 909,
+      "renderBlockingCount": 11,
+      "poorlyCachedBytes": 3932.4,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 15,
+      "failingNodes": 70,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 51
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 18
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 18
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2550.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T12:57:48.239Z",
+      "runtimeMs": 8344
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB8N8M6CY0P0E0TQKDYXQS3N"
+    },
+    "violations": 70,
+    "passes": 935,
+    "incomplete": 47,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 51,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".home-image__title > .astro-YWMAK5D7",
+            "snippet": "<span class=\"astro-YWMAK5D7\">By Season</span>"
+          },
+          {
+            "selector": ".directory-card-wrap:nth-child(1) > .directory-card-back.face > a:nth-child(1) > p:nth-child(2)",
+            "snippet": "<p>6154950789</p>"
+          },
+          {
+            "selector": ".directory-card-wrap:nth-child(1) > .directory-card-back.face > a:nth-child(1) > p:nth-child(3)",
+            "snippet": "<p>1830 Lear Lane</p>"
+          },
+          {
+            "selector": ".directory-card-wrap:nth-child(1) > .directory-card-back.face > a:nth-child(1) > p:nth-child(4)",
+            "snippet": "<p>Hailey, Idaho, 83333</p>"
+          },
+          {
+            "selector": ".directory-card-wrap:nth-child(1) > .directory-card-back.face > .directory-card__link",
+            "snippet": "<a class=\"directory-card__link\" href=\"/business-directory/amanda-rene-photography\"> View Business <span class=\"material-icons\">arrow_forward</span> </a>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 18,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href=\"/\"]",
+            "snippet": "<a href=\"/\">"
+          },
+          {
+            "selector": "a[href$=\"511.idaho.gov\"]",
+            "snippet": "<a class=\"status-banner__link astro-2OQYIH72\" href=\"https://511.idaho.gov\" target=\"_blank\" rel=\"noopener noreferrer\">"
+          },
+          {
+            "selector": "a[href$=\"live-webcams\"]",
+            "snippet": "<a class=\"status-banner__link astro-2OQYIH72\" href=\"/live-webcams\">"
+          },
+          {
+            "selector": ".directory-card-wrap:nth-child(1) > a",
+            "snippet": "<a href=\"/business-directory/amanda-rene-photography\"> </a>"
+          },
+          {
+            "selector": ".directory-card-wrap:nth-child(2) > a[href$=\"bryan-rupp\"]",
+            "snippet": "<a href=\"/business-directory/bryan-rupp\"> </a>"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".home-directory__bg-picture",
+            "snippet": "<img class=\"home-directory__bg-picture astro-MYCVCK27\" src=\"/assets/images/home/iStock-510288379-resized.png\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7ae989ecd394",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18675",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31517325",
+          "etag": "W/\"d596a7464be0849ec5f65af457aa2c36-ssl\""
+        }
+      },
+      {
+        "hash": "7ae989ecd394",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18683",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31517317",
+          "etag": "W/\"d596a7464be0849ec5f65af457aa2c36-ssl\""
+        }
+      },
+      {
+        "hash": "7ae989ecd394",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18692",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31517308",
+          "etag": "W/\"d596a7464be0849ec5f65af457aa2c36-ssl\""
+        }
+      },
+      {
+        "hash": "7ae989ecd394",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31517300",
+          "etag": "W/\"d596a7464be0849ec5f65af457aa2c36-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
