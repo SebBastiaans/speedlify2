@@ -1,0 +1,248 @@
+{
+  "url": "https://tiken.dev/",
+  "name": "tiken.dev",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798808075570,
+  "date": "2027-01-01T12:54:35.570Z",
+  "runId": "2027-01-01T12-45-04-471Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 31256,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 74,
+    "max": 87,
+    "spread": 13,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://tiken.dev/",
+    "finalUrl": "https://tiken.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 74,
+      "accessibility": 93,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 994,
+      "lcp": 7857,
+      "si": 3553,
+      "tbt": 14,
+      "tti": 10210,
+      "cls": 0.002,
+      "ttfb": 657,
+      "maxPotentialFid": 78,
+      "serverResponseTime": 120,
+      "networkRtt": 7.8,
+      "networkServerLatency": 56.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 199.5,
+      "resourceLoadDelay": 103.9,
+      "resourceLoadDuration": 39.5,
+      "elementRenderDelay": 54.5
+    },
+    "weight": {
+      "total": 2232361,
+      "requests": 77,
+      "mainDocument": 15921,
+      "byType": {
+        "total": {
+          "bytes": 2232361,
+          "requests": 77
+        },
+        "image": {
+          "bytes": 1721874,
+          "requests": 37
+        },
+        "font": {
+          "bytes": 317424,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 154369,
+          "requests": 26
+        },
+        "document": {
+          "bytes": 15921,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 14601,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 8172,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10474,
+          "requests": 1
+        }
+      },
+      "scripts": 26,
+      "stylesheets": 3,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 10474,
+      "mainThreadMs": 5.6,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 5.6,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2049,
+      "byGroup": {
+        "other": 986.4,
+        "scriptEvaluation": 626.8,
+        "styleLayout": 261.1,
+        "paintCompositeRender": 130.1,
+        "parseHTML": 21.5,
+        "garbageCollection": 13.6,
+        "scriptParseCompile": 9.4
+      },
+      "bootupMs": 582.1,
+      "longTasks": 2,
+      "longestTaskMs": 78
+    },
+    "dom": {
+      "elements": 395,
+      "depth": 11,
+      "maxChildren": 30
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 4189.6,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 59
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4252.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T12:54:36.795Z",
+      "runtimeMs": 7679.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a731ad16f84da1d0-MSP",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0f017711c868",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "b0ff21f1634f",
+        "nonce": "2520dd110f6b",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,403 @@
+{
+  "url": "https://freeworld.org/",
+  "name": "freeworld.org",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798807505552,
+  "date": "2027-01-01T12:45:05.552Z",
+  "runId": "2027-01-01T12-45-04-471Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24424,
+  "error": null,
+  "variance": {
+    "min": 38,
+    "max": 62,
+    "spread": 24,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://freeworld.org/",
+    "finalUrl": "https://freeworld.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 61,
+      "accessibility": 92,
+      "best-practices": 88,
+      "seo": 92,
+      "agentic-browsing": 75
+    },
+    "timings": {
+      "fcp": 916,
+      "lcp": 4964,
+      "si": 1519,
+      "tbt": 359,
+      "tti": 6882,
+      "cls": 0.249,
+      "ttfb": 614,
+      "maxPotentialFid": 201,
+      "serverResponseTime": 13,
+      "networkRtt": 0.1,
+      "networkServerLatency": 35.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 15.1,
+      "resourceLoadDelay": 35,
+      "resourceLoadDuration": 23.5,
+      "elementRenderDelay": 51.7
+    },
+    "weight": {
+      "total": 7104549,
+      "requests": 48,
+      "mainDocument": 7433,
+      "byType": {
+        "total": {
+          "bytes": 7104549,
+          "requests": 47
+        },
+        "image": {
+          "bytes": 6090801,
+          "requests": 15
+        },
+        "script": {
+          "bytes": 903405,
+          "requests": 20
+        },
+        "font": {
+          "bytes": 80549,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 16141,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 7433,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 6220,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 529593,
+          "requests": 12
+        }
+      },
+      "scripts": 20,
+      "stylesheets": 3,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 529593,
+      "mainThreadMs": 136.7,
+      "top": [
+        {
+          "entity": "posthog.com",
+          "bytes": 269322,
+          "mainThreadMs": 94.5,
+          "byType": {
+            "script": 267626,
+            "other": 1696
+          },
+          "typedBytes": 269322
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 177455,
+          "mainThreadMs": 42.1,
+          "byType": {
+            "script": 177455
+          },
+          "typedBytes": 177455
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 81483,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 934,
+            "font": 80549
+          },
+          "typedBytes": 81483
+        },
+        {
+          "entity": "digitaloceanspaces.com",
+          "bytes": 1333,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 1333
+          },
+          "typedBytes": 1333
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1694.9,
+      "byGroup": {
+        "scriptEvaluation": 803.4,
+        "other": 538,
+        "styleLayout": 183.3,
+        "paintCompositeRender": 73.3,
+        "scriptParseCompile": 67.8,
+        "parseHTML": 16.8,
+        "garbageCollection": 12.3
+      },
+      "bootupMs": 811.8,
+      "longTasks": 5,
+      "longestTaskMs": 201
+    },
+    "dom": {
+      "elements": 156,
+      "depth": 9,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 578251,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 19786,
+      "duplicatedJsBytes": 1414,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 6555214.872222222,
+      "poorlyCachedCount": 31
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 22,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 6
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 6
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 38
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4193.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T12:45:15.748Z",
+      "runtimeMs": 6821.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7319f0d28bbefcf-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 8,
+    "passes": 264,
+    "incomplete": 1,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 6,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-swiper-slide-index=\"0\"] > img",
+            "snippet": "<img src=\"/images/homepage/carousel/carousel_1.jpg\">"
+          },
+          {
+            "selector": "div[data-swiper-slide-index=\"1\"] > img",
+            "snippet": "<img src=\"/images/homepage/carousel/carousel_2.jpg\">"
+          },
+          {
+            "selector": "div[data-swiper-slide-index=\"2\"] > img",
+            "snippet": "<img src=\"/images/homepage/carousel/carousel_3.jpg\">"
+          },
+          {
+            "selector": ".swiper-slide-prev > img",
+            "snippet": "<img src=\"/images/homepage/carousel/carousel_4.jpg\">"
+          },
+          {
+            "selector": ".swiper-slide-active > img",
+            "snippet": "<img src=\"/images/homepage/carousel/carousel_5.jpg\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".col-span-8.shadow.text-lg:nth-child(1) > .text-4xl.font-normal.mb-4",
+            "snippet": "<h3 class=\"text-4xl font-normal mb-4\">Get Started</h3>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".py-10",
+            "snippet": "<a href=\"/application\" class=\"font-bold font-header border-white px-6 min-w-[140px] text-center w-full sm:w-auto tracking-wider bg-fwRoot text-white py-10 block sm:hidden rounded-none border-0\"> Appl…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c033f51f1510",
+        "nonce": "4facc21b7cfe",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 17 Dec 2026 17:16:55 GMT"
+        }
+      },
+      {
+        "hash": "c033f51f1510",
+        "nonce": "4facc21b7cfe",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "68744",
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 17 Dec 2026 17:16:55 GMT"
+        }
+      },
+      {
+        "hash": "c033f51f1510",
+        "nonce": "4facc21b7cfe",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "68751",
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 17 Dec 2026 17:16:55 GMT"
+        }
+      },
+      {
+        "hash": "c033f51f1510",
+        "nonce": "4facc21b7cfe",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "68757",
+          "cf-cache-status": "HIT",
+          "etag": "\"d7ea08d5115d47cd9f23170c5fa00b7c\"",
+          "last-modified": "Thu, 17 Dec 2026 17:16:55 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
