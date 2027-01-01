@@ -1,0 +1,262 @@
+{
+  "url": "https://ref.sylvain.dev/",
+  "name": "ref.sylvain.dev",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798836705202,
+  "date": "2027-01-01T20:51:45.202Z",
+  "runId": "2027-01-01T20-51-40-593Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 24482,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 99,
+    "max": 100,
+    "spread": 1,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://ref.sylvain.dev/",
+    "finalUrl": "https://ref.sylvain.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1355,
+      "lcp": 1355,
+      "si": 1497,
+      "tbt": 103,
+      "tti": 2194,
+      "cls": 0.011,
+      "ttfb": 474,
+      "maxPotentialFid": 237,
+      "serverResponseTime": 67,
+      "networkRtt": 25.1,
+      "networkServerLatency": 23.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 237.6,
+      "elementRenderDelay": 349.6
+    },
+    "weight": {
+      "total": 170184,
+      "requests": 32,
+      "mainDocument": 5889,
+      "byType": {
+        "total": {
+          "bytes": 170184,
+          "requests": 32
+        },
+        "font": {
+          "bytes": 93451,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 51584,
+          "requests": 22
+        },
+        "script": {
+          "bytes": 13330,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 5889,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 4873,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1057,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10509,
+          "requests": 3
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 10509,
+      "mainThreadMs": 32.2,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 32.1,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        },
+        {
+          "entity": "cloudflareinsights.com",
+          "bytes": 35,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 35
+          },
+          "typedBytes": 35
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1533.6,
+      "byGroup": {
+        "other": 672,
+        "styleLayout": 391.7,
+        "scriptEvaluation": 276.7,
+        "paintCompositeRender": 131.8,
+        "parseHTML": 56.2,
+        "scriptParseCompile": 5.2
+      },
+      "bootupMs": 251.4,
+      "longTasks": 6,
+      "longestTaskMs": 245
+    },
+    "dom": {
+      "elements": 589,
+      "depth": 10,
+      "maxChildren": 22
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 4189.6,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 26,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 19
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 1921,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:51:48.293Z",
+      "runtimeMs": 9702.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": null,
+      "source": "meta",
+      "raw": "Eleventy"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a73467ef2b795660-ATL",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 894,
+    "incomplete": 0,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d211f81efe71",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fd5286edca071221cdaf1edd59a92497\""
+        }
+      },
+      {
+        "hash": "d211f81efe71",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fd5286edca071221cdaf1edd59a92497\""
+        }
+      },
+      {
+        "hash": "d211f81efe71",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
