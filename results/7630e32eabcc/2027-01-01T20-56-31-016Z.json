@@ -1,0 +1,511 @@
+{
+  "url": "https://mikesthoughts.blog/",
+  "name": "mikesthoughts.blog",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798836991016,
+  "date": "2027-01-01T20:56:31.016Z",
+  "runId": "2027-01-01T20-51-38-656Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 173001,
+  "error": null,
+  "variance": {
+    "min": 46,
+    "max": 53,
+    "spread": 7,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://mikesthoughts.blog/",
+    "finalUrl": "https://headlinelogic.com/?d=mikesthoughts.blog&pcid=56&a=false&uuid=2596addcfd5d1b0aca036afc0a86f8b4&brand=mikesthoughts.blog",
+    "redirect": {
+      "from": "https://mikesthoughts.blog/",
+      "to": "https://headlinelogic.com/?d=mikesthoughts.blog&pcid=56&a=false&uuid=2596addcfd5d1b0aca036afc0a86f8b4&brand=mikesthoughts.blog",
+      "chain": [
+        {
+          "url": "https://mikesthoughts.blog/",
+          "status": 200
+        },
+        {
+          "url": "https://headlinelogic.com/?d=mikesthoughts.blog&pcid=56&a=false&uuid=2596addcfd5d1b0aca036afc0a86f8b4&brand=mikesthoughts.blog",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "host+query",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 52,
+      "accessibility": 67,
+      "best-practices": 69,
+      "seo": 83,
+      "agentic-browsing": 25
+    },
+    "timings": {
+      "fcp": 6669,
+      "lcp": 8739,
+      "si": 6669,
+      "tbt": 327,
+      "tti": 20457,
+      "cls": 0,
+      "ttfb": 622,
+      "maxPotentialFid": 137,
+      "serverResponseTime": 22,
+      "networkRtt": 92.4,
+      "networkServerLatency": 286.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 27.7,
+      "resourceLoadDelay": 16,
+      "resourceLoadDuration": 159.5,
+      "elementRenderDelay": 58.3
+    },
+    "weight": {
+      "total": 4416027,
+      "requests": 220,
+      "mainDocument": null,
+      "byType": {
+        "total": {
+          "bytes": 4416027,
+          "requests": 220
+        },
+        "image": {
+          "bytes": 2031278,
+          "requests": 93
+        },
+        "script": {
+          "bytes": 1016892,
+          "requests": 24
+        },
+        "stylesheet": {
+          "bytes": 752461,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 522447,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 54622,
+          "requests": 77
+        },
+        "document": {
+          "bytes": 38327,
+          "requests": 14
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2459409,
+          "requests": 178
+        }
+      },
+      "scripts": null,
+      "stylesheets": null,
+      "fonts": null
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 214,
+      "mainThreadMs": 0.1,
+      "top": [
+        {
+          "entity": "parklogic.com",
+          "bytes": 214,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 214
+          },
+          "typedBytes": 214
+        },
+        {
+          "entity": "mikesthoughts.blog",
+          "bytes": 0,
+          "mainThreadMs": 0.1
+        }
+      ]
+    },
+    "mainThread": null,
+    "dom": {
+      "elements": 769,
+      "depth": 15,
+      "maxChildren": 27
+    },
+    "waste": {
+      "unusedJsBytes": 483008,
+      "unusedCssBytes": 710149,
+      "legacyJsBytes": 20963,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 12264,
+      "unminifiedCssBytes": 100495,
+      "renderBlockingMs": 10887,
+      "renderBlockingCount": 13,
+      "poorlyCachedBytes": 2335016.7101419927,
+      "poorlyCachedCount": 62
+    },
+    "accessibility": {
+      "failingCount": 6,
+      "applicableCount": 21,
+      "failingNodes": 40,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 17
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 16
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 78
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 13
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 762.5,
+      "consoleErrors": 13,
+      "baselineLimitedFeatures": 45
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2995.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:56:51.084Z",
+      "runtimeMs": 16325.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "OpenResty",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "openresty"
+    },
+    "violations": 49,
+    "passes": 1170,
+    "incomplete": 13,
+    "violationRules": 8,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 17,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-type=\"_mgwidget\"] .mglogo-link",
+            "snippet": "<a class=\"mglogo-link\" href=\"https://widgets.mgid.com/?utm_source=headlinelogic.com&utm_medium=referral&utm_campaign=widgets&utm_content=1808445\" target=\"_blank\" rel=\"sponsored nofollow noopener\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] .mgadchoices-link",
+            "snippet": "<a class=\"mgadchoices-link\" href=\"https://www.mgid.com/services/privacy-policy\" target=\"_blank\" rel=\"sponsored nofollow noopener\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #f1b52cbc-0625-11f2-b686-c4cbe1e6c2ca > .image-with-text > .mcimg > a[data-template-macros=\"link\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link\" href=\"https://clck.mgid.co...\" data-hash=\"iiVeB8V8Sc6ohq20Pjqh...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #f1b52cbf-0625-11f2-b686-c4cbe1e6c2ca > .image-with-text > .mcimg > a[data-template-macros=\"link\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link\" href=\"https://clck.mgid.co...\" data-hash=\"iiVeB8V8Sc6ohq20Pjqh...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #f1b52cc1-0625-11f2-b686-c4cbe1e6c2ca > .image-with-text > .mcimg > a[data-template-macros=\"link\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link\" href=\"https://clck.mgid.co...\" data-hash=\"iiVeB8V8Sc6ohq20Pjqh...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 16,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #f1b52cbc-0625-11f2-b686-c4cbe1e6c2ca > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"iiVeB8V8Sc6ohq20Pjqh...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #f1b52cbf-0625-11f2-b686-c4cbe1e6c2ca > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"iiVeB8V8Sc6ohq20Pjqh...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #f1b52cc1-0625-11f2-b686-c4cbe1e6c2ca > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"iiVeB8V8Sc6ohq20Pjqh...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #f1b52cc4-0625-11f2-b686-c4cbe1e6c2ca > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"iiVeB8V8Sc6ohq20Pjqh...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          },
+          {
+            "selector": "div[data-type=\"_mgwidget\"] #f1b52cc6-0625-11f2-b686-c4cbe1e6c2ca > .image-with-text > .text-elements > .text_on_hover > .mcdomain > a[data-template-macros=\"link,source\"][data-teaser-link=\"true\"][rel=\"sponsored nofollow noopener\"]",
+            "snippet": "<a data-template-macros=\"link,source\" href=\"https://clck.mgid.co...\" data-hash=\"iiVeB8V8Sc6ohq20Pjqh...\" data-teaser-link=\"true\" target=\"_blank\" rel=\"sponsored nofollow n...\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 6,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-article-block",
+            "snippet": "<div class=\"footer-article-block\">"
+          },
+          {
+            "selector": "div[data-ezoic-role=\"privacy-policy\"] > h2",
+            "snippet": "<h2 style=\"margin:0; font-size:18px; color:#333333 !important;\">Privacy Preferences</h2>"
+          },
+          {
+            "selector": "p",
+            "snippet": "<p style=\"margin:5px 0; color:#333333 !important; text-align:center !important; max-width:none !important;\">We and our partners share information on your use of this website to help improve your expe…"
+          },
+          {
+            "selector": "div[data-dlserve-inpage=\"\"] #inpage-area",
+            "snippet": "<div id=\"inpage-area\" style=\"top: 0px; right: 0px; flex-direction: column;\">"
+          },
+          {
+            "selector": "img[width=\"0\"][height=\"0\"]:nth-child(26)",
+            "snippet": "<img width=\"0\" height=\"0\" src=\"https://xml-v4.dlserve.ai/pixel?i=buww31l-E68_0\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 4,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-dlserve-inpage=\"\"] .ip-card.slide-in-r:nth-child(1) > .ip-icon-wrap > .ip-icon",
+            "snippet": "<img class=\"ip-icon\" src=\"https://xml-v4.dlserve.ai/thumbnail?i=buww31l-E68_0&amp;imgt=icon\">"
+          },
+          {
+            "selector": "div[data-dlserve-inpage=\"\"] .ip-card.slide-in-r:nth-child(2) > .ip-icon-wrap > .ip-icon",
+            "snippet": "<img class=\"ip-icon\" src=\"https://xml-v4.dlserve.ai/thumbnail?i=fQNc2in0veY_0&amp;imgt=icon\">"
+          },
+          {
+            "selector": "img[width=\"0\"][height=\"0\"]:nth-child(26)",
+            "snippet": "<img width=\"0\" height=\"0\" src=\"https://xml-v4.dlserve.ai/pixel?i=buww31l-E68_0\">"
+          },
+          {
+            "selector": "img[width=\"0\"][height=\"0\"]:nth-child(27)",
+            "snippet": "<img width=\"0\" height=\"0\" src=\"https://xml-v4.dlserve.ai/pixel?i=fQNc2in0veY_0\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-ra-zone=\"3601710\"] .roller-grid-row:nth-child(1) > .roller-card.roller-card-loading[aria-label=\"Loading sponsored content\"]",
+            "snippet": "<a class=\"roller-card roller-card-loading\" aria-busy=\"true\" aria-label=\"Loading sponsored content\">"
+          },
+          {
+            "selector": "div[data-ra-zone=\"3601710\"] .roller-grid-row:nth-child(2) > .roller-card.roller-card-loading[aria-label=\"Loading sponsored content\"]",
+            "snippet": "<a class=\"roller-card roller-card-loading\" aria-busy=\"true\" aria-label=\"Loading sponsored content\">"
+          },
+          {
+            "selector": "div[data-ra-zone=\"3601710\"] .roller-grid-row:nth-child(3) > .roller-card.roller-card-loading[aria-label=\"Loading sponsored content\"]",
+            "snippet": "<a class=\"roller-card roller-card-loading\" aria-busy=\"true\" aria-label=\"Loading sponsored content\">"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#menuToggle",
+            "snippet": "<button class=\"menu-toggle\" id=\"menuToggle\"><i class=\"fa-light fa-bars\"></i></button>"
+          }
+        ]
+      },
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe[width=\"1\"]",
+            "snippet": "<iframe style=\"width: 1px; height: 1px; border: 0; position: absolute; left: -9999px;\" src=\"https://cs-server-s2s.yellowblue.io/sync-iframe?gdpr=0&gdpr_consent=&us_privacy={CCPA_CONSENT}&&redirect=ht…"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8b31c252889f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b223b28-a1b4\"",
+          "last-modified": "Wed, 16 Dec 2026 07:18:00 GMT"
+        }
+      },
+      {
+        "hash": "8b31c252889f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b223b28-a1b4\"",
+          "last-modified": "Wed, 16 Dec 2026 07:18:00 GMT"
+        }
+      },
+      {
+        "hash": "8b31c252889f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b223b28-a1b4\"",
+          "last-modified": "Wed, 16 Dec 2026 07:18:00 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
