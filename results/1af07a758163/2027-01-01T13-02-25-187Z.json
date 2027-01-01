@@ -1,0 +1,307 @@
+{
+  "url": "https://www.shueisha.co.jp/saiyo",
+  "name": "www.shueisha.co.jp",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798808545187,
+  "date": "2027-01-01T13:02:25.187Z",
+  "runId": "2027-01-01T12-45-08-674Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43269,
+  "error": null,
+  "variance": {
+    "min": 39,
+    "max": 43,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.shueisha.co.jp/saiyo",
+    "finalUrl": "https://www.shueisha.co.jp/saiyo/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 41,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 8423,
+      "lcp": 8423,
+      "si": 8423,
+      "tbt": 668,
+      "tti": 40507,
+      "cls": 0,
+      "ttfb": 1216,
+      "maxPotentialFid": 238,
+      "serverResponseTime": 171,
+      "networkRtt": 157.2,
+      "networkServerLatency": 152.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 1215.7,
+      "elementRenderDelay": 827.4
+    },
+    "weight": {
+      "total": 8810143,
+      "requests": 126,
+      "mainDocument": 458155,
+      "byType": {
+        "total": {
+          "bytes": 8810143,
+          "requests": 119
+        },
+        "other": {
+          "bytes": 3240276,
+          "requests": 18
+        },
+        "image": {
+          "bytes": 3078270,
+          "requests": 49
+        },
+        "script": {
+          "bytes": 845230,
+          "requests": 10
+        },
+        "font": {
+          "bytes": 815472,
+          "requests": 33
+        },
+        "document": {
+          "bytes": 458155,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 372740,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4987440,
+          "requests": 57
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 8,
+      "fonts": 33
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 4987440,
+      "mainThreadMs": 285.2,
+      "top": [
+        {
+          "entity": "Adobe TypeKit",
+          "bytes": 3331112,
+          "mainThreadMs": 53,
+          "byType": {
+            "script": 114659,
+            "other": 3216453
+          },
+          "typedBytes": 3331112
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 936537,
+          "mainThreadMs": 4.5,
+          "byType": {
+            "stylesheet": 121065,
+            "font": 815472
+          },
+          "typedBytes": 936537
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 675271,
+          "mainThreadMs": 207.7,
+          "byType": {
+            "script": 675271
+          },
+          "typedBytes": 675271
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 22472,
+          "mainThreadMs": 15,
+          "byType": {
+            "script": 21408,
+            "other": 1064
+          },
+          "typedBytes": 22472
+        },
+        {
+          "entity": "nakanohito.jp",
+          "bytes": 21490,
+          "mainThreadMs": 5,
+          "byType": {
+            "script": 21108,
+            "other": 382
+          },
+          "typedBytes": 21490
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4612.1,
+      "byGroup": {
+        "scriptEvaluation": 1709.4,
+        "styleLayout": 1416.9,
+        "other": 1006.2,
+        "paintCompositeRender": 159,
+        "parseHTML": 151,
+        "scriptParseCompile": 133.2,
+        "garbageCollection": 36.4
+      },
+      "bootupMs": 1818,
+      "longTasks": 20,
+      "longestTaskMs": 241
+    },
+    "dom": {
+      "elements": 2786,
+      "depth": 18,
+      "maxChildren": 167
+    },
+    "waste": {
+      "unusedJsBytes": 301272,
+      "unusedCssBytes": 201403,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 17751,
+      "renderBlockingMs": 7395,
+      "renderBlockingCount": 8,
+      "poorlyCachedBytes": 3339384.3083333327,
+      "poorlyCachedCount": 62
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 30,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1321.4,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 37
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2508,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T13:02:26.455Z",
+      "runtimeMs": 13264.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Accelia",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Accelia",
+      "via": "1.1 e6fee154206c62588f17535ec08da33a.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "ga0TWAHu3RXOegxt9kNbLLvqinJuLDBWiZnQgDfUY_z0-Phfiu6TuQ=="
+    },
+    "violations": 0,
+    "passes": 1393,
+    "incomplete": 25,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "53a79a3bb185",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "53a79a3bb185",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "53a79a3bb185",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

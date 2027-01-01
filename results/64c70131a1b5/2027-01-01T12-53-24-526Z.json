@@ -1,0 +1,363 @@
+{
+  "url": "https://www.aftonbladet.se/",
+  "name": "www.aftonbladet.se",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798808004526,
+  "date": "2027-01-01T12:53:24.526Z",
+  "runId": "2027-01-01T12-45-08-674Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43745,
+  "error": null,
+  "variance": {
+    "min": 57,
+    "max": 71,
+    "spread": 14,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.aftonbladet.se/",
+    "finalUrl": "https://www.aftonbladet.se/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 65,
+      "accessibility": 97,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 95
+    },
+    "timings": {
+      "fcp": 1242,
+      "lcp": 5856,
+      "si": 4415,
+      "tbt": 353,
+      "tti": 11250,
+      "cls": 0.102,
+      "ttfb": 483,
+      "maxPotentialFid": 269,
+      "serverResponseTime": 481,
+      "networkRtt": 6.6,
+      "networkServerLatency": 136.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 482.6,
+      "resourceLoadDelay": 421,
+      "resourceLoadDuration": 172.9,
+      "elementRenderDelay": 25.4
+    },
+    "weight": {
+      "total": 1669800,
+      "requests": 150,
+      "mainDocument": 74653,
+      "byType": {
+        "total": {
+          "bytes": 1635976,
+          "requests": 147
+        },
+        "script": {
+          "bytes": 824174,
+          "requests": 84
+        },
+        "image": {
+          "bytes": 286747,
+          "requests": 22
+        },
+        "font": {
+          "bytes": 257230,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 160858,
+          "requests": 29
+        },
+        "document": {
+          "bytes": 77067,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 29900,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 732003,
+          "requests": 51
+        }
+      },
+      "scripts": 84,
+      "stylesheets": 4,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 779225,
+      "mainThreadMs": 120.9,
+      "top": [
+        {
+          "entity": "vgc.no",
+          "bytes": 256290,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 256290
+          },
+          "typedBytes": 256290
+        },
+        {
+          "entity": "schibsted.media",
+          "bytes": 184828,
+          "mainThreadMs": 19.5,
+          "byType": {
+            "script": 171233,
+            "image": 13595
+          },
+          "typedBytes": 184828
+        },
+        {
+          "entity": "schibsted.tech",
+          "bytes": 111745,
+          "mainThreadMs": 84.8,
+          "byType": {
+            "script": 111421,
+            "other": 324
+          },
+          "typedBytes": 111745
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 93392,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 93392
+          },
+          "typedBytes": 93392
+        },
+        {
+          "entity": "Bing Ads",
+          "bytes": 69368,
+          "mainThreadMs": 16.5,
+          "byType": {
+            "script": 69368
+          },
+          "typedBytes": 69368
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3675,
+      "byGroup": {
+        "scriptEvaluation": 1584,
+        "other": 1067.7,
+        "styleLayout": 404.7,
+        "parseHTML": 304.3,
+        "scriptParseCompile": 142.8,
+        "paintCompositeRender": 125.5,
+        "garbageCollection": 46.1
+      },
+      "bootupMs": 1565.8,
+      "longTasks": 13,
+      "longestTaskMs": 269
+    },
+    "dom": {
+      "elements": 1829,
+      "depth": 18,
+      "maxChildren": 149
+    },
+    "waste": {
+      "unusedJsBytes": 367511,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 52609,
+      "duplicatedJsBytes": 13752,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 237771.15,
+      "poorlyCachedCount": 24
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 33,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 10
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 7
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 7,
+      "baselineLimitedFeatures": 58
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2530,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T12:53:39.476Z",
+      "runtimeMs": 13072.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "via": "1.1 a41d734044cac7cfe09820f04854befc.cloudfront.net (CloudFront), 1.1 e7803a00a023f1e04faef1ed4f572ace.cloudfront.net (C",
+      "x-amz-cf-id": "qQ6zWxy41wUbu_dFpOHkMXZQZwPHh2YF_CdqKh4CCvwmlolv3vNMQA=="
+    },
+    "violations": 11,
+    "passes": 1982,
+    "incomplete": 8,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "nodes": 10,
+        "help": "<li> elements must be contained in a <ul> or <ol>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1517171\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          },
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1517170\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          },
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1517124\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          },
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1517109\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          },
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1517084\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".sch-datacontroller__text",
+            "snippet": "<span class=\"sch-datacontroller__text\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "33ba2574c814",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "0584f3aa9c86",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "fba356eb8201",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "fba356eb8201",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "11",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

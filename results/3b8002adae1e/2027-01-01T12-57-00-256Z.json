@@ -1,0 +1,508 @@
+{
+  "url": "https://www.jamieoliver.com/",
+  "name": "www.jamieoliver.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798808220256,
+  "date": "2027-01-01T12:57:00.256Z",
+  "runId": "2027-01-01T12-45-08-674Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 94538,
+  "error": null,
+  "variance": {
+    "min": 53,
+    "max": 56,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.jamieoliver.com/",
+    "finalUrl": "https://www.jamieoliver.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 55,
+      "accessibility": 95,
+      "best-practices": 54,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1512,
+      "lcp": 3087,
+      "si": 8477,
+      "tbt": 6331,
+      "tti": 34175,
+      "cls": 0.005,
+      "ttfb": 612,
+      "maxPotentialFid": 980,
+      "serverResponseTime": 49,
+      "networkRtt": 23.2,
+      "networkServerLatency": 347.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 50.5,
+      "resourceLoadDelay": 23.1,
+      "resourceLoadDuration": 25.7,
+      "elementRenderDelay": 139.8
+    },
+    "weight": {
+      "total": 6565307,
+      "requests": 494,
+      "mainDocument": 120822,
+      "byType": {
+        "total": {
+          "bytes": 6565308,
+          "requests": 487
+        },
+        "script": {
+          "bytes": 2971654,
+          "requests": 90
+        },
+        "image": {
+          "bytes": 1911205,
+          "requests": 94
+        },
+        "media": {
+          "bytes": 716925,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 507311,
+          "requests": 20
+        },
+        "other": {
+          "bytes": 258669,
+          "requests": 264
+        },
+        "font": {
+          "bytes": 172834,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 26710,
+          "requests": 7
+        },
+        "third-party": {
+          "bytes": 4370182,
+          "requests": 427
+        }
+      },
+      "scripts": 91,
+      "stylesheets": 7,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 39,
+      "bytes": 3441181,
+      "mainThreadMs": 1328.3,
+      "top": [
+        {
+          "entity": "adthrive.com",
+          "bytes": 851713,
+          "mainThreadMs": 312,
+          "byType": {
+            "script": 826712,
+            "other": 24034,
+            "stylesheet": 912,
+            "image": 55
+          },
+          "typedBytes": 851713
+        },
+        {
+          "entity": "LongTail Ad Solutions",
+          "bytes": 764652,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 716925,
+            "image": 46363,
+            "other": 1364
+          },
+          "typedBytes": 764652
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 554707,
+          "mainThreadMs": 204.2,
+          "byType": {
+            "script": 554707
+          },
+          "typedBytes": 554707
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 401561,
+          "mainThreadMs": 253.6,
+          "byType": {
+            "script": 319461,
+            "other": 81808,
+            "image": 292
+          },
+          "typedBytes": 401561
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 233317,
+          "mainThreadMs": 200.5,
+          "byType": {
+            "script": 233300,
+            "image": 17
+          },
+          "typedBytes": 233317
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 19573.4,
+      "byGroup": {
+        "scriptEvaluation": 13373.4,
+        "other": 3053.3,
+        "styleLayout": 1391.3,
+        "scriptParseCompile": 752.5,
+        "garbageCollection": 464.8,
+        "paintCompositeRender": 351.1,
+        "parseHTML": 187
+      },
+      "bootupMs": 13042.4,
+      "longTasks": 20,
+      "longestTaskMs": 980
+    },
+    "dom": {
+      "elements": 3174,
+      "depth": 18,
+      "maxChildren": 32
+    },
+    "waste": {
+      "unusedJsBytes": 835045,
+      "unusedCssBytes": 13078,
+      "legacyJsBytes": 38124,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 12952,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 1001964.7712783663,
+      "poorlyCachedCount": 36
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 30,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 29
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 77
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 72
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2526,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T12:57:33.566Z",
+      "runtimeMs": 27254.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "4.15.2",
+      "source": "meta",
+      "raw": "Astro v4.15.2"
+    },
+    "probe": {
+      "metas": [
+        "Astro v4.15.2"
+      ],
+      "marks": [
+        "astro",
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.14.1"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a731b2127d90b76a-IAD",
+      "server": "cloudflare",
+      "x-nf-request-id": "01MB3B1B9NDJPTZ2N7Y98NW4AT"
+    },
+    "violations": 45,
+    "passes": 3338,
+    "incomplete": 12,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 29,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[data-event-value=\"See All Recipes\"]",
+            "snippet": "<a href=\"/recipes/all\" target=\"_self\" class=\"mt-16 block md:hidden type-button type-button--secondary w-full\" data-event-label=\"nav_item_click\" data-event-value=\"See All Recipes\" aria-label=\"Recipes\"…"
+          },
+          {
+            "selector": "a[data-event-value=\"See All Jamie's World\"]",
+            "snippet": "<a href=\"/jamies-world\" target=\"_self\" class=\"mt-16 block md:hidden type-button type-button--secondary w-full\" data-event-label=\"nav_item_click\" data-event-value=\"See All Jamie's World\" aria-label=\"J…"
+          },
+          {
+            "selector": "a[data-event-value=\"Eat Yourself Healthy\"]",
+            "snippet": "<a href=\"/recipes/books/eat-yourself-healthy/\" data-event-label=\"mobile_menu_inspiration_card_click\" data-event-value=\"Eat Yourself Healthy\" class=\"card card--3/4\" aria-label=\"Eat Yourself Healthy\" d…"
+          },
+          {
+            "selector": ".full-width",
+            "snippet": "<a href=\"/recipes/christmas/c...\" target=\"_self\" data-event-label=\"hero_CTA_click\" data-event-value=\"Christmas leftovers\" x-data=\"{ visible: false }\" x-bind:class=\"{ 'is-visible': visi...\" x-intersec…"
+          },
+          {
+            "selector": ".active-slide.content-slider__slide.keen-slider__slide:nth-child(3) > .astro-xqwcejzs.card--3\\/4.card",
+            "snippet": "<a href=\"/shop/budget-friendly-food/?code=JO031\" class=\"card card--3/4 astro-xqwcejzs\" aria-label=\"Jamie Oliver's Budget Friendly Food\" data-astro-prefetch=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 6,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h3",
+            "snippet": "<h3 class=\"auth-header__text type-h3 astro-wde4htkj\"> <span x-text=\"getStepText('heading')\" class=\"astro-wde4htkj\">Sign In or Register</span> </h3>"
+          },
+          {
+            "selector": ".md\\:mb-32.mb-24.astro-v4ktskqs:nth-child(4) > .input--container.astro-v4ktskqs",
+            "snippet": "<div class=\"input--container astro-v4ktskqs\">"
+          },
+          {
+            "selector": ".auth__form-social--divider",
+            "snippet": "<div class=\"auth__form-social--divider astro-v4ktskqs\"> <hr class=\"type-hr astro-v4ktskqs\"> <span class=\"type-label astro-v4ktskqs\">or</span> <hr class=\"type-hr astro-v4ktskqs\"> </div>"
+          },
+          {
+            "selector": ".px-8.text-center.mt-16",
+            "snippet": "<p class=\"text-center type-body-sm mt-16 px-8 astro-v4ktskqs\">"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/18190176\\,22478830124\\/AdThrive_Footer_1\\/686fea85d8a22b79facec066_0 >>> #brand_safety_9aI3a9yNMIf-q70P_uKcoQ8 > iframe >>> a",
+            "snippet": "<a href=\"https://www.pathtosuccess.global\" target=\"_blank\"><img src=\"https://cdn.pathtosuccess.global/DV_GlobalPassback_Update_320x50.jpg\" width=\"320\" height=\"50\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 4,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[alt=\"YouTube Recipes\"][data-sizes=\"48px\"][loading=\"lazy\"]",
+            "snippet": "<img src=\"data:image/gif;base6...\" data-src=\"https://asset.jamieo...\" data-srcset=\"https://asset.jamieo...\" alt=\"YouTube Recipes\" class=\"media-container\" loading=\"lazy\" width=\"48\" height=\"48\" data-si…"
+          },
+          {
+            "selector": "img[alt=\"Jamie Oliver Amazon UK\"][data-sizes=\"48px\"][loading=\"lazy\"]",
+            "snippet": "<img src=\"data:image/gif;base6...\" data-src=\"https://asset.jamieo...\" data-srcset=\"https://asset.jamieo...\" alt=\"Jamie Oliver Amazon ...\" class=\"media-container\" loading=\"lazy\" width=\"48\" height=\"48\"…"
+          },
+          {
+            "selector": "a[href$=\"4juVfh2\"][aria-label=\"Jamie Oliver Amazon USA\"][rel=\"noopener noreferrer\"] > .header__menu-item-image > picture[data-defer-nav=\"submenu\"] > img[alt=\"Jamie Oliver Amazon USA\"][data-sizes=\"48px\"][loading=\"lazy\"]",
+            "snippet": "<img src=\"data:image/gif;base6...\" data-src=\"https://asset.jamieo...\" data-srcset=\"https://asset.jamieo...\" alt=\"Jamie Oliver Amazon ...\" class=\"media-container\" loading=\"lazy\" width=\"48\" height=\"48\"…"
+          },
+          {
+            "selector": ".items-center.flex[href$=\"tefal-tri-ply\"] > .header__menu-item-image > picture[data-defer-nav=\"submenu\"] > img[data-sizes=\"48px\"][loading=\"lazy\"][width=\"48\"]",
+            "snippet": "<img src=\"data:image/gif;base6...\" data-src=\"https://asset.jamieo...\" data-srcset=\"https://asset.jamieo...\" alt=\"Jamie Oliver by Tefa...\" class=\"media-container\" loading=\"lazy\" width=\"48\" height=\"48\"…"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#google_ads_iframe_\\/18190176\\,22478830124\\/AdThrive_Header_1\\/686fea85d8a22b79facec066_0 >>> #aw0",
+            "snippet": "<a id=\"aw0\" target=\"_blank\" href=\"https://googleads.g....\" onfocus=\"ss('aw0')\" onmousedown=\"st('aw0')\" onmouseover=\"ss('aw0')\" onclick=\"ha('aw0')\">"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/18190176\\,22478830124\\/AdThrive_Content_1\\/686fea85d8a22b79facec066_0 >>> #aw0",
+            "snippet": "<a id=\"aw0\" target=\"_blank\" href=\"https://googleads.g....\" onfocus=\"ss('aw0')\" onmousedown=\"st('aw0')\" onmouseover=\"ss('aw0')\" onclick=\"ha('aw0')\">"
+          },
+          {
+            "selector": "#google_ads_iframe_\\/18190176\\,22478830124\\/AdThrive_Footer_1\\/686fea85d8a22b79facec066_0 >>> #brand_safety_9aI3a9yNMIf-q70P_uKcoQ8 > iframe >>> a",
+            "snippet": "<a href=\"https://www.pathtosuccess.global\" target=\"_blank\"><img src=\"https://cdn.pathtosuccess.global/DV_GlobalPassback_Update_320x50.jpg\" width=\"320\" height=\"50\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ml-auto",
+            "snippet": "<button @click=\"clearMessage\" class=\"ml-auto astro-migfe2uf\"> <svg width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" class=\"astro-migfe2uf\" data-icon=\"close\"> <use xlink:href=\"#ai:local:close\"></use> </svg>…"
+          }
+        ]
+      },
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#google_ads_iframe_\\/18190176\\,22478830124\\/AdThrive_Footer_1\\/686fea85d8a22b79facec066_0 >>> #brand_safety_9aI3a9yNMIf-q70P_uKcoQ8 > iframe",
+            "snippet": "<iframe srcdoc=\" <html style=\"...\" style=\"border: 0px; height:...\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#google_ads_iframe_\\/18190176\\,22478830124\\/AdThrive_Footer_1\\/686fea85d8a22b79facec066_0 >>> #brand_safety_9aI3a9yNMIf-q70P_uKcoQ8 > iframe >>> img",
+            "snippet": "<img src=\"https://cdn.pathtosuccess.global/DV_GlobalPassback_Update_320x50.jpg\" width=\"320\" height=\"50\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "079412c31b13",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "178423",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "cf-cache-status": "HIT",
+          "last-modified": "Wed, 30 Dec 2026 11:23:17 GMT"
+        }
+      },
+      {
+        "hash": "079412c31b13",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "178455",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "cf-cache-status": "HIT",
+          "last-modified": "Wed, 30 Dec 2026 11:23:17 GMT"
+        }
+      },
+      {
+        "hash": "079412c31b13",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "178483",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "cf-cache-status": "HIT",
+          "last-modified": "Wed, 30 Dec 2026 11:23:17 GMT"
+        }
+      },
+      {
+        "hash": "079412c31b13",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "178509",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "cf-cache-status": "HIT",
+          "last-modified": "Wed, 30 Dec 2026 11:23:17 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
