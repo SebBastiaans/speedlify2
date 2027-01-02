@@ -1,0 +1,417 @@
+{
+  "url": "https://mlcommons.org/",
+  "name": "mlcommons.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798855228285,
+  "date": "2027-01-02T02:00:28.285Z",
+  "runId": "2027-01-02T01-58-36-811Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 61810,
+  "error": null,
+  "variance": {
+    "min": 66,
+    "max": 68,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://mlcommons.org/",
+    "finalUrl": "https://mlcommons.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 67,
+      "accessibility": 90,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2498,
+      "lcp": 17530,
+      "si": 4601,
+      "tbt": 156,
+      "tti": 17913,
+      "cls": 0,
+      "ttfb": 712,
+      "maxPotentialFid": 116,
+      "serverResponseTime": 102,
+      "networkRtt": 10.7,
+      "networkServerLatency": 112
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 249.7,
+      "resourceLoadDelay": 13.3,
+      "resourceLoadDuration": 49,
+      "elementRenderDelay": 1250.4
+    },
+    "weight": {
+      "total": 3907141,
+      "requests": 131,
+      "mainDocument": 35196,
+      "byType": {
+        "total": {
+          "bytes": 3907145,
+          "requests": 124
+        },
+        "image": {
+          "bytes": 1832385,
+          "requests": 83
+        },
+        "other": {
+          "bytes": 1176392,
+          "requests": 8
+        },
+        "script": {
+          "bytes": 426928,
+          "requests": 22
+        },
+        "document": {
+          "bytes": 339966,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 73779,
+          "requests": 6
+        },
+        "font": {
+          "bytes": 57695,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1743367,
+          "requests": 14
+        }
+      },
+      "scripts": 27,
+      "stylesheets": 6,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 258125,
+      "mainThreadMs": 67.7,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 168051,
+          "mainThreadMs": 56.6,
+          "byType": {
+            "script": 168051
+          },
+          "typedBytes": 168051
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 59973,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 2278,
+            "font": 57695
+          },
+          "typedBytes": 59973
+        },
+        {
+          "entity": "cloudflare.com",
+          "bytes": 29546,
+          "mainThreadMs": 10.7,
+          "byType": {
+            "script": 29546
+          },
+          "typedBytes": 29546
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 555,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 555
+          },
+          "typedBytes": 555
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2292.3,
+      "byGroup": {
+        "other": 888,
+        "scriptEvaluation": 680.8,
+        "styleLayout": 345.8,
+        "paintCompositeRender": 141.7,
+        "parseHTML": 130.8,
+        "scriptParseCompile": 105.2
+      },
+      "bootupMs": 621.3,
+      "longTasks": 6,
+      "longestTaskMs": 116
+    },
+    "dom": {
+      "elements": 896,
+      "depth": 15,
+      "maxChildren": 68
+    },
+    "waste": {
+      "unusedJsBytes": 120914,
+      "unusedCssBytes": 56789,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 22957,
+      "renderBlockingMs": 2193,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 7490,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 29,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 60
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2396,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-02T02:00:29.547Z",
+      "runtimeMs": 17896.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7362cc20b1867b8-SJC",
+      "server": "cloudflare",
+      "x-powered-by": "WP Engine"
+    },
+    "violations": 11,
+    "passes": 1549,
+    "incomplete": 1,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "article:nth-child(1) > figure > a",
+            "snippet": "<a href=\"https://mlcommons.org/2026/12/energy-benchmarking-for-ai-systems/\">"
+          },
+          {
+            "selector": "article:nth-child(2) > figure > a",
+            "snippet": "<a href=\"https://mlcommons.org/2026/12/agentic-security-1-0-launch/\">"
+          },
+          {
+            "selector": "article:nth-child(3) > figure > a",
+            "snippet": "<a href=\"https://mlcommons.org/2026/12/fine-tuning-llama-10-kw-rack/\">"
+          },
+          {
+            "selector": "article:nth-child(4) > figure > a",
+            "snippet": "<a href=\"https://mlcommons.org/2026/12/mlcommons-joins-harbor-consortium/\">"
+          },
+          {
+            "selector": "article:nth-child(5) > figure > a",
+            "snippet": "<a href=\"https://mlcommons.org/2026/12/mlperf-client-v2-5/\">"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".burger",
+            "snippet": "<button class=\"burger\">"
+          },
+          {
+            "selector": ".nav-buckets__primary > .site-search[role=\"search\"][method=\"get\"] > .search-field > button[type=\"submit\"]",
+            "snippet": "<button type=\"submit\">"
+          },
+          {
+            "selector": ".wrapper > .site-search[role=\"search\"][method=\"get\"] > .search-field > button[type=\"submit\"]",
+            "snippet": "<button type=\"submit\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".wp-block-column.is-layout-flow.wp-block-column-is-layout-flow:nth-child(1) > h4",
+            "snippet": "<h4 class=\"wp-block-heading\">Performance Benchmarks</h4>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".nav-buckets__primary > .site-search[role=\"search\"][method=\"get\"]",
+            "snippet": "<form role=\"search\" method=\"get\" class=\"site-search\" action=\"https://mlcommons.org/\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".skip-link",
+            "snippet": "<a class=\"skip-link screen-reader-text\" href=\"#primary\">Skip to content</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d5f15268250a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT",
+          "last-modified": "Sat, 02 Jan 2027 02:00:29 GMT",
+          "x-cache": "HIT: 2"
+        }
+      },
+      {
+        "hash": "d5f15268250a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "34",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sat, 02 Jan 2027 02:00:29 GMT",
+          "x-cache": "HIT: 2"
+        }
+      },
+      {
+        "hash": "d5f15268250a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "51",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sat, 02 Jan 2027 02:00:29 GMT",
+          "x-cache": "HIT: 2"
+        }
+      },
+      {
+        "hash": "d5f15268250a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "62",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sat, 02 Jan 2027 02:00:29 GMT",
+          "x-cache": "HIT: 2"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
